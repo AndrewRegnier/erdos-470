@@ -1,0 +1,11 @@
+{
+  "title": "Excess two · larger deficiency range",
+  "status": "ordinary asymptotic argument",
+  "summary": "For N=p^h m² with h odd and p∤m, prime squarefree parts with 2m²−σ(m²) ≤ p^(10/7−ε) have convergent reciprocal sum.",
+  "next": "Superseded by the 5/3 estimate. The finite controls cover arithmetic steps only.",
+  "counts": {
+    "pairs": 9900,
+    "triples": 13464,
+    "resultant_tests": 49750
+  }
+}

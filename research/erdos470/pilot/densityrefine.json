@@ -1,0 +1,11 @@
+{
+  "title": "Odd weird density · below 0.01251% of odds",
+  "status": "computer-assisted upper bound",
+  "summary": "At most 0.01250817870742% of odd numbers can be weird in the asymptotic upper-density sense, using the earlier 61-smooth exclusion. An interval replay checked 33,056 prime exclusions.",
+  "next": "Any witness forces positive lower density. A fixed positive upper bound leaves existence open and does not measure proof completion.",
+  "counts": {
+    "cores": 1589,
+    "prime_exclusions": 33056,
+    "layers": 666
+  }
+}

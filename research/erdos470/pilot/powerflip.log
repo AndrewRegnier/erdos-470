@@ -1,0 +1,5 @@
+phase, deletion and size margins passed
+even weird base 6071999710 undershoot 2581 all multipliers 2 through 33606 repeated primes 6
+triples 500 [154, 152, 156, 155, 146, 132, 140, 117, 118, 140, 123]
+triples 1000 [429, 441, 447, 493, 435, 452, 392, 441, 438, 364, 377]
+triples 2000 [1307, 1297, 1359, 1300, 1263, 1266, 1260, 1187, 1200, 1161, 1180]

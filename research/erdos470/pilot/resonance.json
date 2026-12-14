@@ -1,0 +1,11 @@
+{
+  "title": "Two possible windows for the excess",
+  "status": "ordinary proof for review",
+  "summary": "For the twelve-prime core under the 0.9h cap, the excess of the first nondeficient prefix after B must lie within relative error 1.2 × 10⁻⁶⁷ of Mz or 2Mz for an isolated proper divisor z of its remaining factor. Repeated prime powers are included.",
+  "next": "The windows can contain integers. The result depends on the earlier core and second-gap arguments and is outside Lean.",
+  "counts": {
+    "batch_products": 47904,
+    "toy_scales": 440,
+    "toy_intervals": 330
+  }
+}

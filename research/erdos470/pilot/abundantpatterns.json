@@ -1,0 +1,10 @@
+{
+  "title": "Primitive families · simultaneous divisor choices",
+  "status": "ordinary asymptotic proof",
+  "summary": "Every fixed nonpseudoperfect base has X^(1−o(1)) primitive pseudoperfect multiples through X with at most (log n)^(3/2) constrained divisors. All choices on the others extend simultaneously.",
+  "next": "For odd weird bases this is conditional. The upper bound needed to rule them out remains open.",
+  "counts": {
+    "finite_controls": 6,
+    "patterns_at_153153": 2097152
+  }
+}

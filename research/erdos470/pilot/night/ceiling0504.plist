@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>KeepAlive</key>
+	<false/>
+	<key>Label</key>
+	<string>org.lefttosolve.470night.ceiling0504</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Users/drewregnier/.cache/lefttosolve470/python/bin/python</string>
+		<string>-B</string>
+		<string>/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/night/ceiling.py</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StandardErrorPath</key>
+	<string>/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/night/ceiling0504.err</string>
+	<key>StandardOutPath</key>
+	<string>/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/night/ceiling0504.log</string>
+</dict>
+</plist>

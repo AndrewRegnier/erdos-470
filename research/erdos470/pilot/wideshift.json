@@ -1,0 +1,11 @@
+{
+  "title": "Switching primes at a deficiency-one prefix",
+  "status": "ordinary proof for review",
+  "summary": "Two congruences supply a translation with sufficient overlap in the wider three-factor range. Extends both logarithmic coefficients to any fixed value below 10.",
+  "next": "Assumes the stated prefix and deficiency bounds. The three-factor product still has a size ceiling. Outside Lean.",
+  "counts": {
+    "cyclic_checks": 100000,
+    "zero_identities": 2376,
+    "quotient_tests": 567
+  }
+}

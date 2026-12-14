@@ -1,0 +1,11 @@
+{
+  "title": "Density · below 0.156031 per million odds",
+  "status": "computer-assisted upper bound",
+  "summary": "Using Fang’s exclusion through 10²¹, the asymptotic share of odd weird numbers among odd integers is at most 0.00001560303%.",
+  "next": "Selected rows checked independently of the C++ recurrence implementation. No end-to-end independent replay or Lean verification.",
+  "counts": {
+    "steps": 2000000,
+    "grid_cells": 76003480,
+    "full_grid_controls": 1020118
+  }
+}

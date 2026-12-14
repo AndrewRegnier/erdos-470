@@ -1,0 +1,4 @@
+actual transitions {'power': 157, 'empty': 49, 'prefix': 10} abundant control 120015
+32 6 [945] {'short': 1, 'power': 1, 'prefix': 1}
+180 19 [945] {'short': 1, 'power': 1, 'prefix': 1}
+900 46 [945, 7425, 8925, 32445] {'short': 1, 'power': 4, 'prefix': 4}

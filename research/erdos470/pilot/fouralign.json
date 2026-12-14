@@ -1,0 +1,12 @@
+{
+  "title": "Four remaining factors and a parity contradiction",
+  "status": "ordinary proof for review",
+  "summary": "At arbitrary excess the two-power bound reaches log U ≤ 5.04·2^.5577 B² for rough U and 5.04Y with a qualifying small-prime part. If four remaining factors align too closely, an integer polynomial would be constant, contradicting parity.",
+  "next": "Covers the beginning of the four-factor range. No effective threshold. Outside Lean.",
+  "counts": {
+    "coefficient_tests": 1536,
+    "parity_patterns": 128,
+    "grid_spacings": 79800,
+    "layer_examples": 210
+  }
+}

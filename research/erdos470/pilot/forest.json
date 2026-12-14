@@ -1,0 +1,11 @@
+{
+  "title": "Shifted prime factors · unrestricted multiples",
+  "status": "ordinary proof and finite example",
+  "summary": "For any ε > 0 there are arbitrarily large deficient odd b such that every odd weird multiple needs more than b^(1−ε) additional primes. A 256-digit example requires over 1.45 × 10¹⁶⁶.",
+  "next": "These are constructed divisors. No argument forces an arbitrary candidate to contain one. No Lean verification.",
+  "counts": {
+    "example_digits": 256,
+    "example_primes": 48,
+    "chains": 8
+  }
+}

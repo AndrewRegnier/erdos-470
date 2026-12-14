@@ -1,0 +1,11 @@
+{
+  "title": "Small excess · recovering primes on both sides",
+  "status": "ordinary proof for review",
+  "summary": "The growth factor drops from 2 to 1.801938, raising the uniform saving coefficient from 0.72134 to 0.84909. Odd excess-two solutions through X with at most (log log X)/log 2 linear primes number at most √X exp(−(log X)^0.15) eventually.",
+  "next": "Uses the earlier prefix and shifted-prime estimates. No effective cutoff, exclusion of isolated solutions or Lean check.",
+  "counts": {
+    "partitions": 186186,
+    "index_tests": 1260,
+    "primitive_examples": 673
+  }
+}

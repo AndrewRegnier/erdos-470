@@ -1,0 +1,49 @@
+29 31 (2, 6, 14, 18, 26) 0.001 {'nodes': 243, 'final primes': 2} complete
+23 37 (2, 6, 14, 18) 0.001 {'nodes': 403, 'final primes': 5} complete
+23 31 (2, 6, 14, 18) 0.017 {'nodes': 5968, 'final primes': 92} complete
+23 29 (2, 6, 14, 18) 0.118 {'nodes': 38376, 'final primes': 2406} complete
+19 43 (2, 6, 14, 18, 42) 0.001 {'nodes': 279, 'final primes': 2} complete
+19 41 (2, 6, 14, 18) 0.005 {'nodes': 1649, 'final primes': 28} complete
+19 37 (2, 6, 14, 18, 42) 0.017 {'nodes': 5624, 'final primes': 134} complete
+19 31 (2, 6, 14, 18) 0.161 {'nodes': 51438, 'final primes': 2956} complete
+19 29 (2, 6, 14, 18) 0.58 {'nodes': 179094, 'final primes': 15524} complete
+19 23 (2, 6, 14, 18) 1.65 {'nodes': 500001, 'final primes': 66923} open budget
+17 47 (2, 6, 14) 0.0 {'nodes': 78, 'final primes': 1} complete
+17 43 (2, 6, 14) 0.007 {'nodes': 2413, 'final primes': 37} complete
+17 41 (2, 6, 14) 0.021 {'nodes': 6707, 'final primes': 233} complete
+17 37 (2, 6, 14) 0.112 {'nodes': 35239, 'final primes': 2453} complete
+17 31 (2, 6, 14) 0.568 {'nodes': 174335, 'final primes': 16160} complete
+17 29 (2, 6, 14) 1.499 {'nodes': 454442, 'final primes': 45671} complete
+17 23 (2, 6, 14) 1.654 {'nodes': 500001, 'final primes': 78201} open budget
+17 19 (2, 6, 14) 1.633 {'nodes': 500001, 'final primes': 73129} open budget
+13 67 (2, 6, 18) 0.001 {'nodes': 385, 'final primes': 5} complete
+13 61 (2, 6, 18) 0.007 {'nodes': 2154, 'final primes': 47} complete
+13 59 (2, 6, 18) 0.025 {'nodes': 7794, 'final primes': 167} complete
+13 53 (2, 6, 18) 0.057 {'nodes': 18207, 'final primes': 942} complete
+13 47 (2, 6, 18) 0.332 {'nodes': 102669, 'final primes': 8288} complete
+13 43 (2, 6, 18) 0.807 {'nodes': 246247, 'final primes': 22938} complete
+13 41 (2, 6, 18) 1.105 {'nodes': 329578, 'final primes': 32245} complete
+13 37 (2, 6, 18, 36) 1.77 {'nodes': 500001, 'final primes': 54497} open budget
+13 31 (2, 6, 18, 36) 1.674 {'nodes': 500001, 'final primes': 79832} open budget
+13 29 (2, 6, 18) 1.624 {'nodes': 500001, 'final primes': 74249} open budget
+13 23 (2, 6, 18) 1.6 {'nodes': 500001, 'final primes': 72566} open budget
+13 19 (2, 6, 18) 1.633 {'nodes': 500001, 'final primes': 74118} open budget
+11 101 (2, 6, 26) 0.0 {'nodes': 30, 'final primes': 1} complete
+11 97 (2, 6, 26) 0.001 {'nodes': 429, 'final primes': 9} complete
+11 89 (2, 6, 26) 0.005 {'nodes': 1663, 'final primes': 45} complete
+11 83 (2, 6, 26) 0.015 {'nodes': 4874, 'final primes': 159} complete
+11 79 (2, 6, 26) 0.05 {'nodes': 15697, 'final primes': 513} complete
+11 73 (2, 6, 26) 0.167 {'nodes': 51902, 'final primes': 3137} complete
+11 71 (2, 6, 26) 0.311 {'nodes': 91711, 'final primes': 7596} complete
+11 67 (2, 6, 26) 0.743 {'nodes': 212876, 'final primes': 19535} complete
+11 61 (2, 6, 26) 1.132 {'nodes': 333866, 'final primes': 30518} complete
+11 59 (2, 6, 26) 1.675 {'nodes': 500001, 'final primes': 48511} open budget
+11 53 (2, 6, 26) 1.698 {'nodes': 500001, 'final primes': 54308} open budget
+11 47 (2, 6, 26) 1.641 {'nodes': 500001, 'final primes': 74519} open budget
+11 43 (2, 6, 26) 1.629 {'nodes': 500001, 'final primes': 66734} open budget
+11 41 (2, 6, 26) 1.67 {'nodes': 500001, 'final primes': 70011} open budget
+11 37 (2, 6, 26) 1.623 {'nodes': 500001, 'final primes': 72487} open budget
+11 31 (2, 6, 26) 1.633 {'nodes': 500001, 'final primes': 67997} open budget
+11 29 (2, 6, 26) 1.663 {'nodes': 500001, 'final primes': 71075} open budget
+11 23 (2, 6) 1.664 {'nodes': 500001, 'final primes': 77414} open budget
+11 19 (2, 6) 1.708 {'nodes': 500001, 'final primes': 82804} open budget

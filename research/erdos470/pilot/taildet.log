@@ -1,0 +1,12 @@
+() 1 1 strictly above 11547/10000
+(3,) 1 2 strictly above 16329/10000
+(5,) 1 4 strictly above 13731/10000
+(7,) 1 6 strictly above 12961/10000
+(3, 5) 17/20 8 strictly above 769/400
+(3, 7) 69/100 12 strictly above 809/400
+(3, 5, 7) 33/50 48 strictly above 23947/10000
+(3, 5, 7, 11) 67/100 480 strictly above 1658/625
+(3, 5, 7, 11, 13) 33/50 5760 strictly above 29109/10000
+equal ratio 23625 48825 2670 5518
+Counter({'pairs': 8911, 'unequal': 7828})
+repunit control 80 200

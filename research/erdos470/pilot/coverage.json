@@ -1,0 +1,13 @@
+{
+  "title": "Cutoff-independent coverage",
+  "status": "screened",
+  "counts": {
+    "proofs": 5442,
+    "files_with_boxes": 5358,
+    "reductions": 3131,
+    "distinct_boxes": 498157,
+    "excluded_by_index": 0
+  },
+  "summary": "Exact abundancy bounds exclude 0 of 498,157 distinct literal boxes at every size. Boxes can overlap within a proof.",
+  "next": "The closest case led to the two-prime test. Extend the parser to the other proof formats."
+}

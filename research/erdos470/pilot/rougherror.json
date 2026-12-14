@@ -1,0 +1,9 @@
+{
+  "title": "Large least prime · relative excess",
+  "status": "asymptotic argument",
+  "summary": "For every sufficiently B-rough weird N the relative excess is at most exp(−B² + B² exp(−c √log B)) for some c > 0.",
+  "next": "The bound still permits absolute excess two. The threshold is asymptotic.",
+  "counts": {
+    "illustrative_scales": 4095
+  }
+}

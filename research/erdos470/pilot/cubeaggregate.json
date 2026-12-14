@@ -1,0 +1,11 @@
+{
+  "title": "Cube-root count across squarefree parts",
+  "status": "ordinary proof for review",
+  "summary": "At excess two, at most X^(1/3+o(1)) odd solutions up to X have squarefree part at most X^(1/3), or have at most two odd exponents. The argument extends to odd weird numbers of subpower excess.",
+  "next": "Larger squarefree parts with three or more odd exponents remain outside the cube-root estimate. This allows isolated solutions. Outside Lean.",
+  "counts": {
+    "pair_endpoints": 5342,
+    "spacing_bins": 6373,
+    "mixed_checks": 19638
+  }
+}

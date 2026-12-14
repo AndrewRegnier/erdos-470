@@ -1,0 +1,14 @@
+{
+  "title": "First return to the minimum deficiency",
+  "status": "ordinary proof and integer certificate",
+  "summary": "A weird multiple of the twelve-prime core needs at least 2,213,198,634,604,210,070,396 fresh primes. Under the support cap an adjacent prime-factor ratio exceeds 10^88.",
+  "next": "Investigate two fresh primes when at least one exponent exceeds one.",
+  "counts": {
+    "minimum_new_primes": "2213198634604210070396",
+    "minimum_first_prefix": "40220364280945864781887145941791903775953452260143834691167373868143617954163601467078203",
+    "minimum_fresh_prime": "1522576146025377",
+    "conditional_cap": "3983757542287578126703",
+    "conditional_excess_power": "194761479845170486194584",
+    "pair_divisors": 32
+  }
+}

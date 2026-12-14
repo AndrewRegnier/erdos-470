@@ -1,0 +1,10 @@
+{
+  "title": "Shifted primes · minimum size",
+  "status": "ordinary asymptotic argument",
+  "summary": "For large B a weird N with primes ≥ B requires log N ≥ (1.4634687…−o(1)) B². Squarefree N requires log N > B^(2+10⁻⁷).",
+  "next": "Determine what additional restrictions come from even exponents.",
+  "counts": {
+    "sample_sources": 23715,
+    "sample_receivers": 10520
+  }
+}

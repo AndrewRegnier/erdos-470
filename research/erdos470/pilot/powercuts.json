@@ -1,0 +1,10 @@
+{
+  "title": "Excess two · bound on individual prime powers",
+  "status": "elementary proof for review",
+  "summary": "For N=p m² odd of excess two with p prime and p∤m, every exact power q^j in m is strictly below (5/2)m^(66/95). No size or factor-count limit.",
+  "next": "The eight interval checks passed. The result leaves smaller powers and higher odd exponents of p open. No Lean verification.",
+  "counts": {
+    "intervals": 8,
+    "exponents_checked": 3
+  }
+}

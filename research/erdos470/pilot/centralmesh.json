@@ -1,0 +1,12 @@
+{
+  "title": "Arbitrary prime spacing after a dense prefix",
+  "status": "ordinary proof for review",
+  "summary": "A central interval suffices to insert the first product scale. The missing fraction stays small across multiple distant prime powers. Extends the two logarithmic coefficients from 5.15625 to any fixed value below 6.",
+  "next": "Requires a dense initial set, controlled tail count and final deficiency, with a separate deficiency-one condition for squares. Outside Lean.",
+  "counts": {
+    "tent_centers": 48,
+    "widths": 2000,
+    "vertex_checks": 1095,
+    "finite_intervals": 302
+  }
+}

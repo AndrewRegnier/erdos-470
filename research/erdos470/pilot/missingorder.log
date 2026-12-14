@@ -1,0 +1,2 @@
+Counter({'inputs': 4684278, 'cosets': 1660883})
+Counter({'classes': 4040088, 'excluded': 2008426, 'rows': 468, 'testers': 156, 'below quarter': 0})

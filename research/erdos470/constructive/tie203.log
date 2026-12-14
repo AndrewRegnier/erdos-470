@@ -1,0 +1,16 @@
+c70d3a059950f03f64118c5403afa8d473afad3927c4afd8db30c458db540075  tie203.cpp
+K 3000 nodes 12888 modular-reject 16993 flags 0
+
+real	0m0.008s
+user	0m0.005s
+sys	0m0.004s
+K 8000 nodes 264308 modular-reject 354485 flags 0
+
+real	0m0.076s
+user	0m0.225s
+sys	0m0.004s
+K 12000 nodes 1317940 modular-reject 1726549 flags 0
+
+real	0m0.466s
+user	0m1.093s
+sys	0m0.004s

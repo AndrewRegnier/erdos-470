@@ -1,0 +1,9 @@
+{
+  "title": "Excess two · dominant-prime cofactor",
+  "status": "computer-assisted exclusion",
+  "summary": "For N=pm with p prime larger than m, every exact power Q in m with base ≤10⁹ must satisfy 3Q² < 2m.",
+  "next": "Larger bases and balanced powers remain possible.",
+  "counts": {
+    "classes_eliminated": 1741
+  }
+}

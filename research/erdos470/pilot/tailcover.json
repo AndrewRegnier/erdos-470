@@ -1,0 +1,11 @@
+{
+  "title": "Concentration with small prime factors",
+  "status": "asymptotic proof for review",
+  "summary": "For each fixed odd deficient w and Y=B^(2w/σ(w)), all weird candidates with small-prime part w and log(N/excess)≤1.1547Y share a divisor of log size at least (1−o(1))Y. Exceptions to divisibility have upper density at most exp(−(1.1547−o(1))Y)/w.",
+  "next": "Absolute density, with no assurance any candidates exist. The note also treats varying w. Finite checks cover arithmetic only. No Lean verification.",
+  "counts": {
+    "decodings": 19959,
+    "windows": 7452,
+    "price_checks": 10000
+  }
+}

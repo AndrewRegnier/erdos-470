@@ -1,0 +1,10 @@
+{
+  "title": "Seven-prime odd weird squares exceed 10⁹⁰",
+  "status": "conditional computational result",
+  "summary": "The five remaining square cases under the earlier reductions are excluded through 10⁹⁰ by a congruence sieve and prime-pair checks.",
+  "next": "Higher squares and nonsquare candidates remain open.",
+  "counts": {
+    "root_tests": 185699,
+    "root_rejections": 181891
+  }
+}

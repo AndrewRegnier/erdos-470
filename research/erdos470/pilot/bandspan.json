@@ -1,0 +1,9 @@
+{
+  "title": "Divisor sums · shorter uncovered ends",
+  "status": "asymptotic proof for review",
+  "summary": "A dense prime band supplies a central interval using pairs of products with a shared factor. For sufficiently rough candidates the uncovered ends have length O(P² (log log P)²) in some band starting at P.",
+  "next": "A least odd weird number then needs small excess or a separated large prime. Nine seed tests passed. No explicit starting threshold or Lean verification.",
+  "counts": {
+    "seed_tests": 9
+  }
+}

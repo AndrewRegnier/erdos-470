@@ -1,0 +1,13 @@
+{
+  "title": "Neighboring divisor layers at a second width failure",
+  "status": "ordinary proof and integer certificate",
+  "summary": "Any odd weird multiple of the 12-prime core needs at least 2,213,198,634,604,210,070,395 new primes. Through 3,983,757,542,287,578,126,703 new primes its excess exceeds (4m)^2213198634604210070393 and two consecutive new primes must have ratio greater than 5m \u2212 h.",
+  "next": "Handle the top layer when the prefix deficiency returns to h and the next prime lies beyond the group.",
+  "counts": {
+    "minimum_new_primes": "2213198634604210070395",
+    "conditional_maximum_new_primes": "3983757542287578126703",
+    "excess_base": "45579433869455962370383012027152701131117164",
+    "excess_exponent": "2213198634604210070393",
+    "minimum_gap_factor": "56974292336819952962974338636671667993755673"
+  }
+}

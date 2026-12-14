@@ -1,0 +1,8 @@
+def5 50 72571251 4.1 us/node 297.9 cpu seconds
+fresh22 1 7703284 4.05 us/node 31.2 cpu seconds
+new7 32 180924230 7.19 us/node 1301.2 cpu seconds
+pos5 61 36285280 7.37 us/node 267.6 cpu seconds
+signed7 207 21712933 7.64 us/node 165.8 cpu seconds
+work factor 1 hours serial and 12 slots (0.573, 0.091)
+work factor 3 hours serial and 12 slots (1.72, 0.272)
+work factor 10 hours serial and 12 slots (5.732, 0.907)

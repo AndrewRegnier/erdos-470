@@ -1,0 +1,10 @@
+{
+  "title": "Dominant prime · 330 trillion large primes at quotient three",
+  "status": "computer-assisted proof for review",
+  "summary": "For odd excess two n=pm with prime p>m>1 and q² exactly dividing m, either 2m>51q⁴ or m has over 330 trillion primes above 10¹⁰ and n>10^21600000000000000.",
+  "next": "This leaves unbounded ranks and the other constructions open. Uses explicit prime progression bounds. Outside Lean.",
+  "counts": {
+    "surviving_classes": 141336,
+    "projection_checks": 148
+  }
+}

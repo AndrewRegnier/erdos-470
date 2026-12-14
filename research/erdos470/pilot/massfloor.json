@@ -1,0 +1,9 @@
+{
+  "title": "Density · false positives at every large cutoff",
+  "status": "asymptotic proof for review",
+  "summary": "Even pseudoperfect numbers pass the small-divisor filter with density at least exp(−C√(log X log log X)) for large X. An explicit example passes at 10²¹.",
+  "next": "The upper bound has the same logarithmic order. A stronger filter needs further information about divisor sums. No Lean verification.",
+  "counts": {
+    "example_excess": 102690
+  }
+}

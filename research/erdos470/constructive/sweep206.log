@@ -1,0 +1,13 @@
+044a8b2c0a5095136fc3324d9bf0cc2b772efb8ad0bc1adfd4aea6a058511611  sweep206.cpp
+MISS 441 5 E 36 D 141 G 8 P 7 Q 49 primitive 1
+MISS 585 7 E 546 D 78 G 2 P 13 Q 13 primitive 1
+MISS 3675 13 E 3402 D 282 G 2 P 7 Q 49 primitive 0
+MISS 6075 7 E 5222 D 866 G 2 P 5 Q 243 primitive 0
+MISS 10725 17 E 10326 D 618 G 2 P 13 Q 25 primitive 1
+MISS 11385 37 E 11142 D 306 G 2 P 23 Q 23 primitive 1
+MISS 26325 193 E 26266 D 136 G 2 P 13 Q 81 primitive 1
+through 10000000 trials 685765 misses 179180 prim 179039 pmiss 2835 large 327 plarge 176 full 159 pfull 159 needtop 0 hits 0 half 0 best 9999993 3333327/6666658
+
+real	0m40.316s
+user	0m40.262s
+sys	0m0.053s

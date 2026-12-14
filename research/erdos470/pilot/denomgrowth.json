@@ -1,0 +1,10 @@
+{
+  "title": "All excesses · reduced denominator bound",
+  "status": "ordinary proof with arithmetic controls",
+  "summary": "For every primitive odd weird n, its reduced abundancy denominator K satisfies log n = O(K^(1/8) log K). A stronger conditional result forces matching mass in exact squares and fourth powers.",
+  "next": "Control the mutual divisibility between the two prime families. Arbitrary weird multiples remain outside the bound.",
+  "counts": {
+    "controls": 53124,
+    "primitive_abundant": 89
+  }
+}

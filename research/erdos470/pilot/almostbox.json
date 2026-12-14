@@ -1,0 +1,10 @@
+{
+  "title": "Odd almost-perfect numbers · seven primes, eleven without 3",
+  "status": "computer-assisted exclusion",
+  "summary": "Every odd M>1 with σ(M)=2M−1 needs at least seven distinct primes, and eleven if 3 is absent. A dominant linear prime in an excess-two witness forces at least twelve distinct primes overall.",
+  "next": "The pair filters agree and share the prefix search. Rank seven including 3 and rank eleven excluding 3 are open.",
+  "counts": {
+    "rank_cases": 16,
+    "pair_filters": 2
+  }
+}

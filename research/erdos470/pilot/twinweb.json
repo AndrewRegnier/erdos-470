@@ -1,0 +1,10 @@
+{
+  "title": "Excess two · twin Pell index needs 200 primes",
+  "status": "computer-assisted exclusion",
+  "summary": "At parameter k=1 the twin-prime construction requires at least 200 distinct prime factors of its Pell index, up from 27. The index exceeds 7 × 10^533.",
+  "next": "Larger indices, other parameters and other constructions remain open.",
+  "counts": {
+    "forced_implications": 1592,
+    "rank_vectors": 3995
+  }
+}

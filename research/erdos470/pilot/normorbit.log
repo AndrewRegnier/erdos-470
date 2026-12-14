@@ -1,0 +1,11 @@
+local tests by (quadratic sign, forbidden) [((-1, False), 1948), ((-1, True), 7178), ((1, False), 1716), ((1, True), 6546)]
+odd norm valuation checks 4167
+d, simultaneous exclusions, group size 3 4 12
+d, simultaneous exclusions, group size 5 8 40
+d, simultaneous exclusions, group size 7 12 84
+d, simultaneous exclusions, group size 11 20 220
+d, simultaneous exclusions, group size 15 16 240
+d, simultaneous exclusions, group size 21 24 504
+d, simultaneous exclusions, group size 35 48 1680
+d, simultaneous exclusions, group size 105 96 10080
+harmonic comparisons 2400

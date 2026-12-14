@@ -1,0 +1,13 @@
+{
+  "title": "Deficiency-six returns after a prime gap",
+  "status": "computer-assisted exclusion",
+  "summary": "Returning to deficiency six with every new prime above the core requires at least eight distinct new primes for 15, six for 315 and five for 1155. With only odd new exponents the bound for 15 rises to ten.",
+  "next": "Larger supports remain open. Two traversals agreed at five new primes above 315. No Lean verification.",
+  "counts": {
+    "positive_controls": 2,
+    "complete_ranks": 16,
+    "refined_boxes": 2636505,
+    "original_boxes": 5506307,
+    "odd_rank9_boxes": 2413155
+  }
+}

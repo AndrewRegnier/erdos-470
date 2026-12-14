@@ -1,0 +1,11 @@
+{
+  "title": "Balanced factors · recursive count at fixed squarefree part",
+  "status": "ordinary proof for review",
+  "summary": "For odd n up to X with fixed nonzero offset and prescribed squarefree part, the count is at most X^(0.188263+o(1)), improving 3/14. For odd offsets this counts the entire family.",
+  "next": "This is a counting estimate. It permits isolated solutions and does not sum over unrestricted squarefree parts at excess two. Outside Lean.",
+  "counts": {
+    "congruences": 108162,
+    "pair_checks": 21145,
+    "grid_points": 570
+  }
+}

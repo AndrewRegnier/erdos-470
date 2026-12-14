@@ -1,0 +1,10 @@
+{
+  "title": "Where divisor sums must be missing at arbitrary excess",
+  "status": "ordinary proof for review",
+  "summary": "If deleting two full prime powers from a primitive odd weird number leaves U≥10⁶ and N>10⁶ U^(26/3), more than U^(14/15)/500 sums of divisors of U must be missing. A free carry also gives a localized 80% missing interval under the stated small-hole hypothesis.",
+  "next": "No general upper bound rules out this concentration yet. Synthetic checks only, outside Lean.",
+  "counts": {
+    "synthetic_inputs": 6,
+    "expansions": 12000
+  }
+}

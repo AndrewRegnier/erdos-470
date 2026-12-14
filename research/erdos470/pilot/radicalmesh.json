@@ -1,0 +1,10 @@
+{
+  "title": "Small excess · arbitrary prime support",
+  "status": "ordinary mathematical argument",
+  "summary": "At most Y X^(1/2+o(1)) weird numbers through X have excess ≤ Y. The bound treats all positive errors jointly.",
+  "next": "The fixed-excess square-root exponent was already known. The estimate does not imply finiteness.",
+  "counts": {
+    "primitive_controls": 323,
+    "ceiling": 65536
+  }
+}

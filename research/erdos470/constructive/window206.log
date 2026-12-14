@@ -1,0 +1,15 @@
+63f5332c95869313c9e0b994466ed8f88da7d6c377a6acc8f83b3a35c8a27df2  window206.cpp
+NO c 1071 a 5 e 522 g 3 primitive 1
+NO c 3735 a 7 e 126 g 88 primitive 1
+NO c 4005 a 7 e 90 g 100 primitive 1
+hard c 42975 a 7 e 17358 g 13 l 17190 R 34401 primitive 0
+hard c 43425 a 7 e 17506 g 15 l 17366 R 34757 primitive 0
+hard c 44325 a 7 e 17802 g 19 l 17733 R 35469 primitive 0
+hard c 98595 a 107 e 61758 g 4 l 48515 R 97341 primitive 1
+hard c 98595 a 109 e 59250 g 4 l 48515 R 97341 primitive 1
+hard c 98595 a 113 e 54234 g 4 l 48515 R 97341 primitive 1
+total 685765 no 216373 prim 5733 E<L 165063 prim 10161 badlift 261449 prim 10130 close 101035 prim 171
+
+real	0m41.350s
+user	0m41.277s
+sys	0m0.056s

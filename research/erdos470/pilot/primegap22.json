@@ -1,0 +1,10 @@
+{
+  "title": "Prime squarefree part · deficiency exponent 22/13",
+  "status": "asymptotic proof for review",
+  "summary": "For odd excess-two N=p^h m² with p prime, h odd and p∤m, distinct p with 2m²−σ(m²) ≤ p^(22/13−ε) have convergent reciprocal sum for every fixed ε>0.",
+  "next": "No least-prime or factor-count assumption. Individual candidates and the larger-deficiency range remain open. No Lean verification.",
+  "counts": {
+    "parity_tests": 9145,
+    "elimination_tests": 42811
+  }
+}

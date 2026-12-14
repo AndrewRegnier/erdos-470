@@ -1,0 +1,9 @@
+{
+  "title": "Excess two · unrestricted count",
+  "status": "draft proof for review",
+  "summary": "The proposed bound is O(√X / (log X)^0.04) for all odd solutions through X. It uses the powers of two contributed by omitted primes.",
+  "next": "Even one solution would settle existence. This estimate does not exclude isolated solutions.",
+  "counts": {
+    "modulus_checks": 1136
+  }
+}

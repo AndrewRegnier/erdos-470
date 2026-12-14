@@ -1,0 +1,10 @@
+{
+  "title": "Excess two · dominant prime",
+  "status": "conditional size bound",
+  "summary": "For n = mp of excess 2 with prime p > m > 1, any exact power Q in m satisfying 3Q² ≥ 2m forces n > 10^1727.",
+  "next": "Investigate cofactors with every exact prime power below that threshold.",
+  "counts": {
+    "surviving_bases": 1501,
+    "minimum_positive_index_for_survivors": 221760
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Rough abundant numbers · a power bound on divisor-sum primes",
+  "status": "ordinary proof for review",
+  "summary": "For least prime P sufficiently large, log n ≤ P^(4−ε) forces more than P^(ε/100000) distinct primes in σ(n), for fixed 0<ε≤1. The same power bound with ε=1 holds at bounded exponents without a size limit.",
+  "next": "With unrestricted size and exponents the lower bound is (1−o(1)) log P / log log P. Small P and larger divisor-sum support remain open. Outside Lean.",
+  "counts": {
+    "crt_checks": 331,
+    "root_lifts": 530,
+    "packing_checks": 2000,
+    "mass_checks": 20188
+  }
+}

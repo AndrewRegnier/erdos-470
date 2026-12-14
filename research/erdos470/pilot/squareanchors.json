@@ -1,0 +1,12 @@
+{
+  "title": "All excesses · odd square multiples of 15 or 21",
+  "status": "computer-assisted exclusion",
+  "summary": "No odd weird square through 10⁶⁰ is divisible by 15 or 21. The argument uses divisor intervals for large excesses and tests the remaining holes exactly.",
+  "next": "This uses the earlier small-excess exclusion. Other supports, larger squares and nonsquares remain open.",
+  "counts": {
+    "seeds": 171,
+    "deficiency_nodes": 50684,
+    "hole_rows": 130,
+    "excess_nodes": 118001
+  }
+}

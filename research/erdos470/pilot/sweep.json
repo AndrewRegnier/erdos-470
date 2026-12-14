@@ -1,0 +1,13 @@
+{
+  "title": "Two fresh prime powers",
+  "status": "exact replay",
+  "summary": "Excluded odd weird extensions of 90,608 fixed cores by any two fresh odd prime powers. Variable slots use their minimum exponents.",
+  "next": "Extend the exponent analysis to variable core slots. The layer lemma has a separate Lean check.",
+  "counts": {
+    "cores": 90608,
+    "covered": 90608,
+    "unresolved": 0,
+    "p_checks": 6704854,
+    "edge_checks": 3536743
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Odd crossing parity restrictions",
+  "status": "proved necessary condition",
+  "summary": "For odd w, crossing deficits at 2, 3, 5 and 7 are at least 2; deficit 2 forces specific small divisors.",
+  "next": "Use the forced divisors together with missing subset sums or larger deficits; this does not exclude odd weird numbers.",
+  "counts": {
+    "odd_bases_tested": 2500,
+    "bases_missing_target": 2493,
+    "crossing_primes_checked": 4,
+    "h2_restrictions_checked": 4
+  }
+}

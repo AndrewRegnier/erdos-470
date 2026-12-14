@@ -1,0 +1,9 @@
+{
+  "title": "Rough weird numbers · weighted shifted primes",
+  "status": "ordinary asymptotic argument",
+  "summary": "Every weird N supported on primes ≥ B has σ(N)/N−2 ≤ exp(−(1.468535356−o(1)) B²). The prime source fraction is at least 0.554378 asymptotically.",
+  "next": "The bound still allows tiny absolute excess. Rational arithmetic verifies the numerical constants.",
+  "counts": {
+    "bins": 110
+  }
+}

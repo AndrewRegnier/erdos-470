@@ -1,0 +1,11 @@
+{
+  "title": "A distant prime after three or four clustered factors",
+  "status": "ordinary proof for review",
+  "summary": "The missing fraction stays below m^(−1/2+o(1)) under the stated hypotheses even at integer-power scales. A polynomial divisibility test eliminates the last slope family.",
+  "next": "Requires a dense prefix and small positive final deficiency. See farall for the extension to larger clusters. Outside Lean.",
+  "counts": {
+    "slope_patterns": 7862,
+    "division_patterns": 30,
+    "synthetic_polynomials": 1212
+  }
+}

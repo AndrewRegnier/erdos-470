@@ -1,0 +1,10 @@
+{
+  "title": "Scaled digit layers",
+  "status": "Lean checked",
+  "summary": "A scaled digit layer preserves subset-sum coverage when each digit fits within its allowance plus earlier digits and the initial scaled allowance fits the existing interval; the result extends to a finite sequence of layers.",
+  "next": "Establish the digit and insertion hypotheses for the two-tail divisor layers and connect them to the exclusion argument.",
+  "counts": {
+    "checked_theorems": 3,
+    "unexpected_axioms": 0
+  }
+}

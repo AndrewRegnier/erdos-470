@@ -1,0 +1,21 @@
+{
+  "title": "Small-excess boundary",
+  "status": "exact replay",
+  "summary": "Below the least new prime, the excess is representable exactly when it is a subset sum of core divisors.",
+  "next": "Use the exact criterion at remaining low-excess cases; no general odd-gap exclusion is proved.",
+  "counts": {
+    "boundary_cases": 2,
+    "core_representable": 2
+  },
+  "examples": {
+    "first": {
+      "m": 45,
+      "p": 7,
+      "q": 103,
+      "excess": 6,
+      "low": 12,
+      "high": 21,
+      "core_hit": true
+    }
+  }
+}

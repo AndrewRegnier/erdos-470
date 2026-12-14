@@ -1,0 +1,11 @@
+{
+  "title": "Which gaps can produce an odd weird number?",
+  "status": "ordinary proof for review",
+  "summary": "A construction with an arbitrary coprime block and one final prime power above the excess needs a divisor-sum gap at least as large as the initial deficiency. A divisor ratio inequality restricts such gaps.",
+  "next": "Other missing sums remain possible. Arithmetic tests only, outside Lean.",
+  "counts": {
+    "positive_cuts": 210366,
+    "mesh_checks": 115019,
+    "interval_models": 4148255
+  }
+}

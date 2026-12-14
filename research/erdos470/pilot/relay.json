@@ -1,0 +1,10 @@
+{
+  "title": "A further gap from partial divisor sums",
+  "status": "conditional argument",
+  "summary": "Under the support cap, a group with two or more distinct primes forces a later prime-factor ratio above 10^175.",
+  "next": "Treat a group consisting of one higher prime power, or recover coverage beyond the new gap.",
+  "counts": {
+    "ratio_floor": "61280727896942498424533778674166662877431409397879545287263762001960317924117489697046612072000383471431335848002585688738960492831486910345224039935971250625845693346275741875",
+    "minimum_group_primes": 2
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Size bound · all exponents",
+  "status": "asymptotic proof for review",
+  "summary": "For any least odd weird n, let L be the rounded-up base-two logarithm of the reduced denominator of σ(n)/n. Then log n = O(L² / log log L), with no exponent cap.",
+  "next": "This improves the earlier quadratic bound. At excess two the denominator equals n, so the estimate leaves that case open. No Lean verification.",
+  "counts": {
+    "order_checks": 1954,
+    "overlap_terms": 60,
+    "single_terms": 72
+  }
+}

@@ -1,0 +1,8 @@
+outside 79119 3287260 1982331
+outcheck 67318 10610242 1640543
+middle 262146 15765398 49934873
+midcheck 254019 160042841 42185171
+curve {'width': 1952624233735, 'near': 5356069444, 'strips': 2493344458, 'points': 62162403348, 'passed': 21410501, 'checked': 7255431, 'powers': 500398348}
+euclid {'near': 2680463481, 'blocks': 3148028388, 'visits': 6120957269, 'checked': 3106562, 'steps': 210355395}
+audit618 verified four groups
+cross verified four groups

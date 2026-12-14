@@ -1,0 +1,7 @@
+balanced seeds [(-29, 3), (-5, 1), (5, 1), (29, 3)]
+7 0 7 16
+13 0 7 16
+23 1 4 0
+29 1 4 0
+backward checks passed
+unit periods and quotient 75 passed

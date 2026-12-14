@@ -1,0 +1,3 @@
+6 14700889159267 {'boxes': 1172, 'span': 7270045722557, 'capped': 1172, 'bounded_span': 7270045722557} {'width': 139119874886, 'maximum_r': 266815714379136607575814, 'free': 4, 'q_exponent': 50, 'all_exponents': 450} exceptions 0
+18 21014391932016 {'boxes': 2175, 'span': 11158995843345, 'capped': 2175, 'bounded_span': 11158995843345} {'width': 139119874886, 'maximum_r': 431345017591331276670467, 'free': 5, 'q_exponent': 91, 'all_exponents': 1809} exceptions 0
+2 1079433638458809 {'boxes': 12461, 'span': 1051038668458234, 'capped': 12459, 'bounded_span': 1051032974483546} {'width': 44703343102811, 'maximum_r': 67803118255550677929003733007, 'free': 7, 'q_exponent': 387, 'all_exponents': 7769} exceptions 2

@@ -1,0 +1,16 @@
+96159fc390a37df7d75eef21f55178f7ab59a21ab0d1e1916cd0698f6ab20f3e  cutoff199.cpp
+K 1000 nodes 93745 gap_units 1305444296098493 k 963 powers 9 5 7 107
+
+real	0m0.011s
+user	0m0.026s
+sys	0m0.002s
+K 3000 nodes 10513391 gap_units 518590235813876 k 2723 powers 3 5 7 11 389
+
+real	0m0.830s
+user	0m5.616s
+sys	0m0.044s
+K 5000 nodes 148745334 gap_units 418433323317631 k 4279 powers 3 5 7 11 389
+
+real	0m19.515s
+user	1m58.412s
+sys	0m0.004s

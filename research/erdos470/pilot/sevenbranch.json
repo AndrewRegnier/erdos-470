@@ -1,0 +1,10 @@
+{
+  "title": "Second prime 7 · support pairs",
+  "status": "partial exclusion",
+  "summary": "For a primitive candidate with 9 present and the stated prime bounds, 15 of 49 pairs remain. None can be a square.",
+  "next": "Resolve excess 2, 6, 14, 18 or 26 in the remaining pairs.",
+  "counts": {
+    "initial_pairs": 49,
+    "remaining_pairs": 15
+  }
+}

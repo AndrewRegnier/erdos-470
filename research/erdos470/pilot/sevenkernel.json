@@ -1,0 +1,9 @@
+{
+  "title": "Odd exponents · excess 2 and 18",
+  "status": "ordinary proof",
+  "summary": "For an odd integer of excess 2 or 18 with only one odd prime exponent, the corresponding prime is ±1 modulo 8 and differs from 7.",
+  "next": "With the earlier excess-18 prefix bounds, at least one prime beyond 19 has odd exponent. Multiple odd exponents remain open.",
+  "counts": {
+    "excesses": 2
+  }
+}

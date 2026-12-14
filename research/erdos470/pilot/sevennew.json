@@ -1,0 +1,11 @@
+{
+  "title": "Second prime 7 · support pairs",
+  "status": "partial exclusion",
+  "summary": "Under the stated prime bounds, 6 of 49 pairs remain. Excesses 14 and 26 are excluded.",
+  "next": "Test the remaining exact equations.",
+  "counts": {
+    "initial_pairs": 49,
+    "remaining_pairs": 6,
+    "remaining_targets": 12
+  }
+}

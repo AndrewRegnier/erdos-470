@@ -1,0 +1,11 @@
+{
+  "title": "Normalized excess two · prime-power extensions",
+  "status": "ordinary proof and integer certificates",
+  "summary": "For the specified square reduced cofactor, any weird extension requires 100000 < p ≤ 2^320 and odd exponent ≥129. The exceptional square at 3⁵ gives a divisor representation.",
+  "next": "Only the reduced denominators are proved finite. Arbitrary cofactors and other normalized excesses remain open.",
+  "counts": {
+    "primes": 9591,
+    "classes": 12319,
+    "short_exponents": 63
+  }
+}

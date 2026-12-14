@@ -1,0 +1,11 @@
+{
+  "title": "Dominant prime · quotients 51 and 75 excluded",
+  "status": "ordinary proof for review",
+  "summary": "For odd excess two n=pm with prime p>m>1 and q² exactly dividing m, either 2m>99q⁴ or m has over 330 trillion primes above 10¹⁰. A forced divisor sum and a 30-step cycle exclude 51 at every rank.",
+  "next": "Quotient three and quotients from 99 onward remain open. Outside Lean.",
+  "counts": {
+    "balanced_seeds": 4,
+    "period": 30,
+    "forced_indices": 4
+  }
+}

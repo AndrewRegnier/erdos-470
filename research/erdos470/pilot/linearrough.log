@@ -1,0 +1,6 @@
+band 64 79 popular 18 g 2 k 3 radius 232
+band 128 141 popular 97 g 2 k 2 radius 430
+band 256 255 popular 333 g 2 k 2 radius 800
+band 512 467 popular 864 g 2 k 2 radius 1630
+band 1024 856 popular 1970 g 2 k 2 radius 3130
+synthetic two-prime tests 228 sliding blocks 59916

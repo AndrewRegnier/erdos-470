@@ -1,0 +1,7 @@
+4c5b5147c88111eb333005fe4a8dd9bbe0b03d913bbf1a1c4617fef65b725bc7  verify205.py
+seed windows 4
+synthetic interval schedules 4000, cluster expansions 4000
+
+real	0m1.156s
+user	0m1.137s
+sys	0m0.016s

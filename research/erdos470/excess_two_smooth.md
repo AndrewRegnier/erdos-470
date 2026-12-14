@@ -1,0 +1,31 @@
+# Four distinct odd prime divisors of n+1 in the squarefree excess-two case
+
+If an odd squarefree integer n satisfies σ(n)=2n+2, then n+1 has at least four distinct odd prime factors. Such an n would be odd and weird because its proper divisors cannot sum to two. The implication to weirdness is Lean-checked in Excess.lean. The exclusion below uses the exact arithmetic checker excess_two_smooth.py.
+
+Suppose the set S of odd prime divisors of n+1 has size at most three. Every prime p dividing n has p+1 supported on the bases 2 and S. None of the primes in S divides n. Write v=p+1. The contribution to n/σ(n) from p is 1−1/v. To bound the index from above, multiply the contributions v/(v−1) for all eligible primes with v at most the cutoff, then divide by 1−T. Here T is the sum of 1/v over all even integers supported on the bases beyond the cutoff, including those with v−1 composite. The full sum before truncation is ∏_{q∈S} q/(q−1). The inequality ∏(1−x_i)≥1−Σx_i proves the bound.
+
+When an extra prime q≥127 is added to S, the sum of 1/v for the newly allowed successors is at most ∏_{r∈S} r/(r−1) divided by q−1, where S in this expression is the old support. Omitting q itself as a possible divisor of n can only reduce the upper bound. For the old supports of sizes zero, one and two the checker establishes bounds 1.59, 1.87 and 1.97 respectively. The geometric estimate handles the addition of a prime at least 127 for each of these sizes, including small supports that already contain a large prime. Finite enumeration of the primes below 127 with cutoff 100000 leaves just two three-prime supports whose upper bounds exceed 2. These are {3,7,19} and {3,13,19}.
+
+For each remaining support write n+1 as a product of powers of the bases, with exponent vector x. If an eligible prime p divides n, the scalar product of x with the vector of discrete logarithms of those bases modulo p must vanish modulo p−1. Conversely, this congruence forces p to divide n. Use an integer row basis for the lattice of exponent vectors satisfying all imposed congruences. For each row evaluate the next scalar product. Integer row operations with Bézout coefficients leave only one nonzero value. Multiplying that row by (p−1) divided by the gcd of that value with p−1 gives an exact basis for the kernel. Further invertible row operations keep the entries small.
+
+The checker refines the index bound at cutoff 10000000. With bound U any eligible p for which Up/(p+1)<2 must divide n, so its congruence is imposed. For other eligible primes one branch imposes the congruence while the other decreases U by the factor p/(p+1). A branch closes whenever an ineligible prime t is forced to divide n, which is checked by evaluating its scalar product on every row. It suffices to try t below 1000. The first support closes after the compulsory congruences alone. The second search closes in 17 nodes. All geometric bounds use rational arithmetic, and the modular checks use trial division and integer row operations.
+
+## A bound on the number of prime factors of n
+
+An odd squarefree solution of σ(n)=2n+2 must have at least 27 distinct prime factors. The checker excess_two_support.py checks every support size from 2 to 26 with exact integer arithmetic and proven primality tests. The integers 1 and the primes fail the equation directly.
+
+Every prime of n is coprime to σ(n), since n is odd. Once p is included, no larger prime congruent to −1 modulo p can be selected. If 3 divides n, every other prime dividing n is 1 modulo 3. Reducing the equation modulo 3 shows that the number of primes in n is even.
+
+Let m be the product of the primes already selected, let s=σ(m), let D=2m−s, and let r be the exact number of primes left. A nonempty proper prefix satisfies D>0 because adding a prime to a nondeficient prefix gives excess at least s>2. If p is the next prime and r≥2, the prefix after adding p is still proper, so Dp>s. Abundance also gives (p+1)D<2rm. Indeed, the reciprocal index of the remaining primes is at least 1−r/(p+1), while the full index is above 2. Combining these two inequalities bounds the next prime when the explicit prime table is exhausted.
+
+To prune earlier, use the smallest individually available primes at each of the remaining slots. Beyond the table, the same lower bound may be used for multiple slots. Their factors 1+1/p give an upper bound for the index. If the full upper bound is at most 2, the branch closes. Whenever the index upper bound before a slot is below 2, the abundance inequality also bounds the prime in that slot. The product of these upper bounds, when all exist, bounds the remaining product R.
+
+Each remaining prime contributes an even factor to the divisor sum. Therefore B=2^(r−1)s divides mR+1. As gcd(m,B)=1, the tail product satisfies R≡−m⁻¹ modulo B. Let R₀ be the least nonnegative residue. If the product bound is less than R₀, the branch closes. If the product bound U is below 2^125 and floor(U/B)<12, the checker factors every candidate in the residue range and verifies the exact divisor-sum equation. When it enumerates a next prime p, the child tail product is at least ceil(R₀/p).
+
+For the final two primes p<q, the equation forces
+
+    q = (s(p+1)−2)/(Dp−s).
+
+The denominator is positive. On the interval from the least possible odd p with Dp>s to the upper bound from abundance, the function pq is convex. Polynomial division gives a linear term plus a positive constant times 1/(Dp−s). Hence the maximum occurs at an endpoint. The branch closes if that maximum is below either the inherited lower bound or its own least residue. If the endpoint bound is U and floor(U/B)<16, the checker uses p+q=(DR+2−s)/s and the discriminant to recover the possible prime pair from each surviving R. When one prime remains, Dq=s−2 forces it directly.
+
+All other branches enumerate the next prime in the permitted range. The checker uses a segmented sieve when the upper and lower endpoints differ by more than 10,000. It removes every composite using prime divisors up to the square root of the segment endpoint, then removes exactly the residue −1 modulo each prime already selected. The size guard raises an error if that difference exceeds 10^9. The run for support size 26 closed all 33,895,875 nodes with a largest scanned prime cap of 361,954,202.

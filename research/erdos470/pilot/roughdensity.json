@@ -1,0 +1,10 @@
+{
+  "title": "A common divisor for rough weird numbers",
+  "status": "asymptotic proof for review",
+  "summary": "With all primes ≥B, every weird N with log(N/excess) ≤ 1.7 B² shares one divisor of log size at least (1.47224−o(1))B². The upper density of exceptions to divisibility, over all sizes, is at most exp(−(1.7−o(1))B²).",
+  "next": "Absolute upper density among positive integers. Neither existence nor relative prevalence follows. Analytic proof outside Lean.",
+  "counts": {
+    "ordered_checks": 384,
+    "progression_groups": 107
+  }
+}

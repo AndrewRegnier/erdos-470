@@ -1,0 +1,14 @@
+{
+  "title": "All exponents in the uniform sparse-base theorem",
+  "status": "ordinary proof for review",
+  "summary": "The exponent cutoff and square-coefficient exception are removed. For H=c(log X)^(1/3), at most O(X exp(−H)) bases through X occur with excess, cofactor ratio and squarefree cofactor part at most exp(H/2).",
+  "next": "Uses Matveev, Bombieri–Vinogradov and Weil bounds. Constants are impractical. Isolated solutions remain possible. Outside Lean.",
+  "counts": {
+    "fibers": 1660883,
+    "inputs": 4684278,
+    "testers": 156,
+    "rows": 468,
+    "excluded": 2008426,
+    "classes": 4040088
+  }
+}

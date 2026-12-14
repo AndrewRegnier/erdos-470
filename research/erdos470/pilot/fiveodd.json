@@ -1,0 +1,10 @@
+{
+  "title": "Second prime 5 · odd exponent",
+  "status": "computer-assisted exclusion",
+  "summary": "No odd weird number with 9 present, 7 absent, an odd exponent of 5 and at most seven distinct prime factors.",
+  "next": "The even exponent case still admits small excesses.",
+  "counts": {
+    "higher_power_seeds": 15,
+    "excess_36_boxes": 5544
+  }
+}

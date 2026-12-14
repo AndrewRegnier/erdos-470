@@ -1,0 +1,10 @@
+{
+  "title": "Fixed offsets · counting by square roots",
+  "status": "draft proof for review",
+  "summary": "At most X^(3/14+o(1)) odd solutions through X for each fixed odd offset. Also applies to excess two for any one prescribed squarefree part.",
+  "next": "Excess two with ≤2 odd exponents costs X^(19/48+o(1)), and ≤3 costs X^(3/7+o(1)). Four balanced primes remain open.",
+  "counts": {
+    "square_controls": 2499,
+    "odd_controls": 24999
+  }
+}

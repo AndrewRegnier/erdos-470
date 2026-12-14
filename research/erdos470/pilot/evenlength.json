@@ -1,0 +1,11 @@
+{
+  "title": "Square tails · variable exponent sieve",
+  "status": "ordinary asymptotic argument",
+  "summary": "For fixed odd deficient w and N=w m² of excess two, primes of m ≥ B force log N/B^(2w/σ(w)) to diverge. No exponent ceiling is needed.",
+  "next": "The bound permits very large tails. The threshold is ineffective.",
+  "counts": {
+    "cosets": 127,
+    "exceptions": 3,
+    "roots": 4492
+  }
+}

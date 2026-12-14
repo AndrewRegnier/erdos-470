@@ -1,0 +1,10 @@
+{
+  "title": "Near-dominant powers · finite square branch",
+  "status": "ordinary proof and integer certificates",
+  "summary": "For the specified near-dominant powers, k ≥ 360. When (q+1)/2 is square, q ≤ 2^512 uniformly in k and only finitely many candidates exist.",
+  "next": "The finite set has not been enumerated. Nonsquare and balanced cases remain open.",
+  "counts": {
+    "exponents_checked": 6,
+    "polynomial_pairs": 18
+  }
+}

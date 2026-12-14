@@ -1,0 +1,11 @@
+{
+  "title": "Excess two · a near-perfect square in the three-prime case",
+  "status": "ordinary proof for review",
+  "summary": "With prime squarefree part p and D≤p^(515/289−ε), the possible p have convergent reciprocal sum. A square-root congruence counts small factors of varying deficiency.",
+  "next": "The bound permits isolated solutions and leaves larger D open. Depends on earlier counting lemmas. Outside Lean.",
+  "counts": {
+    "unit_roots": 33780,
+    "square_divisibility": 18751,
+    "greedy_crossings": 16771
+  }
+}

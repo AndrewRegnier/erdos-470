@@ -1,0 +1,11 @@
+{
+  "title": "Density · error at a growing prime cutoff",
+  "status": "asymptotic proof for review",
+  "summary": "Keeping the full powers of primes through P gives a density estimate. Its underestimate is at most P^(−1/2+o(1)), and its overestimate is O(1/log P).",
+  "next": "The errors vanish. The limiting density itself remains unknown. Finite controls only, no Lean verification.",
+  "counts": {
+    "prefix_checks": 12760,
+    "interval_checks": 6565,
+    "weighted_paths": 2048
+  }
+}

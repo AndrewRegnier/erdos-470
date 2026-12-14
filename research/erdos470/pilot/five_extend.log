@@ -1,0 +1,8 @@
+43 7 36 pass Counter({'nodes': 432638})
+43 7 2,22 pass Counter({'nodes': 710359})
+41 7 7,11 pass Counter({'nodes': 466796})
+41 7 36 pass Counter({'nodes': 1927111})
+41 7 2,22 pass Counter({'nodes': 2314685})
+37 7 7,11 pass Counter({'nodes': 764805})
+37 7 36 pass Counter({'nodes': 3961188})
+37 7 2,22 pass Counter({'nodes': 4434822})

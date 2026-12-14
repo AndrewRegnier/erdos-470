@@ -1,0 +1,9 @@
+{
+  "title": "Counting primitive pseudoperfect extensions",
+  "status": "ordinary asymptotic proof",
+  "summary": "Every fixed nonpseudoperfect base has X^(1−o(1)) primitive pseudoperfect multiples through X, even with a squarefree multiplier whose smallest prime tends to infinity.",
+  "next": "A fixed power saving for odd primitive pseudoperfect numbers above every fixed abundancy threshold greater than two would exclude odd weird numbers.",
+  "counts": {
+    "free_prime_intervals": 2
+  }
+}

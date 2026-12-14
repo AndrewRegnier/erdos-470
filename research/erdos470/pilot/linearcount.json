@@ -1,0 +1,10 @@
+{
+  "title": "Excess two · linear prime times a square",
+  "status": "ordinary mathematical argument",
+  "summary": "If N=p m² has excess two and p∤m, each exact prime power of m is below m^(8/11). At most X^(4/5+o(1)) such odd N have m≤X.",
+  "next": "No deficiency cutoff. The count still allows individual solutions.",
+  "counts": {
+    "power_numerator": 8,
+    "power_denominator": 11
+  }
+}

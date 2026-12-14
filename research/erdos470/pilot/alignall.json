@@ -1,0 +1,11 @@
+{
+  "title": "An alignment obstruction for arbitrary multiplicities",
+  "status": "ordinary proof for review",
+  "summary": "A parity and moment argument rules out the constant polynomial behind close prime alignment for any multiplicity pattern. Applies to slowly growing factor counts under the stated size and deficiency bounds.",
+  "next": "This gives a separated residue. Covering all divisor sums still needs a further argument. Outside Lean.",
+  "counts": {
+    "odd_branch": 177930,
+    "even_branch": 207922,
+    "binomial_checks": 321
+  }
+}

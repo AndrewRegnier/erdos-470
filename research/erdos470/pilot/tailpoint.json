@@ -1,0 +1,7 @@
+{
+  "title": "Relative excess without a size ceiling",
+  "status": "asymptotic proof for review",
+  "summary": "For deficient small-prime part w, write Y=B^(2w/σ(w)). If Y≥(1+δ)B, relative excess is at most exp(−(1−o(1))(Y−B)). A larger relative excess than exp(−3Y) forces a divisor of the rough part close to the target ratio.",
+  "next": "δ must stay positive. The argument leaves small absolute excess open. No effective cutoff or Lean verification.",
+  "counts": {}
+}

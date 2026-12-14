@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "files": 318,
+    "headings": 748,
+    "lean": 112,
+    "markdown": 206,
+    "obstruction_snippets": 466,
+    "theorem_entries": 561
+  },
+  "next": "Search inventory.sqlite by theorem name, topic or source file.",
+  "status": "complete",
+  "summary": "Indexed 318 top-level Markdown and Lean files with theorem statements, headings, and obstruction snippets.",
+  "title": "Erdős 470 research inventory"
+}

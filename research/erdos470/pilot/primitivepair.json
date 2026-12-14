@@ -1,0 +1,11 @@
+{
+  "title": "Any excess · deleting two prime powers",
+  "status": "elementary proof for review",
+  "summary": "For a least odd weird number N, deleting any two exact prime powers leaves U with N < 10⁶ U⁹. The exponent drops to 26/3 except for a fourth power paired with the square of a larger prime.",
+  "next": "Larger cofactors remain open. Finite checks on primitive abundant numbers and symbolic algebra, no Lean verification.",
+  "counts": {
+    "primitive_examples": 324,
+    "pair_checks": 2823,
+    "identity_pairs": 144
+  }
+}

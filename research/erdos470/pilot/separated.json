@@ -1,0 +1,11 @@
+{
+  "title": "Rough candidates · crossing a separated last prime",
+  "status": "asymptotic proof for review",
+  "summary": "For a primitive weird N with all primes ≥B, log N ≤ 4.4157 B² forces excess O(B) for large B. A modulo 15 exponent bound handles deficiency one.",
+  "next": "Two separate large primes remain possible in the wider range up to 5.8876 B². Small excess remains open. No effective starting B or Lean verification.",
+  "counts": {
+    "residue_classes": 8,
+    "single_prime_shifts": 2341,
+    "prime_square_shifts": 23
+  }
+}

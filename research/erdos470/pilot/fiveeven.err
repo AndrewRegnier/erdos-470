@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/fiveeven.py", line 112, in <module>
+    counts,status=search(p,ts,k,limit)
+                  ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/fiveeven.py", line 101, in search
+    visit(((3,9,2 if ts[0]%2 else 1),(5,25,2),(p,p*p if ts[0]%2 else p,2 if ts[0]%2 else 1)),ts)
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/fiveeven.py", line 90, in visit
+    visit(f+((r,r**o,o),),targets)
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/fiveeven.py", line 90, in visit
+    visit(f+((r,r**o,o),),targets)
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/fiveeven.py", line 99, in visit
+    visit(f[:j]+(child,)+f[j+1:],targets)
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/fiveeven.py", line 99, in visit
+    visit(f[:j]+(child,)+f[j+1:],targets)
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/fiveeven.py", line 99, in visit
+    visit(f[:j]+(child,)+f[j+1:],targets)
+  [Previous line repeated 990 more times]
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/fiveeven.py", line 90, in visit
+    visit(f+((r,r**o,o),),targets)
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/fiveeven.py", line 99, in visit
+    visit(f[:j]+(child,)+f[j+1:],targets)
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/fiveeven.py", line 61, in visit
+    targets=tuple(t for t in targets if t%h==0 and (fixed%4 or t%4==2))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RecursionError: maximum recursion depth exceeded

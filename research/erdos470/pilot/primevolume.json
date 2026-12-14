@@ -1,0 +1,13 @@
+{
+  "title": "Excess two · counting all prime squarefree parts by number size",
+  "status": "ordinary proof for review",
+  "summary": "Through X, at most X^(349/1152+o(1)) odd excess-two solutions have prime squarefree part. Includes all deficiencies, ranks and odd exponents.",
+  "next": "Counts N rather than primes by p. Individual solutions and composite squarefree parts remain open. Outside Lean.",
+  "counts": {
+    "scale_pairs": 19321,
+    "overshoots": 61,
+    "binary_jumps": 57900,
+    "index_bounds": 50650,
+    "progressions": 39
+  }
+}

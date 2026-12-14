@@ -1,0 +1,23 @@
+# OS & Python caches
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+
+# Build / scratch / lock / partial files
+.lake/
+*.partial
+*.lock
+*.sqlite
+*.db
+
+# Separate nested repos / local dashboard
+six-prime-publication/
+six-prime-site/
+research/erdos470/dashboard/
+
+# Multi-GB raw computational shards & sieve dumps (reproducible from source scripts)
+research/erdos470/constructive/last17/
+research/erdos470/constructive/sector/
+research/erdos470/constructive/finals/
+research/erdos470/subproblems/lanes/

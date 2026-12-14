@@ -1,0 +1,2 @@
+Counter({'prime': 3206, 'composite': 2620, 'degenerate': 1}) largest tester 1979
+Counter({'even quotient': 837, 'D=1': 28, 'odd quotient': 16})

@@ -1,0 +1,10 @@
+{
+  "title": "A wider four-factor range",
+  "status": "ordinary proof for review",
+  "summary": "Extends the two logarithmic size ranges from coefficient 5.04 to any fixed coefficient below 5.15625. This bounds a final pair of prime powers at arbitrary excess under the prefix hypotheses.",
+  "next": "Relies on the earlier analytic and polynomial arguments. No effective threshold or Lean verification.",
+  "counts": {
+    "single_meshes_replayed": 9733,
+    "combined_meshes_replayed": 5000
+  }
+}

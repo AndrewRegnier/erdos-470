@@ -1,0 +1,12 @@
+{
+  "title": "All excesses · exponential denominator growth in the prime count",
+  "status": "ordinary proof and exact controls",
+  "summary": "For primitive odd weird n with d distinct primes, d < 4096 ceil(log₂ K), where K is the reduced denominator of σ(n)/n. Scaling independent divisor identities over an initial prefix gives the linear bound.",
+  "next": "This is weak for excess two where K=n. The proof has not been checked in Lean.",
+  "counts": {
+    "distinct_weights": 504,
+    "interval_width": 9072,
+    "rank_controls": 9846,
+    "translation_vectors": 243
+  }
+}

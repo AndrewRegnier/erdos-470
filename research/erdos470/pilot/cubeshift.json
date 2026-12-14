@@ -1,0 +1,10 @@
+{
+  "title": "Excess two · a cube and a square",
+  "status": "elementary proof for review",
+  "summary": "If N=U p³ q² is odd of excess two and p,q are distinct with gcd(U,pq)=1, then N ≤ 400000 U⁶ and q ≤ 20 U^(8/5).",
+  "next": "The integer cancellation applies to this exponent pair. It leaves other factorizations and smaller powers open. No Lean verification.",
+  "counts": {
+    "cancelled_terms": 2,
+    "exponent_pairs": 1
+  }
+}

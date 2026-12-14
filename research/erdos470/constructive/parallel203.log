@@ -1,0 +1,11 @@
+e7238ba16aaac4e0d98c4c350af8ff4e59a3da82e6e8b593b11c096bd0c54b9d  parallel203.cpp
+K 25000 nodes 30187574 modular-reject 40725111 flags 0
+
+real	0m4.743s
+user	0m56.346s
+sys	0m0.143s
+K 55000 nodes 2706374174 modular-reject 3780869110 flags 0
+
+real	9m11.583s
+user	110m7.037s
+sys	0m0.249s

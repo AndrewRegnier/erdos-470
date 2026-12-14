@@ -1,0 +1,3 @@
+31378 covered {'splits visited': 9, 'p_checks': 745743, 'edge_checks': 388900, 'fixed screens': 1, 'ordinary nodes': 40986}
+34861 covered {'splits visited': 17, 'gcd shortcuts': 1, 'largest skipped ceiling': 95885167, 'ordinary nodes': 813230}
+42572 split budget {'splits visited': 200, 'gcd shortcuts': 53, 'largest skipped ceiling': 4162837, 'p_checks': 12046494, 'edge_checks': 6264451, 'fixed screens': 41, 'ordinary nodes': 1052079}

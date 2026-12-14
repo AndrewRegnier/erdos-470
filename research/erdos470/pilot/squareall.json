@@ -1,0 +1,11 @@
+{
+  "title": "All odd squares · excluded through 10⁶⁰",
+  "status": "computer-assisted exclusion and conditional unbounded result",
+  "summary": "No odd weird square lies at or below 10⁶⁰. Separately, 377 starting prime sets exclude arbitrary sizes when their exponents are 2 mod 6 and each fresh prime is at most 1/40 of the preceding product.",
+  "next": "Nonsquares and larger squares outside the stated conditions remain open. The interval checks share support generation.",
+  "counts": {
+    "seeds": 379,
+    "unbounded_families": 377,
+    "tail_nodes": 4089
+  }
+}

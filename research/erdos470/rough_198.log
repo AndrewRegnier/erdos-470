@@ -1,0 +1,32 @@
+complete 1 (79, 181) rank 20 {'supports': 359, 'boxes': 1161, 'lower exclusions': 760} small supports {(79, 181): 359} zero hits
+progress 2 15 {'supports': 5000, 'boxes': 5512, 'lower exclusions': 5256}
+progress 2 15 {'supports': 10000, 'boxes': 11348, 'lower exclusions': 10674}
+progress 2 15 {'supports': 15000, 'boxes': 17502, 'lower exclusions': 16251}
+progress 2 15 {'supports': 20000, 'boxes': 23494, 'lower exclusions': 21747}
+progress 2 15 {'supports': 25000, 'boxes': 29868, 'lower exclusions': 27434}
+progress 2 15 {'supports': 30000, 'boxes': 36510, 'lower exclusions': 33255}
+progress 2 15 {'supports': 35000, 'boxes': 42848, 'lower exclusions': 38924}
+progress 2 15 {'supports': 40000, 'boxes': 49072, 'lower exclusions': 44536}
+progress 2 15 {'supports': 45000, 'boxes': 55682, 'lower exclusions': 50341}
+progress 2 15 {'supports': 50000, 'boxes': 62324, 'lower exclusions': 56162}
+progress 2 15 {'supports': 55000, 'boxes': 69448, 'lower exclusions': 62224}
+progress 2 15 {'supports': 60000, 'boxes': 75474, 'lower exclusions': 67737}
+progress 2 15 {'supports': 65000, 'boxes': 82034, 'lower exclusions': 73517}
+progress 2 15 {'supports': 70000, 'boxes': 88880, 'lower exclusions': 79440}
+progress 2 15 {'supports': 75000, 'boxes': 96016, 'lower exclusions': 85508}
+progress 2 15 {'supports': 80000, 'boxes': 103532, 'lower exclusions': 91766}
+progress 2 15 {'supports': 85000, 'boxes': 109118, 'lower exclusions': 97059}
+progress 2 15 {'supports': 90000, 'boxes': 114732, 'lower exclusions': 102366}
+progress 2 15 {'supports': 95000, 'boxes': 120496, 'lower exclusions': 107748}
+progress 2 15 {'supports': 100000, 'boxes': 126348, 'lower exclusions': 113174}
+progress 2 15 {'supports': 105000, 'boxes': 133440, 'lower exclusions': 119220}
+complete 2 (97, 103, 107, 109, 113, 181) rank 15 {'supports': 109615, 'boxes': 139965, 'lower exclusions': 124790} small supports {(97, 103, 107, 109, 113): 2140, (97, 103, 107, 109, 113, 181): 107475} zero hits
+progress 3 15 {'supports': 5000, 'boxes': 5940, 'lower exclusions': 5470}
+progress 3 15 {'supports': 10000, 'boxes': 12396, 'lower exclusions': 11198}
+progress 3 15 {'supports': 15000, 'boxes': 19498, 'lower exclusions': 17249}
+progress 3 15 {'supports': 20000, 'boxes': 26180, 'lower exclusions': 23090}
+progress 3 15 {'supports': 25000, 'boxes': 33544, 'lower exclusions': 29272}
+progress 3 15 {'supports': 30000, 'boxes': 40864, 'lower exclusions': 35432}
+progress 3 15 {'supports': 35000, 'boxes': 48142, 'lower exclusions': 41571}
+progress 3 15 {'supports': 40000, 'boxes': 54232, 'lower exclusions': 47116}
+complete 3 (101, 103, 107, 109, 113, 181) rank 15 {'supports': 42950, 'boxes': 58782, 'lower exclusions': 50866} small supports {(101, 103, 107, 109, 113): 531, (101, 103, 107, 109, 113, 181): 42419} zero hits

@@ -1,0 +1,10 @@
+{
+  "title": "Excess two · counting by the odd part of n+1",
+  "status": "ordinary proof and generator controls",
+  "summary": "For oddpart(n+1) ≤ T the number of odd excess-two solutions is at most √T times a fixed power of log(2T), with no separate size limit on n.",
+  "next": "The candidate generator permits false positives. The bound leaves existence open.",
+  "counts": {
+    "transitions": 216,
+    "weighted_tables": 10
+  }
+}

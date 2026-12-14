@@ -1,0 +1,12 @@
+{
+  "title": "A 12-prime divisor forces a large support",
+  "status": "integer certificate",
+  "summary": "Any odd weird multiple of the specific 12-prime core in the proof needs at least 737,732,878,201,402,387,739 additional distinct primes.",
+  "next": "Extend the argument to broader classes of divisors and formalize the rank bound.",
+  "counts": {
+    "core_primes": 12,
+    "proper_divisors": 61439,
+    "insertion_gap": 3,
+    "minimum_new_primes": "737732878201402387739"
+  }
+}

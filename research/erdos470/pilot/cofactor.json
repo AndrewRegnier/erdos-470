@@ -1,0 +1,14 @@
+{
+  "title": "Excess two: 105 cofactor compatibility",
+  "status": "proved restriction; bounded check",
+  "summary": "The cofactor is nonsquare; odd 7-exponent forces n = -1 modulo 2^(5+v2(c+1)).",
+  "next": "Control unrestricted cofactor prime powers subject to both divisor-sum and product congruences.",
+  "counts": {
+    "admissible_prefixes": 36,
+    "cofactors_per_prefix_limit": 100000,
+    "pairs_coprime_to_105": 822852,
+    "pairs_passing_2adic_test": 761,
+    "pairs_passing_all_congruences": 0,
+    "exact_solutions_in_box": 0
+  }
+}

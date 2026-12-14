@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/night/ceiling.py", line 66, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/night/ceiling.py", line 44, in main
+    fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+BlockingIOError: [Errno 35] Resource temporarily unavailable
+Traceback (most recent call last):
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/night/ceiling.py", line 66, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/night/ceiling.py", line 44, in main
+    fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+BlockingIOError: [Errno 35] Resource temporarily unavailable
+Traceback (most recent call last):
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/night/ceiling.py", line 66, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/night/ceiling.py", line 44, in main
+    fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+BlockingIOError: [Errno 35] Resource temporarily unavailable
+Traceback (most recent call last):
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/night/ceiling.py", line 66, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/drewregnier/.t3/projects/lefttosolve/research/erdos470/pilot/night/ceiling.py", line 44, in main
+    fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+BlockingIOError: [Errno 35] Resource temporarily unavailable

@@ -1,0 +1,11 @@
+{
+  "title": "Excess two · exact product congruence",
+  "status": "ordinary asymptotic argument",
+  "summary": "For N=p^h m² with h odd and p∤m, prime squarefree parts with 2m²−σ(m²) ≤ p^(5/3−ε) have convergent reciprocal sum.",
+  "next": "Individual solutions and larger deficiencies remain open.",
+  "counts": {
+    "local_checks": 42811,
+    "nontrivial_moduli": 7048,
+    "modular_survivors": 48
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Unit fractions with prescribed divisors",
+  "status": "ordinary mathematical argument",
+  "summary": "A residue lift adapted from Li’s unit-fraction method recovers the missing excess 1890 for 25935 using four divisors.",
+  "next": "Residue costs can exceed the target for tiny excesses.",
+  "counts": {
+    "example": 25935,
+    "interval_size": 23
+  }
+}

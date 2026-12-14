@@ -1,0 +1,10 @@
+{
+  "title": "Excess two · composite squarefree parts",
+  "status": "ordinary analytic argument",
+  "summary": "Across all odd solutions of excess two, the distinct composite squarefree parts K have convergent sum of (log K)^θ/K for every 0 ≤ θ < 1/2. No prime-count or exponent cutoff.",
+  "next": "Prime squarefree parts pass this test automatically. Convergence leaves possible individual solutions open.",
+  "counts": {
+    "finite_composite_controls": 79274,
+    "passing_full_residue_test": 9776
+  }
+}

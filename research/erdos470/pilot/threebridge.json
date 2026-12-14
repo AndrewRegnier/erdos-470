@@ -1,0 +1,10 @@
+{
+  "title": "Three large primes after a gap in divisor sums",
+  "status": "ordinary proof for review",
+  "summary": "For a primitive odd weird N=U p^h q^a, the bound N ≤ 10⁶ U^(26/3) now reaches log U ≤ (4.2·2^.5577−ε)B² when all primes of U are at least B, for sufficiently large B. The earlier coefficient used 4 instead of 4.2.",
+  "next": "Asymptotic with no effective threshold. Depends on earlier interval and shifted-prime results. Outside Lean.",
+  "counts": {
+    "tangent_checks": 12001,
+    "paired_grids": 1983
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Excess two at multiples of 105",
+  "status": "local test",
+  "summary": "Local necessary conditions allow an even exponent of 7; they do not establish an excess-two solution.",
+  "next": "Find an additional constraint coupling the remaining cofactor to the divisor sum.",
+  "counts": {
+    "exponent_triples": 1728,
+    "admissible_prefixes": 36,
+    "even_seven_exponent": 24,
+    "odd_seven_exponent": 12
+  }
+}

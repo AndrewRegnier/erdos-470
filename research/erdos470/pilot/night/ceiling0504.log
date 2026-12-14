@@ -1,0 +1,4 @@
+44621 split budget {'splits visited': 200, 'gcd shortcuts': 94, 'largest skipped ceiling': 4056156, 'ordinary nodes': 665707}
+45286 split budget {'splits visited': 200, 'p_checks': 6582222, 'edge_checks': 3406632, 'fixed screens': 38, 'gcd shortcuts': 56, 'largest skipped ceiling': 2360683, 'ordinary nodes': 1337398}
+46577 budget {'splits visited': 24, 'ordinary nodes': 10000001}
+46869 split budget {'splits visited': 200, 'p_checks': 12713747, 'edge_checks': 6620059, 'fixed screens': 50, 'gcd shortcuts': 43, 'largest skipped ceiling': 3569468, 'ordinary nodes': 462913}

@@ -1,0 +1,269 @@
+#!/usr/bin/env python3
+"""Maintain fang-lean-cpu while the integration lead has registered proof work."""
+import argparse
+import fcntl
+import json
+import hashlib
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+import time
+from urllib.request import Request, urlopen
+
+ROOT = Path.home() / ".cache/lefttosolve470/colab-watch"
+NAME = "fang-lean-cpu"
+CLI = str(Path.home() / ".local/bin/colab")
+STATE = ROOT / "state.json"
+
+
+def save(state):
+    tmp = STATE.with_suffix(".tmp")
+    tmp.write_text(json.dumps(state, indent=2) + "\n")
+    tmp.replace(STATE)
+
+
+def event(state, kind, detail, wake=False):
+    record = dict(time=int(time.time()), kind=kind, detail=detail,
+                  endpoint=state.get("endpoint"), jobs=sorted(state["jobs"]))
+    with (ROOT / "events.jsonl").open("a") as stream:
+        stream.write(json.dumps(record) + "\n")
+    state["last_event"] = record
+    if wake:
+        state.setdefault("pending_events", []).append(record)
+    save(state)
+
+
+def notify(state):
+    pending = state.get("pending_events", [])
+    while pending:
+        record = pending[0]
+        headers = {"Content-Type": "application/json", "User-Agent": "lefttosolve-colab-watch/1.0",
+                   "Idempotency-Key": "%s-%s-%s" % (record["kind"], record["endpoint"], record["time"])}
+        request = Request((ROOT/"hook").read_text().strip(), data=json.dumps(record).encode(), headers=headers)
+        with urlopen(request, timeout=15) as response:
+            if response.status // 100 != 2:
+                raise RuntimeError("Webhook delivery failed")
+        pending.pop(0)
+        state["last_notification"] = dict(kind=record["kind"], delivered=int(time.time()))
+        save(state)
+
+
+def cli(*args, timeout=35):
+    result = subprocess.run([CLI, *args], stdin=subprocess.DEVNULL, text=True,
+                            capture_output=True, timeout=timeout)
+    if result.returncode:
+        raise RuntimeError((result.stderr or result.stdout).strip()[-1000:])
+    return result.stdout.strip()
+
+
+def endpoint():
+    listing = cli("sessions")
+    for line in listing.splitlines():
+        match = re.match(r"^\[fang-lean-cpu\] (\S+) \|", line)
+        if match:
+            return match[1]
+    if listing == "[colab] No active sessions found on server.":
+        return None
+    lines = listing.splitlines()
+    if lines and all(re.fullmatch(r"\[(?!\?\])[^\]]+\] \S+ \| Hardware: .+ \| Shape: .+ \| Variant: .+", line) for line in lines):
+        return None
+    # A lost local mapping or an unexpected CLI format needs reconciliation.
+    raise RuntimeError("Session inventory ambiguous; inspect colab sessions")
+
+
+def bootstrap(runtime):
+    notebook = Path(__file__).resolve().with_name("FangColabPilot.ipynb")
+    parts = []
+    for cell in json.loads(notebook.read_text())["cells"]:
+        if cell["cell_type"] == "code":
+            code = "".join(cell["source"])
+            if code.startswith("os.environ['OMA_FC']"):
+                break
+            parts.append(code)
+    code = "\n".join(parts) + """
+assert pin == '9097e2f90e66d2f6244209cb1c07f7120d17ec53'
+assert '4.33.1' in subprocess.check_output(['lean','--version'],cwd=fc,text=True)
+assert (fc/'.lake/packages/mathlib/.lake/build/lib/lean/Mathlib').is_dir()
+assert Path('/usr/bin/time').is_file()
+print('FANG_BOOTSTRAP_OK',flush=True)
+"""
+    program = ROOT / "bootstrap.py"
+    program.write_text(code)
+    log = ROOT / ("bootstrap-%d.log" % time.time_ns())
+    with log.open("w") as stream:
+        subprocess.run([CLI, "exec", "-s", NAME, "--timeout", "900", "-f", str(program)],
+                       stdin=subprocess.DEVNULL, stdout=stream, stderr=subprocess.STDOUT,
+                       timeout=1200, check=True)
+    if "FANG_BOOTSTRAP_OK" not in log.read_text() or endpoint() != runtime:
+        raise RuntimeError("Bootstrap or endpoint verification failed; see " + str(log))
+
+
+def snapshot(state, runtime):
+    # Uses file download for routine samples, leaving the Jupyter kernel free.
+    if state.get("sampler") != runtime:
+        cli("upload","-s",NAME,str(Path(__file__).with_name("colab-health.py")),
+            "/content/fang-health.py")
+        start = ROOT / "start-sampler.py"
+        start.write_text("import subprocess,sys\nsubprocess.Popen([sys.executable,'/content/fang-health.py'], stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)\n")
+        cli("exec","-s",NAME,"-f",str(start))
+        state["sampler"] = runtime
+        save(state)
+        return
+    tmp = ROOT / "guest-health.tmp"
+    cli("download","-s",NAME,"/content/fang-health.json",str(tmp))
+    row = json.loads(tmp.read_text())
+    if abs(time.time()-row["utc_epoch"]) > 180:
+        state.pop("sampler",None)
+        raise RuntimeError("Stale guest heartbeat; retry sampler and check VM reachability")
+    row["endpoint"] = runtime
+    state["last_health"] = row
+    with (ROOT/"guest-health.jsonl").open("a") as log:
+        log.write(json.dumps(row)+"\n")
+
+
+def observe_jobs(state, runtime):
+    # The Contents API remains usable while the notebook kernel checks a proof.
+    for job in state["jobs"]:
+        watch = state.get("tracking", {}).get(job)
+        if not watch or watch["endpoint"] != runtime or watch.get("archived"):
+            continue
+        desk = watch["desk"]
+        files = cli("ls", "-s", NAME, desk).splitlines()
+        watch["sampled"] = int(time.time())
+        if "evidence/" in files:
+            watch["evidence_files"] = cli("ls", "-s", NAME, desk + "/evidence").splitlines()
+        if "terminal.sha256" not in files or "terminal.tar" not in files:
+            health = state.get("last_health", {})
+            idle = (health.get("endpoint") == runtime and
+                    health.get("lean") == [] and health.get("lake") == [])
+            if not idle:
+                watch.pop("quiet_since", None)
+                watch.pop("quiet_reported", None)
+            elif time.time()-watch.setdefault("quiet_since", time.time()) >= 600 and not watch.get("quiet_reported"):
+                watch["quiet_reported"] = True
+                event(state, "check_job", job + ": ten minutes without observed Lean/Lake or a sealed terminal. Owner should check the runner.", True)
+                notify(state)
+            continue
+        dest = ROOT / "archives" / runtime / Path(desk).relative_to("/content")
+        dest.mkdir(parents=True, exist_ok=True)
+        for name in ["terminal.sha256", "terminal.tar"]:
+            cli("download", "-s", NAME, desk + "/" + name, str(dest / (name + ".part")), timeout=240)
+        digest = hashlib.sha256()
+        with (dest / "terminal.tar.part").open("rb") as archive:
+            for chunk in iter(lambda: archive.read(1024 * 1024), b""):
+                digest.update(chunk)
+        if digest.hexdigest() != (dest / "terminal.sha256.part").read_text().split()[0]:
+            raise RuntimeError("Incomplete or mismatched terminal archive for " + job)
+        for name in ["terminal.tar", "terminal.sha256"]:
+            (dest / (name + ".part")).replace(dest / name)
+        watch["archived"] = str(dest)
+        event(state, "terminal_archived", job + ": " + str(dest), True)
+        notify(state)
+
+
+def tick(s):
+    if s.get("pending_events"):
+        try:
+            notify(s)
+        except OSError:
+            # Continue VM recovery even if the event relay is temporarily offline.
+            pass
+    if not any(not s.get("tracking", {}).get(job, {}).get("archived") for job in s["jobs"]):
+        return
+    runtime = endpoint()
+    if runtime is None:
+        runtime = endpoint()
+    now = int(time.time())
+    if runtime and s.get("ready") == runtime:
+        snapshot(s, runtime)
+        observe_jobs(s, runtime)
+        s["last_seen"] = now
+        save(s)
+        return
+    if runtime is None:
+        if s.pop("ready", None):
+            event(s, "runtime_missing", "Server inventory empty; inspect CLI lifecycle log")
+            try:
+                (ROOT / f"loss-{now}.log").write_text(cli("log","-s",NAME,"-n","12"))
+            except RuntimeError:
+                pass
+        attempts = [t for t in s.get("allocations", []) if now-t < 3600]
+        if len(attempts) >= 3:
+            raise RuntimeError("Three allocation attempts in one hour; backing off")
+        s["allocations"] = attempts + [now]
+        event(s, "allocating", "Pending proof work requires high-RAM CPU")
+        cli("new","-s",NAME,"--high-mem",timeout=180)
+        runtime = endpoint()
+        if runtime is None:
+            raise RuntimeError("Allocation unconfirmed")
+    if s.get("endpoint") != runtime:
+        s["bootstrap_failures"] = 0
+    s["endpoint"] = runtime
+    if s.get("bootstrap_failures",0) >= 3:
+        raise RuntimeError("Bootstrap repeatedly failed; inspect bootstrap logs and use retry")
+    s["bootstrap_failures"] = s.get("bootstrap_failures",0) + 1
+    event(s,"bootstrapping","Checking toolchain and warming mathlib")
+    bootstrap(runtime)
+    s.update(ready=runtime, last_seen=int(time.time()), bootstrap_failures=0, failures=0)
+    event(s,"ready","Pinned Lean and mathlib verified. Reconcile and resume registered jobs.",True)
+    notify(s)
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("action",choices=["arm","track","done","status","tick","retry"])
+    parser.add_argument("job",nargs="?")
+    parser.add_argument("desk", nargs="?")
+    args=parser.parse_args()
+    if (args.action=="track") != bool(args.desk):
+        parser.error("track requires the exact remote desk")
+    if args.desk and (not re.fullmatch(r"/content(?:/[a-zA-Z0-9_.-]+)+",args.desk)
+                     or any(part in {".", ".."} for part in args.desk.split("/"))):
+        parser.error("expected an absolute Colab job directory under /content")
+    if (args.action in ("arm","track","done")) != bool(args.job):
+        parser.error("arm/done require an exact job identifier")
+    os.umask(0o077)
+    ROOT.mkdir(parents=True,exist_ok=True)
+    if args.action=="status":
+        print(STATE.read_text() if STATE.exists() else "No registered work")
+        return
+    with (ROOT/"lock").open("a") as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX)
+        s=json.loads(STATE.read_text()) if STATE.exists() else {"jobs":[]}
+        if args.action in ("arm","track","done"):
+            jobs=set(s["jobs"])
+            if args.action=="track":
+                if args.job not in jobs or not s.get("ready"):
+                    parser.error("arm job and qualify runtime before tracking it")
+                prior=s.setdefault("tracking",{}).get(args.job,{})
+                if (prior.get("endpoint"),prior.get("desk")) != (s["ready"],args.desk):
+                    s["tracking"][args.job]={"endpoint":s["ready"],"desk":args.desk}
+            elif args.action=="arm":
+                jobs.add(args.job)
+            else:
+                jobs.discard(args.job)
+            s["jobs"]=sorted(jobs)
+            save(s)
+            return
+        if args.action=="retry":
+            s.update(bootstrap_failures=0, failures=0)
+            save(s)
+        try:
+            tick(s)
+            if s.get("failures"):
+                s["failures"]=0
+                save(s)
+        except Exception as exc:
+            s["failures"]=s.get("failures",0)+1
+            # Avoid leaking webhook bearer URLs in diagnostics.
+            detail = str(exc).replace((ROOT/"hook").read_text().strip(), "[private]")
+            event(s,"error",detail,s["failures"]==3)
+            if s["failures"]==3:
+                notify(s)
+            return 1
+
+
+if __name__=="__main__":
+    sys.exit(main())

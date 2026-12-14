@@ -1,0 +1,10 @@
+{
+  "title": "Seven primes · odd squares",
+  "status": "conditional computational result",
+  "summary": "Under the earlier rank reduction, excess 11 now forces 3¹⁶ to divide any odd weird square with at most seven distinct primes.",
+  "next": "The large-exponent cases remain open.",
+  "counts": {
+    "boxes": 227211,
+    "excluded_rows": 4
+  }
+}

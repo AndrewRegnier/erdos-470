@@ -1,0 +1,4 @@
+deficiencies with 3 Counter({1: 2851, 2: 1372, 3: 799, 0: 604, 4: 395, 5: 179, 6: 81, 7: 43, 8: 29, 9: 24, 10: 23})
+deficiencies without 3 Counter({3: 419, 2: 401, 1: 313, 4: 295, 5: 193, 6: 103, 7: 59, 0: 39, 8: 32, 9: 18, 10: 12, 11: 8, 12: 5, 13: 3, 14: 2, 15: 1})
+initial prefix [3] next from 11 Counter({'nodes': 3594, 'crt': 1474, 'holes': 1334, 'retained': 216, 5: 150, 4: 97, 6: 93, 7: 4})
+initial prefix [] next from 5 Counter({'nodes': 495, 'crt': 309, 'holes': 172, 'retained': 38, 4: 35})

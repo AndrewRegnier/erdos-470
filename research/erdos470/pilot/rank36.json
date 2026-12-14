@@ -1,0 +1,10 @@
+{
+  "title": "Seven prime factors · size exclusion",
+  "status": "conditional computational result",
+  "summary": "Under the earlier support and excess reductions, every odd weird number with at most seven distinct prime factors exceeds 10³⁶. If square it exceeds 10⁶⁰.",
+  "next": "The six excesses remain possible above the cutoffs. No exclusion for higher ranks follows.",
+  "counts": {
+    "even_prefix_visits": 9392821,
+    "square_prefix_visits": 13021304
+  }
+}

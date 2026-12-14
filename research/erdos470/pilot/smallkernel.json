@@ -1,0 +1,13 @@
+{
+  "title": "Excess two · composite squarefree parts",
+  "status": "ordinary proof for review",
+  "summary": "Through X, the count for squarefree part ≤X^δ is at most X^(max(δ,5/14)+o(1)). Without that cutoff the exponents are 5/14 for at most two odd exponents and 9/22 for at most three.",
+  "next": "Individual solutions remain possible. The three-prime extension uses the earlier prefix estimate. Outside Lean.",
+  "counts": {
+    "partitions": 3843,
+    "two_power_cases": 2,
+    "mixed_identities": 6111,
+    "positive_excess": 896,
+    "ordered_triples": 884
+  }
+}

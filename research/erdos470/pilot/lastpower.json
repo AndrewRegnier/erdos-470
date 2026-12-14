@@ -1,0 +1,11 @@
+{
+  "title": "A repeated last prime must be squared",
+  "status": "ordinary proof for review",
+  "summary": "In the divisor-gap construction with the last prime above the excess, its exponent cannot exceed two. At a step ending at d>1, exponent two requires a gap strictly larger than the deficiency and square starting factors.",
+  "next": "For exponent two at step 1, only six shifts through 61 survive the Pell sieve. Other forms of missing excess remain open. Outside Lean.",
+  "counts": {
+    "floor_controls": 1001000,
+    "residue_bounds": 22499,
+    "pell_parameters": 13
+  }
+}

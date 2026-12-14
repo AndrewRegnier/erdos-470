@@ -1,0 +1,3 @@
+Counter({'below asymptotic threshold': 1373, 'middle': 594, 'high': 372, 'binary': 160})
+Counter({'odd': 24715, 'below asymptotic threshold': 172, 'high': 49, 'middle': 41, 'binary': 22})
+exponent margins passed; two-prime identities 3097

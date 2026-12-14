@@ -1,0 +1,9 @@
+{
+  "title": "Two exact prime squares · size and spacing",
+  "status": "ordinary mathematical argument",
+  "summary": "For any odd solution of excess two with q² and r² exact, q<r, the smaller square is below (8N)^(3/8). A related bound works for excess up to 2r.",
+  "next": "Siegel’s theorem rules out (2,8) at the two-fifths scale asymptotically. The even pairs (2,4) and (2,6) remain.",
+  "counts": {
+    "base_pairs": 18825
+  }
+}

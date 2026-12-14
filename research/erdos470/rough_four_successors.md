@@ -1,0 +1,17 @@
+# Four odd factors in the support of n+1 force even exponents on the rough branch
+
+Suppose $n$ is odd, $\sigma(n)=2(n+1)$, every prime factor of $n$ is at least 11, and $n+1$ has at most four **distinct** odd prime factors. Let $u$ contain the full prime powers of $n$ whose exponents are odd. The exact calculation below gives $I(u)\le397/200$. Consequently the complementary product $v$ of full powers at even exponents satisfies
+\[
+ I(v)>400/397 .
+\]
+In particular $n$ cannot be squarefree or have all its exponents odd. If exactly one prime has even exponent, that prime is at most 131 since $p/(p-1)>400/397$ gives $3p<400$. There is no upper limit on the number of primes in $u$ or the values of their exponents. [Exact checker](rough_four_successors.py)
+
+Let $S$ denote the odd prime support of $n+1$. Since $\gcd(n,2(n+1))=1$ for odd $n$, a prime $p\mid u$ is outside $S$ and its successor divides $\sigma(n)$: the geometric sum at an odd exponent contains $p+1$. Thus $p+1$ is even and supported on $\{2\}\cup S$. It supplies a local index bounded by $p/(p-1)$.
+
+For a complete support, sometimes only exponent one can occur. If $4\mid a+1$, then $p^2+1$ must be supported on the same primes. In the remaining case $a>1$ odd implies an odd prime $\ell\mid a+1$. Then $G_\ell(p)=(p^\ell-1)/(p-1)$ must have all prime factors in $S$, and at least one of them has $\ell\mid q-1$. Indeed at $q\ne\ell$ dividing $G_\ell(p)$ the order must equal $\ell$, since $q\mid p-1$ would imply $q\mid\ell$. If $\ell$ itself divides the sum it has valuation exactly one, by expanding at $p\equiv1\pmod\ell$ (the congruence follows from Fermat's theorem). Since $G_\ell(p)>\ell$, some other factor exists. Checking the finitely many candidate lengths suffices to force local index $(p+1)/p$ when all these tests fail.
+
+For a prefix $S_0$ in the increasing list of at most four odd primes, the total reciprocal mass of the allowed even successors is $A=\prod_{q\in S_0}q/(q-1)$, including the composite predecessors. Enumerate all such successors through 10,000. For the omitted tail multiply its exact reciprocal mass by $10000/9999$ to bound the sum of reciprocals of the candidate primes. A sum $T<1$ bounds their entire saturated index by $1/(1-T)$. The finite candidates satisfy $p\ge11$, $p\notin S_0$, and primality; each gets its saturated index unless this is the full four-prime support and its exponent must be one. Call the resulting upper bound $U$.
+
+If at most $r$ more odd primes can be added, all at least $b$, the newly available even successors have reciprocal mass at most $A((b/(b-1))^r-1)$. Multiplying by $12/11$ gives an upper bound $H$ for the sum of reciprocals of their eligible prime predecessors. When $U\le (397/200)(1-H)$ this excludes every such extension from exceeding $397/200$. Saturation in unfinished prefixes preserves validity when later support additions enable new exponents at earlier primes. Otherwise the traversal visits each possible smaller next prime and checks its arithmetic. Every intermediate support also accounts for choosing no more primes.
+
+Run `python3 research/erdos470/rough_four_successors.py`. With exact fractions and trial division, the run visited 1, 4, 7, 10 and 648 supports of sizes zero through four respectively, with zero unresolved branches. The large-next-prime inequality covers arbitrarily large support primes. The remaining cases include a least prime of $n$ below 11, more odd prime divisors of $n+1$, and enough even-exponent primes to meet the displayed bound.

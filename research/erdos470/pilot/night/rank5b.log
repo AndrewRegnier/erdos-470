@@ -1,0 +1,6 @@
+22 seeds
+Counter({'boxes': 4489, 'last bases': 516})
+6 4 [] Counter({'exponent nodes': 117, 'gcd exclusions': 42, 'last prime choices': 25, 'last prime nodes': 21, 'max split steps': 6})
+12 4 [] Counter({'exponent nodes': 119, 'gcd exclusions': 42, 'last prime choices': 27, 'last prime nodes': 21, 'max split steps': 6, 'finite exponent points': 2})
+6 5 [] Counter({'exponent nodes': 4339, 'gcd exclusions': 2297, 'last prime nodes': 1770, 'last prime choices': 549, 'max split steps': 14})
+old and new frames 8 2 [(13, 5, ((3, 13, 9, True), (5, 31, 25, True))), (29, 4, ((3, 13, 9, True), (5, 31, 25, True), (11, 12, 11, True)))]

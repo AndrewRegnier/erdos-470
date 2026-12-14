@@ -1,0 +1,5 @@
+[Unit]
+Description=Fang proof check %i
+[Service]
+Type=exec
+ExecStart=%h/.local/bin/fang-queue _run %i

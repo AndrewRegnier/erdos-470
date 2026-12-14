@@ -1,0 +1,11 @@
+{
+  "title": "Rough weird numbers · forced powers of three",
+  "status": "asymptotic proof for review",
+  "summary": "For sufficiently large B, if all prime factors are ≥B and log(N/excess) ≤ 2B², the divisor sum is divisible by 3 to exponent at least 0.013 B²/log B. Without restrictions on the divisor sum the size coefficient rises to 1.4722.",
+  "next": "Uses prime distribution and the earlier rough reduction. Exact integral bounds and finite class checks only. No effective cutoff or Lean verification.",
+  "counts": {
+    "active_cells": 4049,
+    "cost_tables": 8,
+    "finite_classes": 6
+  }
+}

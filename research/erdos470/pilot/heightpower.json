@@ -1,0 +1,11 @@
+{
+  "title": "Higher prime powers · a uniform exponent bound",
+  "status": "ordinary proof for review",
+  "summary": "For exact q^a with a≥3, an explicit height bound forces a to grow when excess, quotient and squarefree part of the cofactor are small. This includes dominant powers at excess two and near-dominant powers at fixed odd excess.",
+  "next": "Balanced factorizations, larger parameters and exponents one and two remain outside this estimate. Uses Bérczes–Evertse–Győry. Outside Lean.",
+  "counts": {
+    "polynomial_gcds": 16758,
+    "full_powers": 4973,
+    "synthetic_controls": 252
+  }
+}

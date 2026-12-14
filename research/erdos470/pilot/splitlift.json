@@ -1,0 +1,9 @@
+{
+  "title": "Primitive weird numbers · a forced gap",
+  "status": "ordinary asymptotic argument",
+  "summary": "Outside a bounded exceptional set at each scale, the small-prime part of any primitive odd weird number must miss an interior divisor sum. A local interval on a suitable divisor rules out the configuration.",
+  "next": "The exceptional count may still include all actual witnesses. No effective cutoff is known.",
+  "counts": {
+    "parameter_checks": 155
+  }
+}

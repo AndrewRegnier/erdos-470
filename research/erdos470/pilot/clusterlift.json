@@ -1,0 +1,7 @@
+{
+  "title": "Translating the interval using prime clusters",
+  "status": "ordinary argument for review",
+  "summary": "A cluster of small primes can supply the missing divisors needed to move the constructed interval to the target.",
+  "next": "This is one step of the global counting argument.",
+  "counts": {}
+}

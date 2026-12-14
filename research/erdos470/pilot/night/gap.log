@@ -1,0 +1,7 @@
+'OddWeird.coversGapLift' depends on axioms: [propext, Quot.sound]
+'OddWeird.preserveBrackets' depends on axioms: [propext, Quot.sound]
+'OddWeird.gapLiftInvariant' depends on axioms: [propext, Quot.sound]
+'OddWeird.notWeirdOfLowMultiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddWeird.scaledBrackets' depends on axioms: [propext]
+'OddWeird.insertBracketWeight' depends on axioms: [propext, Quot.sound]
+'OddWeird.cofactorBrackets' depends on axioms: [propext, Quot.sound]

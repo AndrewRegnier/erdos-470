@@ -1,0 +1,12 @@
+{
+  "title": "Covering wider gaps with several prime residues",
+  "status": "ordinary proof for review",
+  "summary": "A growing number of clustered factors gives missing fraction at most m^(−1/2+θ+o(1)) under the stated prefix conditions. Includes two-power size exclusions with five remaining factors at θ=.05 and six at θ=.01.",
+  "next": "Requires a dense initial set, even prefix deficiency, small final deficiency and controlled factor ratios. Outside Lean.",
+  "counts": {
+    "single_meshes": 9733,
+    "combined_meshes": 5000,
+    "degree_insertions": 22023,
+    "endpoint_batches": 5000
+  }
+}

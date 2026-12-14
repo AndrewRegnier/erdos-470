@@ -1,0 +1,9 @@
+{
+  "title": "Deterministic translation by divisor products",
+  "status": "ordinary argument for review",
+  "summary": "A deterministic lemma translates an interval into a representation of the excess. It removes the reciprocal-prime Fourier step in the global count.",
+  "next": "The initial interval still needs to be produced.",
+  "counts": {
+    "replacement_checks": 8296
+  }
+}

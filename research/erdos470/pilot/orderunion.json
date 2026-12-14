@@ -1,0 +1,10 @@
+{
+  "title": "Sparse prime bases across all exponents",
+  "status": "ordinary proof for review",
+  "summary": "At fixed positive odd excess and bounded cofactor to prime-power ratio, possible bases through X number O(X/(log X)^A) for every fixed A, even taking all exponents together. Also applies to every dominant prime power at excess two.",
+  "next": "Qualitative constants. Does not exclude isolated solutions, balanced factorizations or growing excess. Outside Lean.",
+  "counts": {
+    "local_checks": 720,
+    "largest_witness_prime": 461
+  }
+}

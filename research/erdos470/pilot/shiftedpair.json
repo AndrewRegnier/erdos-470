@@ -1,0 +1,10 @@
+{
+  "title": "Excess two · deficiency exponent 23/13",
+  "status": "ordinary proof for review",
+  "summary": "For prime squarefree part p, the possible p with D≤p^(23/13−ε) have convergent reciprocal sum. A half-unit shift gives a sharper count for two primes, with no rank or roughness restriction.",
+  "next": "Requires the stated deficiency bound and earlier counting lemmas. Exceptional primes may still support solutions. No Lean verification.",
+  "counts": {
+    "determinants": 1508,
+    "factorizations": 5274
+  }
+}

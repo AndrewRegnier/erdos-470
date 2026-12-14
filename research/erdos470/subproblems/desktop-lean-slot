@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+# Run a foreground checker (including its sampler) in a coordinated WSL slot.
+set -eu
+usage() { echo "usage: desktop-lean-slot {routine|small|solo} PEAK_GiB COMMAND [ARG...]" >&2; exit 2; }
+(( $# >= 3 )) || usage
+mode=$1
+peak=$2
+shift 2
+case "$mode" in routine|small|solo) ;; *) usage ;; esac
+[[ $peak =~ ^[1-9][0-9]?$ ]] || usage
+(( peak <= 32 )) || usage
+if [[ $mode == small ]]; then (( peak <= 4 )) || usage; fi
+if [[ $mode != solo ]]; then (( peak <= 25 )) || usage; fi
+dir=$HOME/.cache/lefttosolve470/lean-slots
+mkdir -m 700 -p "$dir"
+exec 8>"$dir/admit"
+while :; do
+  flock 8
+  active=0
+  reserved=0
+  exclusive=0
+  slot=
+  for i in 1 2 3; do
+    exec 9>>"$dir/slot-$i"
+    if flock -n 9; then
+      if [[ -z $slot ]]; then slot=$i; fi
+    else
+      read -r kind amount < "$dir/slot-$i"
+      active=$((active + 1))
+      reserved=$((reserved + amount))
+      if [[ $kind == solo ]]; then exclusive=1; fi
+    fi
+    exec 9>&-
+  done
+  available=$(awk '/^MemAvailable:/ {print int($2/1024)}' /proc/meminfo)
+  if [[ -n $slot ]] && (( exclusive == 0 )) && {
+    { [[ $mode == solo ]] && (( active == 0 )); } || {
+    [[ $mode != solo ]] && (( reserved + peak <= 25 && available >= (peak + 5)*1024 )) &&
+      { (( active < 2 )) || [[ $mode == small ]]; }; }
+  }; then
+    exec 9>>"$dir/slot-$slot"
+    flock 9
+    echo "$mode $peak" > "$dir/slot-$slot"
+    exec 8>&-
+    echo "Desktop slot $slot: $mode, estimated peak $peak GiB" >&2
+    "$@"
+    exit $?
+  fi
+  exec 8>&-
+  sleep 5
+  exec 8>"$dir/admit"
+done

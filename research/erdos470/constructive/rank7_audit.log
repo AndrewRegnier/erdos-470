@@ -1,0 +1,10 @@
+49 strata, 196 raises, minimum (W/m,p,r,m,L) (Fraction(137236, 169911), 29, 31, 169911, 27)
+64 deficit/excess records, boxes 72674179
+night/check_deficits.py OK Counter({'boxes': 4489, 'last bases': 516})
+night/audit_sector.py OK 22 minimum width ratio and prefix (Fraction(436, 585), 585)
+auditfive_seeds.py OK 3 62416/75375 {11: (), 13: (), 17: (), 19: (), 23: (), 29: (
+reconcile470.py OK 31 7 [2, 22]
+sevennewaudit.py OK pairs remaining 6 targets remaining 12
+before constructive/seven.md 15 12
+after independent11 input 26 [(5, 11, 2), (5, 11, 22), (5, 13, 2), (5, 17, 2), (5, 17, 7), (5, 17, 11), (5, 19, 2), (5, 19, 7), (5, 19, 11), (5, 23, 2), (5, 23, 22), (5, 29, 2), (5, 29, 22), (5, 31, 2), (7, 11, 19, 2), (7, 11, 19, 6), (7, 11, 23, 2), (7, 11, 23, 6), (7, 11, 29, 6), (7, 13, 19, 2), (7, 13, 19, 6), (7, 13, 19, 18), (7, 13, 23, 2), (7, 13, 23, 6), (7, 17, 19, 2), (7, 17, 19, 6)]
+accounting passed

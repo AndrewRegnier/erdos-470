@@ -1,0 +1,10 @@
+{
+  "title": "All excesses · quadratic bound in log K",
+  "status": "ordinary proof with integer controls",
+  "summary": "For every primitive odd weird n with reduced denominator K, log₂ n ≤ 1000 ceil(log₂ K)². Signed divisor sums create consecutive integers, and repeated prime powers extend the interval.",
+  "next": "Small absolute excess remains open. The proof uses primitivity and has no Lean verification.",
+  "counts": {
+    "signed_terms": 4095,
+    "pair_tests": 243
+  }
+}

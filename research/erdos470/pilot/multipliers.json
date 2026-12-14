@@ -1,0 +1,11 @@
+{
+  "title": "Simultaneous crossings",
+  "status": "even example",
+  "summary": "The even weird number 70 has pseudoperfect 3, 5 and 7 multiples. Its 5 and 7 deficit sets are disjoint.",
+  "next": "Find a constraint specific to odd numbers.",
+  "counts": {
+    "surrogate_weird_numbers": 1,
+    "crossing_primes": 3,
+    "common_deficits": 0
+  }
+}

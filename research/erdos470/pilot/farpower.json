@@ -1,0 +1,12 @@
+{
+  "title": "A distant prime raised to any odd exponent",
+  "status": "ordinary proof for review",
+  "summary": "Extends the growing-cluster hole bound to arbitrary odd exponents of the distant prime. For even exponents a single relation between the exponent, cluster size and scale remains.",
+  "next": "Requires the farall prefix conditions. See fareven for the remaining scale. Outside Lean.",
+  "counts": {
+    "binary_candidates": 91800,
+    "reciprocal_cases": 76,
+    "degree_checks": 18339,
+    "integer_checks": 1829
+  }
+}

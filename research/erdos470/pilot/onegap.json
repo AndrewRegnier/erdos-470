@@ -1,0 +1,12 @@
+{
+  "title": "Deficiency one with two remaining factors",
+  "status": "ordinary proof for review",
+  "summary": "A positive integer separation bound controls both remaining factors at any spacing. Extends both logarithmic coefficients for the two final powers to any fixed value below 8.",
+  "next": "Uses the earlier prefix construction. Deficiency one with three or more large remaining factors still needs a general argument. Outside Lean.",
+  "counts": {
+    "identities": 250048,
+    "shifted": 29041,
+    "multiple_steps": 18933,
+    "bitsets": 429
+  }
+}

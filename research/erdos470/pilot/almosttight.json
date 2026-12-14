@@ -1,0 +1,10 @@
+{
+  "title": "Odd almost-perfect numbers coprime to 3",
+  "status": "computer-assisted exclusion",
+  "summary": "An odd n>1 coprime to 3 with σ(n)=2n−1 requires at least ten distinct primes. A dominant linear prime construction of excess two would therefore need at least eleven.",
+  "next": "The rank-ten search did not finish. No size or exponent cutoff in the completed ranks.",
+  "counts": {
+    "completed_ranks": 9,
+    "boxes": 38386
+  }
+}

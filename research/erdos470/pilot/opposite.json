@@ -1,0 +1,11 @@
+{
+  "title": "Opposite roots and the square-coefficient exception",
+  "status": "ordinary proof for review",
+  "summary": "Comparing roots of unity with their negatives removes the D=1 exception in the uniform bound for odd weird numbers through exponent exp(H^(3/4)). For even normalized quotient the exponent is unrestricted.",
+  "next": "H is a small constant times (log X)^(1/3). Size conditions remain. No Lean verification.",
+  "counts": {
+    "local_checks": 17898,
+    "decompositions": 143,
+    "exceptional_residues": 456
+  }
+}

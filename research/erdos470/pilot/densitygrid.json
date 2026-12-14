@@ -1,0 +1,11 @@
+{
+  "title": "Odd weird numbers · upper density below 0.0035%",
+  "status": "computer-assisted bound for review",
+  "summary": "With the 61-smooth exclusion, the upper density among odd integers is at most 0.00349621425556%. The separate massgrid result gives a stronger bound using Fang’s exclusion through 10²¹.",
+  "next": "Uses the prior 61-smooth exclusion. A positive upper bound still permits witnesses. Outside Lean.",
+  "counts": {
+    "recurrences": 13562934,
+    "cores": 1074,
+    "branch_exclusions": 79435
+  }
+}

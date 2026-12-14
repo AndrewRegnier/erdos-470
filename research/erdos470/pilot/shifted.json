@@ -1,0 +1,10 @@
+{
+  "title": "Two restrictions on the exponent at excess three",
+  "status": "ordinary proof for review",
+  "summary": "With a dominant prime power, at most O(X/log X) half-exponents through X survive. At exponent 52 the prime must lie in three classes modulo 37200.",
+  "next": "Exponent 52 remains open. The numerical screen starts after the earlier fourth-power exclusion. Outside Lean.",
+  "counts": {
+    "tested": 41666,
+    "remaining": 11742
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Dominant prime · near-dominant power requires k≥480",
+  "status": "ordinary proof and integer certificates",
+  "summary": "For an odd excess-two solution n=pm with prime p>m>1 and q^(2k) exactly dividing m with 3q^(4k)≥2m, k must be 0 or 24 modulo 120 and n>10^34559.",
+  "next": "The size bound applies only with both dominance conditions. Other families and higher exponents remain open. Outside Lean.",
+  "counts": {
+    "indices": 8,
+    "new_polynomial_pairs": 6,
+    "lift_digits": 39,
+    "moduli": 4
+  }
+}

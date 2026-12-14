@@ -1,0 +1,11 @@
+{
+  "title": "Seven primes · dominant prime powers",
+  "status": "conditional size bound",
+  "summary": "If an exact prime power exceeds its complement in a seven-prime odd weird number, its base exceeds a billion, its exponent is at least 121 and N exceeds 5 × 10^2177.",
+  "next": "The first unresolved exponent is 121 at excess 2 with prefix 3, 5, 17. Balanced factorizations remain open.",
+  "counts": {
+    "exponents_through": 120,
+    "completed_rows": 166,
+    "boxes": 314561
+  }
+}

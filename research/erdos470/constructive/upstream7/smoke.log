@@ -1,0 +1,6 @@
+pair controls 3 artificial cases 580 negative controls 15
+def5 50 39 {'nodes': 29694, 'primes': 13146} 0.12189
+pos5 61 22 {'nodes': 81646, 'primes': 99481, 'digit36': 2523} 0.60202
+fresh22 1 0 {'nodes': 2000, 'primes': 198} 0.0081
+signed7 207 91 {'nodes': 255328, 'primes': 224175, 'digit36': 344} 1.94994
+new7 32 0 {'nodes': 63928, 'primes': 26278} 0.45977

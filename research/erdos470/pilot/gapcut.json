@@ -1,0 +1,12 @@
+{
+  "title": "Odd deficient numbers · a reciprocal gap test",
+  "status": "computer-assisted bound",
+  "summary": "For every odd deficient w with deficiency at least w/3000, the maximum gap between sums of proper divisors is strictly below the deficiency.",
+  "next": "Both implementations checked 3000. No Lean verification. Smaller relative deficiencies are not covered by this criterion.",
+  "counts": {
+    "exact_prefixes": 92880,
+    "rounded_prefixes": 93745,
+    "extended_prefixes": 10513391,
+    "extended_exact": 10507953
+  }
+}

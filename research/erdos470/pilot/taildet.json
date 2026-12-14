@@ -1,0 +1,11 @@
+{
+  "title": "Stronger uniqueness from shared powers",
+  "status": "asymptotic proof for review",
+  "summary": "At fixed excess the uniqueness coefficient rises to 2/√3. For excess two with 105 dividing the initial part, it exceeds 2.3947. For fixed deficient w the general range allows O_w(log B log log B) weird candidates across all excesses.",
+  "next": "Requires B^(2w/σ(w))/B tending to infinity and the stated tail ceiling. No effective threshold or Lean verification.",
+  "counts": {
+    "pair_tests": 8911,
+    "unequal_shared_exponents": 7828,
+    "cost_tables": 9
+  }
+}

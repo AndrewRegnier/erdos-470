@@ -1,0 +1,10 @@
+{
+  "title": "Rough cores · upper bound on missing sums",
+  "status": "asymptotic proof for review",
+  "summary": "For sufficiently large B and fixed ε>0, if all primes of U exceed B and log U ≤ (4·2^0.5577−ε)B², the 26/3 deletion bound covers the fourth-power and square case too. The proof bounds missing sums of near-perfect deficient cores.",
+  "next": "Depends on prior prime-distribution arguments. No effective threshold or Lean verification. The finite controls test the sumset inequality only.",
+  "counts": {
+    "exhaustive_tests": 161290,
+    "random_tests": 2000
+  }
+}

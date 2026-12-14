@@ -1,0 +1,13 @@
+{
+  "title": "Excess two · dominant-prime construction exceeds 10³⁶⁰",
+  "status": "computer-assisted exclusion",
+  "summary": "Odd almost-perfect M>1 exceeds 10⁸⁰ with 3 and 10¹⁸⁰ without 3. Excess-two numbers with a dominant linear prime exceed 10³⁶⁰. Prime-neighbor witnesses with a dominant power in their deficient core exceed 10³²⁰.",
+  "next": "These bounds apply to the stated constructions. Arbitrary larger candidates and other constructions remain open.",
+  "counts": {
+    "with_three_nodes": 939424,
+    "without_three_nodes": 59082138,
+    "resume_controls": 6,
+    "crt_controls": 1509,
+    "tail_controls": 5489
+  }
+}

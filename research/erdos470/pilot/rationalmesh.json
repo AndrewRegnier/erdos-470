@@ -1,0 +1,10 @@
+{
+  "title": "Rational divisor-sum ratios · growing thresholds",
+  "status": "proof for review",
+  "summary": "The aggregate bound extends the fixed rational target range in Kwan and Miller (2024) to c < 1/2, after separating exact and regular families.",
+  "next": "The endpoint remains open in this argument. Publication priority has not been established.",
+  "counts": {
+    "windows": 28,
+    "ceiling": 16384
+  }
+}

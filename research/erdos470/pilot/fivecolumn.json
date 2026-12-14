@@ -1,0 +1,11 @@
+{
+  "title": "A larger deficiency range for excess two",
+  "status": "ordinary proof for review",
+  "summary": "For N=p^h m² of excess two with odd h and p not dividing m, the possible primes p with 2m²−σ(m²) ≤ p^(481/281−ε) have convergent reciprocal sum. The previous exponent was 22/13.",
+  "next": "No dominance or rank assumption. Larger deficiencies and isolated solutions remain open. Outside Lean.",
+  "counts": {
+    "rescalings": 385,
+    "divisibility_checks": 11936,
+    "saturation_controls": 9145
+  }
+}

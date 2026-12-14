@@ -1,0 +1,9 @@
+{
+  "title": "Dominant prime · cyclotomic restrictions",
+  "status": "ordinary proof and finite checks",
+  "summary": "For the specified near-dominant power with nonsquare (q+1)/2, the exponent parameter k is at least 19,224.",
+  "next": "The square branch and larger parameters remain open.",
+  "counts": {
+    "polynomial_checks": 530
+  }
+}

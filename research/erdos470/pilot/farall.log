@@ -1,0 +1,3 @@
+{'patterns': 192801, 'reciprocal': 529, 'power': 169, 'linear': 87, 'roots': 270, 'small': 1, 'squares': 2}
+boundary square and binomial checks passed
+local expansion tests 2496

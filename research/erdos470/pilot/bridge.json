@@ -1,0 +1,13 @@
+{
+  "title": "Recovering coverage after a prime gap",
+  "status": "ordinary proof and integer certificate",
+  "summary": "Any odd weird multiple of the 12-prime core needs at least 2,213,198,634,604,210,070,392 new primes. Through 3,983,757,542,287,578,126,703 new primes its excess must exceed the core raised to 398,375,754,228,757,812,670.",
+  "next": "Control the second failed width when the first gap has increased the maximum subset-sum gap to h.",
+  "counts": {
+    "minimum_new_primes": "2213198634604210070392",
+    "conditional_maximum_new_primes": "3983757542287578126703",
+    "excess_exponent": "398375754228757812670",
+    "sieve_primes": 100,
+    "sieve_degree": 12
+  }
+}

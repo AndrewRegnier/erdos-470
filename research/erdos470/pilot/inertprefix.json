@@ -1,0 +1,13 @@
+{
+  "title": "Excluding deficiency one throughout fixed logarithmic ranges",
+  "status": "ordinary proof for review",
+  "summary": "A quadratic character sieve excludes deficiency-one prefixes at every fixed budget coefficient. The two final powers bound now reaches any coefficient below 15. At excess two only O(log B) squarefree parts up to a fixed power of B remain in the stated range.",
+  "next": "Asymptotic with the stated small-prime and size assumptions. No effective cutoff. Individual exceptions remain open. Outside Lean.",
+  "counts": {
+    "progressions": 60,
+    "local_orders": 3030,
+    "inert_tests": 763,
+    "moments": 24,
+    "dyadic_blocks": 57
+  }
+}

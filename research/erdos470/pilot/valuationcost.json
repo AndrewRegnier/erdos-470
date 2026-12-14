@@ -1,0 +1,10 @@
+{
+  "title": "Small primes · lower bounds from excess valuations",
+  "status": "asymptotic proof for review",
+  "summary": "For an odd excess-two candidate with 105 dividing the small part w, the log of the remaining tail is at least (2.111439…−o(1)) B^(2w/σ(w)) when B^(2w/σ(w))/B grows without bound.",
+  "next": "The bound controls size. A larger tail or other valuation patterns can remain. No effective threshold or Lean verification.",
+  "counts": {
+    "cost_tables": 6,
+    "abundant_controls": 582
+  }
+}

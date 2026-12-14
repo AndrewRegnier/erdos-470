@@ -1,0 +1,9 @@
+{
+  "title": "Large least prime · shifted prime pairs",
+  "status": "draft proof for review",
+  "summary": "For weird n with all prime factors ≥B, the proposed lower bound on log n increases to (1.47192−o(1))B².",
+  "next": "Small absolute excess is not excluded.",
+  "counts": {
+    "integration_cells": 10000
+  }
+}

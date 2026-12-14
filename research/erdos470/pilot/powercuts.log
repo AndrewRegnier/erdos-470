@@ -1,0 +1,30 @@
+recurrence and elimination verified, j = 2
+recurrence and elimination verified, j = 3
+square weights 1 0 coefficient norms R M L W = 320 25 94 225
+square weights 2 5 coefficient norms R M L W = 3120 295 930 3175
+strict endpoint tests and 384^4 < 3^23 verified
+recurrence and elimination verified, j = 2
+2 A 0 2/9 2163/100
+2 Z 1/9 1/3 5047/100
+2 B 1/3 1/2 721/20
+2 short 13/27 5/9 19261/4
+reach 5/9 cap 5/9
+recurrence and elimination verified, j = 2
+explicit 2 A 0 1/5 upper thousandths 33
+explicit 2 Z 1/5 1/3 upper thousandths 1
+explicit 2 B 1/3 1/2 upper thousandths 33
+explicit 2 short 1/2 17/33 upper thousandths 25
+recurrence and elimination verified, j = 3
+3 pair1 0 1/11 339591/100
+3 Z 1/11 2/11 6283/100
+3 pair2 2/11 3/11 3969517/100
+reach 3/11 cap 3/11
+recurrence and elimination verified, j = 3
+explicit 3 pair1 0 1/11 upper thousandths 41
+explicit 3 Z 1/11 2/11 upper thousandths 6
+explicit 3 pair2 2/11 3/11 upper thousandths 644
+recurrence and elimination verified, j = 4
+4 fourth 0 1/11 867981/100
+reach 1/11 cap 1/11
+recurrence and elimination verified, j = 4
+explicit 4 fourth 0 1/33 upper thousandths 1

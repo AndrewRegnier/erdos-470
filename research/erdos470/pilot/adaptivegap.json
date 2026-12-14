@@ -1,0 +1,11 @@
+{
+  "title": "Covering the full three-prime range at arbitrary excess",
+  "status": "ordinary proof for review",
+  "summary": "The two-power bound N ≤ 10⁶ U^(26/3) reaches log U ≤ (5·2^.5577−ε)B² for rough U, and (5−ε)Y with a qualifying small-prime part. The shift now depends on the width of the first gap.",
+  "next": "Asymptotic with no effective starting threshold. A fourth remaining prime needs a further argument. Outside Lean.",
+  "counts": {
+    "paired_grids": 4899,
+    "synthetic_deficiencies": 149839,
+    "prior_replays": 3
+  }
+}

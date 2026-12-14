@@ -1,0 +1,3 @@
+Counter({'length': 17535, 'shift': 12163, 'open': 11742, 'sigma': 226}) {'open': 26, 'shift': 146, 'sigma': 170, 'length': 218}
+a=26 mod 31 roots {27}
+p mod 37200 [4801, 19681, 27121]

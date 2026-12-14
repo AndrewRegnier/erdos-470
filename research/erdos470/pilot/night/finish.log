@@ -1,0 +1,6 @@
+2026-12-12T07:07:23.826484+00:00 awaiting {60483: 'rank5b', 46218: 'after0504', 33816: 'affine1155', 36541: 'retire'}
+2026-12-12T07:08:04.439237+00:00 rank5b retired
+2026-12-12T07:08:04.439706+00:00 rank5b paused 41530000 10
+2026-12-12T09:39:52.149137+00:00 affine1155 retired
+2026-12-12T09:39:52.152445+00:00 affine1155 {'title': 'Affine gaps · 1155 and six new primes', 'status': 'paused', 'summary': '310 of 363 shift and support choices checked. 0 exact hits.', 'next': 'Check the complete support partition and exponent splits.', 'counts': {'groups': 363, 'completed': 310, 'boxes': 4131761865, 'hits': 0}}
+2026-12-12T09:39:52.161224+00:00 retire retired

@@ -1,0 +1,4 @@
+pair bounds 243/400 557/800 third derivative slack 1/40
+all crossing endpoints passed
+determinant rescalings 385
+linear denominator checks 11936

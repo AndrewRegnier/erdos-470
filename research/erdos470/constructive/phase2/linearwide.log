@@ -1,0 +1,3 @@
+6 Counter({'span': 6883156938050, 'left': 386888784507, 'near': 1942974, 'sums': 483520, 'leaves': 8740, 'closed': 1164, 'open': 8})
+18 Counter({'span': 10769700863878, 'left': 389294979467, 'near': 2909622, 'sums': 718632, 'leaves': 34917, 'closed': 2166, 'open': 9})
+2 Counter({'span': 1048342875139925, 'left': 2695793318309, 'near': 315908, 'leaves': 280244, 'closed': 11609, 'sums': 8915, 'open': 852})

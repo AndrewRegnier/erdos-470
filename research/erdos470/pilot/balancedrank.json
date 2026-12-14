@@ -1,0 +1,12 @@
+{
+  "title": "Small excess · a growing logarithmic exponent",
+  "status": "ordinary proof for review",
+  "summary": "With D=log log X and T=log log D, the proposed count through X at excess ≤Y is Y√X exp(−D(T−log T)/(2 log 2)+O(D)). Applies to either parity and all prime patterns.",
+  "next": "The onset may be enormous. No individual exclusion, practical cutoff or Lean verification.",
+  "counts": {
+    "predecessor": 598,
+    "complement": 499,
+    "nontrivial_H": 833,
+    "crt_residues": 1440
+  }
+}

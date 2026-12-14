@@ -1,0 +1,11 @@
+{
+  "title": "Excess two · a logarithmic list of squarefree parts",
+  "status": "asymptotic proof for review",
+  "summary": "For least prime ≥B and log N ≤ C B², at most O(log B) squarefree parts ≤B^A can occur at excess two, for fixed A,C. Includes prime squarefree parts.",
+  "next": "The large sieve bounds the list size. Individual exceptions, larger squarefree parts and larger N remain open. No Lean verification.",
+  "counts": {
+    "kernel_tests": 203,
+    "root_checks": 18274,
+    "ordered_products": 14641
+  }
+}

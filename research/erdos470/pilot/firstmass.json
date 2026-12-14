@@ -1,0 +1,11 @@
+{
+  "title": "Density · below 3.394 per million odd integers",
+  "status": "computer-assisted upper bound",
+  "summary": "A recursive prime partition bounds the asymptotic share of odd weird numbers among odd integers by 0.0003394%, using Fang’s exclusion through 10²¹.",
+  "next": "The fixed bound permits zero or a positive density. Increasing the divisor cutoff requires further exclusions. No Lean verification.",
+  "counts": {
+    "steps": 2000000,
+    "table_primes": 78497,
+    "moment_controls": 1080
+  }
+}

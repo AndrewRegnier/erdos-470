@@ -1,0 +1,4 @@
+primitive abundant 323 multiples covered 6323
+X 1024 chosen divisors 138 primitive targets 13 Y=2,26,100 all matched
+X 8192 chosen divisors 561 primitive targets 84 Y=2,26,100 all matched
+X 65536 chosen divisors 2202 primitive targets 319 Y=2,26,100 all matched

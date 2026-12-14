@@ -1,0 +1,4 @@
+Counter({'tested': 177930, 'mod2': 121, 'mod4 exclusion': 112, 'three bases': 9})
+weighted moment identities passed
+binomial low coefficients 321
+even branch Counter({'tested': 207922, 'mod4 exclusion': 107})

@@ -1,0 +1,18 @@
+spurious equation solution 16629 16699 20071 94561
+deficient 20 17 1811
+deficient 29 22 1648
+deficient 42 30 1530
+deficient 61 40 1499
+deficient 89 55 1431
+deficient 130 77 1423
+deficient 191 108 1420
+deficient 280 154 1418
+deficient 412 221 1416
+deficient 606 319 1416
+deficient 893 463 1415
+deficient 1315 675 1415
+deficient 1937 988 1414
+deficient 2855 1447 1414
+twins202 14 crossings independently recomputed
+control202 9 crossings independently recomputed
+replay-ok

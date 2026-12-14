@@ -1,0 +1,9 @@
+{
+  "title": "Excess two · remaining squarefree parts",
+  "status": "ordinary asymptotic argument",
+  "summary": "Outside a set with convergent reciprocal sum, the squarefree part must be a prime p ≡ 15 mod 16. Its exponent h is 1 mod 4 and (h+1)/2 has no prime factor ≤ (log p)^(1/2−ε).",
+  "next": "The h=1 branch survives. Exceptional squarefree parts can still support solutions.",
+  "counts": {
+    "modulus": 16
+  }
+}

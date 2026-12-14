@@ -1,0 +1,2795 @@
+{
+  "AdjacentDigitLayers": {
+    "axioms": {
+      "OddWeird.adjacentDigitLayersCover": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "2cbd7732c136f1fe0d6042d9b375e624d9b1f1d2e420a5b7c3fcf816fcf51bc2"
+  },
+  "AffineGapWitness": {
+    "axioms": {
+      "OddWeird.oddWeirdOfDeficiencySixAffineTail": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.weirdOfSingleLargeTailDivisor": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "48fc99537c907cce94658540cd89b9511b6c7d8759266ef91eaf74a1717170d9"
+  },
+  "AffineTailSquare": {
+    "axioms": {
+      "OddWeird.affineSigmaOddPowerSquareResidue": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.affineSigmaSquareResidue": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "73fb847e81a78ddcd5ed0c14d6b36379b04bc55f806b3e77955ceb86271d1749"
+  },
+  "AnchorExcessTwo": {
+    "axioms": {
+      "OddWeird.ne_excess_two_of_odd_of_1155_dvd": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.ne_excess_two_of_odd_of_315_dvd": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "2e328978cca0346b7ac6c173fa5eac41c690d7014f2e68a2b6fbffbf3d2899b3"
+  },
+  "AnchorLastGap": {
+    "axioms": {
+      "OddWeird.lastGap105Equation": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.primitiveLastGap105": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.properCoverage105": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "853fa276e2c9add92a85b37f0da4290258bcffbdbc25feb8f8477847cc7e9838"
+  },
+  "AnchorRetention": {
+    "axioms": {
+      "OddWeird.oddWeird105CofactorOf1155": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddWeird105CofactorOf315": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.retain1155_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.retain315_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "d20b8b13ae5331c7d378c19b2977e7b34a3d49c80b8d5511bc050913bb9ff6b4"
+  },
+  "ApproximateTarget": {
+    "axioms": {
+      "OddWeird.noOddWeirdIffApproximateFromAbove": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "26f0796bce61af476e68ef54b5e9e706ab67bf5580cc092c3782e2c840acd5ca"
+  },
+  "BalancedFourCoefficients": {
+    "axioms": {
+      "OddWeird.balancedFourCoefficientsNonzero": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "ea92303d398e42da0b4e382dc02d36296a8790c6d34052caeda65b323ff94812"
+  },
+  "BandDecrement": {
+    "axioms": {
+      "OddWeird.bandDecrement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "90feef4f38663cd8effdb048e3a315145615320feee5c197d71c7a3f7fc3dc64"
+  },
+  "BlockExcess": {
+    "axioms": {
+      "OddWeird.pseudoperfect146418825": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectOfScaledDivisorBlock": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectOfTwoDivisorExcess": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "0fbd6d811cdeaf7681dce2862de6e3d4b08545126dda72a4cf682129a3afb66a"
+  },
+  "CarryBoundary": {
+    "axioms": {
+      "OddWeird.oddWeirdImpliesCarryBoundary": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.weirdPrimeStepOfPseudoperfectPower": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "970235df50738441534e33e1b12e00afbbed6cc77169806dd3d1993a8b3807cf"
+  },
+  "CarryDescent": {
+    "axioms": {
+      "OddWeird.missingDigitIntervalOfMissingCarry": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectPrimePowerOfStrictCarryCoverage": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.radixCarryOfSmallerPredecessors": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "0f13c14a41141be4bb3caa0f8eb46568783ccbc87a861f98882598ec43b04e33"
+  },
+  "CarryLayers": {
+    "axioms": {
+      "OddWeird.RadixCarry.bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.RadixCarry.pad": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.RadixCarry.toLayerSum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.RadixLayerSum.toCarry": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.radixCarryNextIff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.radixCarrySaturates": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.radixCarryStepIff": [
+        "propext"
+      ],
+      "OddWeird.radixLayerSumComplete": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.radixLayerSumIffCarry": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.radixLayerSumWithBinaryWeightsComplete": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.radixLayerSumWithWeightsComplete": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "80d8bce336810fd6a7e0dcfbba199cf9e0dffe7440eb703c50d7ce0dc81f39b2"
+  },
+  "CloseDigitLayers": {
+    "axioms": {
+      "OddWeird.closeDigitLayersCover": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.closeDigitLayersCoverInt": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "9dcca3e4e2a916b92d7f321f42dac3eddcae2a089b31740277a689f81977956d"
+  },
+  "ClosePrimeSpread": {
+    "axioms": {
+      "OddWeird.excessLowerOfShortTailResidue": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.fourOffsetsSpread": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "5cafe037b193a2d9f1c168b8c41fc1689ff3e7ceaa09980d0574dfbaeeeb6c92"
+  },
+  "CloseSpreadVariance": {
+    "axioms": {
+      "OddWeird.closeSpreadVarianceBound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.closeSpreadVarianceBoundOfWidth": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.closeSpreadVarianceIdentity": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "c6f51d19a037a4c910b80bf1a7d04014bfddd0feb99ccade575d6f5755275c2f"
+  },
+  "CloseTailRank": {
+    "axioms": {
+      "OddWeird.closeTailListVarianceIdentity": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.closeTailPairwiseSpreadEq": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.closeTailSpreadPositive": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.closeTailVarianceIdentity": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "1f6745a7a261ceac9300d22a0526703a2ba2ebdbec63fc50ec1a6b913eb73053"
+  },
+  "CofactorCoverage": {
+    "axioms": {
+      "OddWeird.attainedCoprimeDivisorLayers": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectOfCofactorCoverage": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectOfCofactorResidual": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "eb2fa1d25468d407b7400cc79f317725a4c7e6264bfce03c648cac077254eb0d"
+  },
+  "CofactorStrideLift": {
+    "axioms": {
+      "OddWeird.coversProperMultiplesMulCofactor": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.coversProperMultiplesMulOddCofactor": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectFreshPrimePowOfCoveredOddCofactor": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "03c69c6ac63a672e14588e0d5aa19ada2c3efbb5b981bcdaa91ab8d3d6818fd3"
+  },
+  "CommonSigmaModulus": {
+    "axioms": {
+      "OddWeird.coprime_and_dvd_of_sigma_affine_prime_support": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.dvd_mul_of_sigma_affine_prime_support": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.modEq_one_and_sigma_modEq_one_of_prime_support": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.prime_sq_not_dvd_sigma_support_modulus": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.sigma_excess_three_support_modulus_dvd_four": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.sigma_modEq_one_of_prime_support": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.sq_modEq_self_of_sigma_prime_support": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "ea7751e33556bb21f6c235a80251215e75f9b6e543c8572622552c5de0bce289"
+  },
+  "CoprimeCoreObstruction": {
+    "axioms": {
+      "OddWeird.coprimeSigmaOfCoprimeProduct": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.noCoveredStrideOfCoprimeOddCore": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "b8300c340974b8885f9c82dabcaa5c6662a18aeed60d9197c8ca47783d282190"
+  },
+  "CoprimeSupportBound": {
+    "axioms": {
+      "OddWeird.coprimeComparisonProducts_lt_two": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.coprimeComparisonRows_tailTable": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.coprimePrefixCases_smallNext": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.ratioProduct_one_le": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.successorRatioProduct_compare": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.successorRatioProduct_extra": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.successorRatio_antitone": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "a058eaabf0ef1eff45fabc297fd4e3fd6a7ff951c1cda60bbe2641f8dbc5d155"
+  },
+  "Core105LargeGap": {
+    "axioms": {
+      "OddWeird.core105Excess198Witness": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.missingSumOfZeroBit": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "8dcf702ed2531ada3090e5656c468296e6936665f7917ec6f045f0f04ada0538"
+  },
+  "CoveredCoreExclusion": {
+    "axioms": {
+      "OddWeird.noPrimitiveWeirdOfEvenCoveredCore": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.noWeirdOfEvenCoveredCore": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectOfCoveredCoreDeficiency": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "72adad32998982a0b4ffb1784dbcda1081824bdea689c2fa3a39008b556056b0"
+  },
+  "CoveredSquareObstruction": {
+    "axioms": {
+      "OddWeird.coveredCorePrefixSquareCongruences": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.noWeirdOfCoveredCore195Square": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.unitDeficiencyOfCoveredCoreCompletion": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "6c769da5473cf990cc54061549b034b1cecaec932c2b70c83561b9b0a688a84b"
+  },
+  "DensityReduction": {
+    "axioms": {
+      "OddWeird.countLowerAtMultiples": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.countLowerWithAdditiveError": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.countWithLowerAtMultiples": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.countWithLowerWithAdditiveError": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.factorialTotientDensity": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.failedMultipliersLeWeightedSum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.noOddWeirdOfArbitrarilySmallCount": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.sumReciprocalSquares": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "3372122500893ce0236ce4c400fb56fd91db6f8074a71c64b5925a924ee66be1"
+  },
+  "DivisorIntervals": {
+    "axioms": {
+      "OddWeird.attainsInTwoLayers": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.complement": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.extendDivisorInHalves": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.extendInterval": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.extendMany": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.finsetOfAttains": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.gapForLargePrime": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.insertUpToDouble": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.intervalPlusMultiple": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.missingProperMultipleOfWeirdFreshPrime": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.notWeirdOfInterval": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectFreshPrimeOfCoversProperMultiples": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.targetOfExcess": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "a0494deba1066f69d67e7f3927473e2d2a7936321e3d150cade51f77086a4e24"
+  },
+  "DivisorLayerDigits": {
+    "axioms": {
+      "OddWeird.attainedDivisorSumMulPrimePowSucc": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.attainedProperDivisorSumMulPrimePowSucc": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.divisorLayerDisjoint": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.divisorsMulPrimePowSucc": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.properDivisorsMulPrimePowSucc": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "5fa1880224947965c8a32912a24f8d59933cd4dbfacde5ec0360490f0d884dcc"
+  },
+  "DominantThreeCongruence": {
+    "axioms": {
+      "OddWeird.dominantExcessThreePrimeAndExponent": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.dominantExcessThreePrimeModSixteen": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "a9e5b289a71f2d90e480b319bbe9378d6531171814789c0639c641d07506f7b7"
+  },
+  "EffectiveSupportSplit": {
+    "axioms": {
+      "OddWeird.abs_prod_sub_prod_le_sum_abs_sub": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.rational_half_gap_of_cross_ne": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.support_split_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.support_split_bound_of_inverse_index": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "c106d4c20e0b4ddc5c9b00a92d1136ec4f4397c6e51387a5a467972174e78e15"
+  },
+  "ExceptionalPowers": {
+    "axioms": {
+      "OddWeird.exceptionalPrimes_card_le_of_dvd": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.exceptionalPrimes_subset_of_dvd": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.noOddWeirdInExceptionalSectorOfPrimitive": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "3cf259bff9735c0ba938f6b0d14cf9ae6462ca603297ce9cf9530f14963fca20"
+  },
+  "Excess": {
+    "axioms": {
+      "OddWeird.almostPerfectExtension": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.almostPerfectOfDominantPrime": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddWeirdIffOfExcessFour": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddWeirdIffOfExcessSix": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddWeirdOfAlmostPerfectDouble": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddWeirdOfExcessSeventeen": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddWeirdOfExcessTwo": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddWeirdOfPrimeNeighborDeficiencyTwo": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddWeirdOfThreeHalves": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pellSeventeenWitness": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectOfRepresentedExcess": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.weirdOfExcessBelowNewPrimes": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.weirdOfMissingExcess": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.weirdOfSmallExcess": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "3ae43a5e13734099dea7044ef495c0f3bb389c81e610285748464d210c942955"
+  },
+  "ExcessThreeLehmer": {
+    "axioms": {
+      "OddWeird.excessThreeLehmerTerm_ne_sign": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "83f429219549835ca7fa1681387c709ea2521febbc3c7cd938660ff36ee38e2c"
+  },
+  "FactorDesign": {
+    "axioms": {
+      "OddWeird.factorPairWitness": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.fixedTwoWitness": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.movingBaseDenominator": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.movingBaseSplitIdentity": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "82de08a37ca8493bc893f7179ed2dcbb1384e5c6be6310b27474bc288ee61882"
+  },
+  "FangAnchorIncrements": {
+    "axioms": {
+      "OddWeirdSubproblems.anchor315_times_eleven_pseudoperfect": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.weird1155_exact_anchor": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.weird315_exact_anchor": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "65bdede387614e72a05ff9c5aea7cb16010328af835c5aeb62b8d4aba0492257"
+  },
+  "FangLastPrimeExcess": {
+    "axioms": {
+      "OddWeirdSubproblems.lastPrime_dvd_of_excess": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.lastPrime_forced_of_small_excess": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "cff71927e179cd99419b3109dda1f112966333c48d6558396bb605f6ec09a3a9"
+  },
+  "FarEndpointDigits": {
+    "axioms": {
+      "OddWeird.farEndpointDigits": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "4d2c0e168d8f1f920241e3b1ce990a5a5d95183ab1f3db5a850731eede92415f"
+  },
+  "FirstBreakCoverage": {
+    "axioms": {
+      "OddWeird.extendIntervalAtTotalSubTwo": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.firstBreakAboveFullTotalAtDeficiencySix": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.firstBreakBelowTwicePrime": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.firstBreakCoreMultipleAttained": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.firstBreakDeficiencySixAtMostEight": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.firstBreakOddCoreDigit": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.firstBreakPermanentHole": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.firstBreakPseudoperfectAtSmallExcess": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.firstBreakThreePrimeBudget": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.firstBreakThreePrimeLargestBound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.firstBreakWeirdIffBelowTail": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "d7e075b7e4ab143eb91da88df5ba0bcd1b37361573c573ca27ed1449a2779a74"
+  },
+  "FirstGapLayers": {
+    "axioms": {
+      "OddWeird.firstGapBelowRoughTail": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.threeLayerFiniteHoles": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.twoLayerFiniteHoles": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "bd1486bfe410fa6969a30fbeca0c93b243743766c83725867689a552cf8fb74a"
+  },
+  "FourNearBounds": {
+    "axioms": {
+      "OddWeird.FourNearProfile.excessBounds": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.FourNearProfile.excessBoundsSmall": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "76b8906e171af694608c81fa4b48e673578f02d477e89fa6c4b8d1e7ba31305d"
+  },
+  "FourNearExclusion": {
+    "axioms": {
+      "OddWeird.fourNearDivisorSumImpossible": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.fourNearExcessImpossible": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "13ca4846d41ef442ab44a3c4bc32a8e45e616a76a47921851ae427081a745b4d"
+  },
+  "FourthPowerSuccessor": {
+    "axioms": {
+      "OddWeird.squareRootModThreeOfExcessTwo": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.threeDvdDivisorSumOfModThree": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.threeDvdFourthRootOfExcessTwo": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "3bed6ce8877db46d6e083079da27388e2774db77a47ac22cf20e89f9839bc290"
+  },
+  "GapTailCoprime": {
+    "axioms": {
+      "OddWeird.coprimeDivisorSumOfLargeTail": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.coprimeSelfDivisorSumOfLargeTail": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "2eb32103d3d9d3a8b9ef04904aa164136327baae1ed3fa5806fe7a5d9c59c309"
+  },
+  "HigherPowerOddPart": {
+    "axioms": {
+      "OddWeird.padicValNatTwoGeomSumEvenLength": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.primePower_le_oddPart_divisorSum_cube": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "17e29d0386de826c6a838199946117a38105cbc7422068194dd2fdef8440e73f"
+  },
+  "HigherPowerProduct": {
+    "axioms": {
+      "OddWeird.higherPowerProduct_le_oddPart_cube": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "e36fe20658fdbde5fe94f04599f0048f6bd2df6cb8b58665bb7517573a79d064"
+  },
+  "IndexInterval": {
+    "axioms": {
+      "OddWeird.existsSubproductNear": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.noOddWeirdOfDenseIndexGaps": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.weirdMultiplesNearIndex": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "beef1569b380f66a2bb8f23f34c5f01d41b77eb583c8851b8a6cda78b5da124b"
+  },
+  "IndexSeparation": {
+    "axioms": {
+      "OddWeird.oddSquarefreeAbundancyGap": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddSquarefreeAbundancyGapMul": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddSquarefreeAbundancyGapOfLe": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddSquarefreeCrossDifference": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "ade4670238bc9e99e63bf22fd3e4e1b9df997b3a1500d9a5a1f35d0832ed9f72"
+  },
+  "IntervalReplay": {
+    "axioms": {
+      "OddWeirdSubproblems.cover_mono": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.cover_of_bitIntervalOk": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.cover_of_growIntervalOk": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.cover_of_validated_bits": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.cover_of_validated_growth": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.cover_of_verified_divisor_interval": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.cover_reflected_bits": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.divisorListOk_sound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.sum_toFinset_of_nodup": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.testBit_subsetBits": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "9d27f82c8a4afe471921cbb3afb6c5d12b8a2913eeb64a501ae7a841478d3587"
+  },
+  "LastGapBudget": {
+    "axioms": {
+      "OddWeird.cofactorRadixLayerSumComplete": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.lastGapDeficiencyBound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.lastGapDeficiencyLeTwo": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.lastGapEvenDeficiencyEqTwo": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.limitedDivisorDigitsMulPrimePow": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "1d358c48527fa34fc692fcf8f76844200d6b1bc96d0ceb7a6cf89eff1ade34eb"
+  },
+  "LastPrimeExcessUniqueness": {
+    "axioms": {
+      "OddWeird.uniqueRepeatedCompletionBelowSigma": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "edfc8751d6d42eddffab3517b24b5879fd7aa28844684fb580fcb50f8169f403"
+  },
+  "LocalCarryCoverage": {
+    "axioms": {
+      "OddWeird.attainedProperDivisorSumOfInitialCoverage": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectPrimePowOfCoveredExcess": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectPrimePowOfLocalCoverage": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectPrimePowOfUniformLocalCoverage": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "f7a8ec5df640083687ba52863f381b1484290fc60e0877e61288bfadb707710a"
+  },
+  "MersenneBound": {
+    "axioms": {
+      "OddWeird.mersenneExponentLe": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "a343678753ec1d79a60b32f173fb133854b0abc95efcbb4da9a39da0b6982f02"
+  },
+  "MersenneOrderBudget": {
+    "axioms": {
+      "OddWeird.twiceSumPrimeDivisorsLeOfComposite": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.twiceSumPrimeFactorsLeOfComposite": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.twiceSumPrimeFactorsListLeOfComposite": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "5e0ee4e4e7198d4e92b5ebf8b1036fcf6dab484348f18162117064e4e2d76664"
+  },
+  "MersenneRotation": {
+    "axioms": {
+      "OddWeird.mersenneInverseRotation": [
+        "propext"
+      ],
+      "OddWeird.scaledMersenneInverseRotation": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.scaledTwoPowLeMulOfMersenneRotation": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.twoPowLeMulOfMersenneRotation": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "4211cc112731125e5ff3881a41899dae0972ae6000105e03d2b4af1a97dbce82"
+  },
+  "MixedFifthQuartic": {
+    "axioms": {
+      "OddWeird.mixedFifthPrimitiveSquareClassObstruction": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.mixedFifthQuarticMobius": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.mixedFifthQuarticToCubic": [
+        "propext"
+      ],
+      "OddWeird.mixedFifthSquareClass_forces_even": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "2b50b0eb2ffef855f3dec4f0c6e89b7e94dda3489179cee591492e977568ff24"
+  },
+  "MixedProductOrder": {
+    "axioms": {
+      "OddWeird.orderOf_finset_prod_dvd_distinct_lengths": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.squarefree_odd_orderOf_finset_prod": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.squarefree_odd_orderOf_mixed_product": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "9e51e5e1a788b4c66f6df9196b9eaaf860f97a92430dae80e57ed3b0937aa2ea"
+  },
+  "MixedRadixExcess": {
+    "axioms": {
+      "OddWeird.pseudoperfectOfCoveredThreePrimeShifts": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectOfMixedRadixExcess": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "367c9a6eb6d6eb5d823124608cd46838a61995f6fd19733c2dd2ef359ef337f1"
+  },
+  "MixedSupportCost": {
+    "axioms": {
+      "OddWeird.mixedCheapProduct_forces_five": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pureCost_dvd": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pureCost_modEq": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "ffcccec95a545c9ef5c82fa8ca071b9d1df68728742b024285b3c598e8927fdf"
+  },
+  "MultiplierGap": {
+    "axioms": {
+      "OddWeird.multiplierGapAbove": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.multiplierSubsetSumEndpoints": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.multiplierSubsetSumGap": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.multiplierSubsetSumSplit": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "354a46a3288c7bf2b6693f3be0e577beac179e9d0ac189085d33dbf1c9bdd1d5"
+  },
+  "MultiplierThreshold": {
+    "axioms": {
+      "OddWeird.multiplierLowerBoundOfPseudoperfect": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectOfMultiplierRemainder": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "fa6083ec616af6cab96daf8846fa0b067e10d2bbf28ad09e72b615891d3e6ef2"
+  },
+  "Multipliers": {
+    "axioms": {
+      "OddWeird.existsIffInfinite": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.weirdMultiply": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.witnessesInUnits": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.witnessesWithPrimeDenominator": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "f641c4bad044d91e7f541f1716a2c23289907fb5e8af426deac6bbc30487b155"
+  },
+  "OddPartPrimeBudget": {
+    "axioms": {
+      "OddWeird.oddPartPrimeBoundOrExact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddPartPrimeBoundOrExactOfModEq": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "c69834181b555d519ea48063e4b55bdd30f3e38de32cdc9e795437705d53c54f"
+  },
+  "OddPartSizeBudget": {
+    "axioms": {
+      "OddWeird.fourSumLeOfLocalSquareBudget": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddPartSizeBudget": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddPartSizeBudgetOfSumBound": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "aaf38e1a28c2b54b7f86277edf03d6d6505638b3988a60a508cacbe7feca6dc7"
+  },
+  "OverlapExcess": {
+    "axioms": {
+      "OddWeird.overlapExcessBalance": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.overlapExcessSeparation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "ebce2bef6ee2706034428370bee9aea0a2ea827081258140e69e08f77e4b8a32"
+  },
+  "PairProductDigits": {
+    "axioms": {
+      "OddWeird.pairProductDigits_cons": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pairProductDigits_difference": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pairProductDigits_equal_difference": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.unitSubsetSums_eq_univ": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "689891c839929cd8c608261bcd3da246ac1f9564a2f141f63abcf64167326576"
+  },
+  "PowerCrossing": {
+    "axioms": {
+      "OddWeird.existsOddWeird_iff_existsPseudoperfectInternalPrime": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.existsOddWeird_iff_existsPseudoperfectSquare": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.internalPrimeCrossing": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.noOddWeird_iff_pseudoperfect_of_pseudoperfectSquare": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.repeatedSquareCrossing": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "c9411b3752f24d2fdb061b1a833d4596a2e0b59a5de6ff14da624b5f9c00b1f9"
+  },
+  "PowerExcessCongruence": {
+    "axioms": {
+      "OddWeird.divisorSumPowerModPrime": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.excessPowerResidue": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.excessSquareOfPerfectPower": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "537917b940c2dfda0607dbe3020dfa4a1b11335d9104c924856a7fd3b204f4f6"
+  },
+  "PrimeColumnRotation": {
+    "axioms": {
+      "OddWeird.primeColumnRotation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "8b6ff7c202e0e2568d2329087ba7fddd9853720b15583a1ec98a6cec9be17625"
+  },
+  "PrimeDenominatorDescent": {
+    "axioms": {
+      "OddWeird.weirdDivPrimeDenominator": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "3b5d65ff81418272f4d177701647fdf841915e623aa116debdb3497134f040f4"
+  },
+  "PrimeExcessPowers": {
+    "axioms": {
+      "OddWeird.noPrimeExcessCubeFreeRoot": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.notWeirdPrimeExcessCubeFreeRoot": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "ebbf3395c71ac754381c8a8f2bc779701c7dbb7c3b46636f93b0902e1d6bfc66"
+  },
+  "PrimeFlipCertificate": {
+    "axioms": {
+      "OddWeird.pseudoperfectMulPrimeIffExcessPlusGap": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectMulPrimeIffUndershoot": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "1608ec9f0ecd1a52a4300a35788781ca7292a8c33cf55f0c00622a3046a4db61"
+  },
+  "PrimeFlipDensity": {
+    "axioms": {
+      "OddWeird.countWithPseudoperfectMultiplesLower": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.noPrescribedPrimeCrossingOfSmallCounts": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "8b8fdce113c2b1937c6712c155fda662287f9b0aa1327ad3aa24cf60b98cd4eb"
+  },
+  "PrimeGraphBand": {
+    "axioms": {
+      "OddWeird.excessLeBandUpperOfDeficient": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectOfCoveredExcessInterval": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectOfDeficientBandAndCommonDivisor": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "3264ada97c8943453265794c70d9170ef88b8b61fe0531f3d3cbbe49a643faed"
+  },
+  "PrimePowerCarry": {
+    "axioms": {
+      "OddWeird.attainedProperDivisorSumIffLayers": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectIffCarry": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectMulPrimePowStabilizes": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.radixLayerSumConsIff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.subsetSumDigitLeSum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.zeroMemSubsetSumDigits": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "0371b5f36a1a8ee3350f2513d96c35deb9049ab3ffa4b453cfb626594e7fdcd3"
+  },
+  "PrimePowerCompletion": {
+    "axioms": {
+      "OddWeird.primePowerCompletionIdentity": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.primePowerCompletionWindow": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.primePowerDeficiencyWindow": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "4af73ef2601354452f4440a9066c135b05a6f921abcce682898ddb050228c3b0"
+  },
+  "PrimePowerDeficiency": {
+    "axioms": {
+      "OddWeird.primeDivisorSumExact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.primePowerDeficiencyChange": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.primePowerDivisorSumEnvelope": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "39637fc43d14b82cdb359e135efa4d43e32be606c166cddb83a3f74e73c50e6f"
+  },
+  "PrimeSquareCongruence": {
+    "axioms": {
+      "OddWeird.primeModSixteenOfSquareExcess": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "191c0b0ba505920da05175ad4c831553f85d2055f3f82cb732e0c7fbaa3eab6c"
+  },
+  "PrimeSquareObstruction": {
+    "axioms": {
+      "OddWeird.existsPrimeFiveModEightDvdSquareAddOne": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.primeFiveModEightNotDvdMulSquareAddOne": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.primeMulOddSquareNeExcessTwoOfModEight": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "69caaa69394153789d71272afa9edb0cf86ca0a7d52efa0acb2132daa2a25198"
+  },
+  "PrimeSuccessorPowers": {
+    "axioms": {
+      "OddWeird.nonMersennePrimeSuccessor_exponent_eq_one": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.nonMersennePrime_eq_of_successor_pow_eq": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.primeSuccessor_eq_two_pow_of_eq_pow": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "906be503c8269689b595686c81eb60dcb7423d1ccce8fdd7a35c2d4186312ac7"
+  },
+  "PrimitiveCarryGap": {
+    "axioms": {
+      "OddWeird.leastOddWeirdPrimePowerDeletionGaps": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddWeirdIffPrimitiveCarryGaps": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.primitiveWeirdPrimePowerDeletionGap": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "024b7247a4c0323a87cca8cab98b4f72e615f712b65e92acab75c809a478d503"
+  },
+  "PrimitiveDivisor": {
+    "axioms": {
+      "OddWeirdSubproblems.atLeastSixOfPrimitive": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.noOddWeirdBelowOfPrimitive": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.primeDivisorNcard": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.primitiveWeirdDivisor": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.pseudoperfectOfDvd": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "0eaa21ba2c84bf094e1573cae50721faee344b59cb4a0f0bd893a2a7c122aabc"
+  },
+  "PrimitiveExcess": {
+    "axioms": {
+      "OddWeird.excessBound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.excessNotDivisor": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.incomingFactor": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.primePowerBelowDenominator": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "f149eea8c26a22f6da06f0275bab5d1e3c1cb04ff6e11eb91267c166715c9d2b"
+  },
+  "PrimitiveLastGap": {
+    "axioms": {
+      "OddWeird.primitiveLastGapDeficiencyBound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "6d05de6c10695ba0afd7f4384214d6a14a2aab596c7f489723769ed075a447dd"
+  },
+  "PrimitivePseudoIndex": {
+    "axioms": {
+      "OddWeird.primePowerExcessBoundOfDeficientDeletion": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.primitivePseudoperfectExcessBelowFactorialCutoff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.primitivePseudoperfectExcessBelowPrimeCutoff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.primitivePseudoperfectExcessBelowPrimePowerCutoff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.weirdPrimeDeletionOfLargeExcess": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "82cc49cc59d7a9586448e8916aa55e3086c9c024f5c8250d269e9320d26f2faf"
+  },
+  "PrimitiveReduction": {
+    "axioms": {
+      "OddWeird.deficientDivisorsOfLeast": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.primitiveReduction": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.scalePseudoperfect": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.weirdOfAbundantDivisor": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "f20af63e3cfca3cddf31a42beb6e0092d21455e2ab66716a7cb9c2326b134f02"
+  },
+  "ProgressionDensity": {
+    "axioms": {
+      "OddWeird.countResidueLiminf": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.countResidueLower": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.countResidueLowerLog": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.goodMultipliersInResidue": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.noCoprimeOddWeirdOfArbitrarilySmallResidueCount": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.noOddWeirdOfArbitrarilySmallTwoPowerResidueCount": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "20f24b8ab7d2a2cea1b3ee2ae4222ad0f0441437eb57c0d23f9d7e9a02452a92"
+  },
+  "ProperPowerCoverage": {
+    "axioms": {
+      "OddWeird.coversProperMultiplesFreshPrimePow": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.missingProperMultipleOfWeirdFreshPrimePow": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfectFreshPrimePowOfCoversProperMultiples": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "ed4dd65e958951f394a5ab7c7eac3ffeed78bcd7ea4cf4aa23b49fa0a23ca20f"
+  },
+  "ReciprocalObstruction": {
+    "axioms": {
+      "OddWeird.weirdInputsPseudoperfectLcm": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "e68ca8dc8d078fc7062704980ab2691ff0c4edce99cca6b661045c382fbfb938"
+  },
+  "RepunitLeadingProduct": {
+    "axioms": {
+      "OddWeird.repunitLeadingProduct_ne": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "24bb794de0b93eba80e9989506db79f5dd48d3b6a15aea33309d0208fae9a234"
+  },
+  "RepunitLengthSpacing": {
+    "axioms": {
+      "OddWeird.geomSum_lt_next_prime_of_same_length": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "42d402a6a24a5dc61dd66d47ee4100f5a82587ff1168246ee586e3542580c9a8"
+  },
+  "ResidueCount": {
+    "axioms": {
+      "OddWeird.cardCoprimeResidueBlocks": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.cardResidueMultiples": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.cardRoughResidueBlocks": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.cardRoughResiduePrefix": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.cardUnitResidueMultiples": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.coprimeFactorialIffRough": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "b1d98eda8d0910ad187adc1a13010e8361e78466c4ba1d30276c765228e42b19"
+  },
+  "ResidueWitness": {
+    "axioms": {
+      "OddWeird.weirdOfMissingResidue": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "3a745ea230988811eac25332444134f719260e2576e3eb25823e10056484fa6a"
+  },
+  "RoughAbundance": {
+    "axioms": {
+      "OddWeird.existsOddAbundantCoprimeProgression": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.existsOddAbundantProgressionAvoiding": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.existsOddSquarefreeAbundantCoprime": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.existsRoughSquarefreeLargeDivisorSum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "2106d9c176f57a6ab07c1a87438e8b7c22036d4fe8e8c6f5822f438fcfbfa2c4"
+  },
+  "RoughCoreGap": {
+    "axioms": {
+      "OddWeird.core105NinetyWitness": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddWeirdOfRoughCoreGap": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddWeirdOfSmallPrimePalette": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.roughCore105Witness": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "e0cf52356ce8add7f7b36b8e4d29b1aaee664d7b6682dbc1169cf541bd9d2431"
+  },
+  "SaturatedIndex": {
+    "axioms": {
+      "OddWeird.mixedIndexNeRatio": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.mixedIndexNeTwo": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "7f8e2a04a17ad4e6158a1bdf4640c254ba048c8c29e31301b6b40bed77739b85"
+  },
+  "SearchBounds": {
+    "axioms": {
+      "OddWeirdSubproblems.coordinate_index_eq": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.coordinate_prod_nonneg": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.deficient_iff_divisorSum_lt": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.divisorSum_append": [
+        "propext"
+      ],
+      "OddWeirdSubproblems.divisorSum_eq": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.exists_fit_of_mem": [
+        "propext"
+      ],
+      "OddWeirdSubproblems.index_le_limitingIndex": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.index_nonneg": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.limitingIndex_antitone": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.limitingIndex_nonneg": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.minimum_dvd": [
+        "propext"
+      ],
+      "OddWeirdSubproblems.minimum_valid": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.number_append": [
+        "propext"
+      ],
+      "OddWeirdSubproblems.number_cons": [
+        "propext"
+      ],
+      "OddWeirdSubproblems.number_pos": [
+        "propext"
+      ],
+      "OddWeirdSubproblems.powerSum_eq_sum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.slot_fits_split": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.slot_index_le": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.slot_prod_upper": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.tailFits_of_sorted": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.tailUpper_antitone": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.tailUpper_nonneg": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.tail_prod_upper": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "f01ef3bb9a4ae8c7889cc6975e9085c9b7b2e8fcb0bfc00aad9a49d0b583dae8"
+  },
+  "SearchRules": {
+    "axioms": {
+      "OddWeirdSubproblems.Slot.upperDen_pos": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.Slot.upper_eq": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.close_at_nondeficient_minimum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.close_minimum_decrement": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.close_minimum_eq_two": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.close_minimum_has_nondeficient_divisor": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.close_minimum_with_tail": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.close_minimum_witness": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.close_of_upperNum_le": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.close_of_upper_le_two": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.close_split_next": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.close_split_slot": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.decrement_coordinates": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.decrement_dvd": [
+        "propext"
+      ],
+      "OddWeirdSubproblems.decrement_primes": [
+        "propext"
+      ],
+      "OddWeirdSubproblems.forall\u2082_slot_split": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.number_gt_one_of_tail": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.primeCoordinates_left": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.pseudoperfect_of_excess_list": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.slot_den_pos": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.slot_upper_eq": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.tailUpper_eq": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.tail_den_pos": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.tightlySorted_nodup": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.tightlySorted_pairwise": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "1b3ae01bb36cc07844f3708ea4c9a142f452856cff230670391e4ed9e6a641db"
+  },
+  "SharpMultiplierDensity": {
+    "axioms": {
+      "OddWeird.cardRoughUnitMultiples": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.countResidueLowerWithEulerProduct": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.goodMultipliersInRoughUnitClass": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddReciprocalSquaresBound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.sieveModulusOutsideTotientRatio": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "857a3dd85dabd5cef957d4373bb5ef736df7235d594fb6a9a954aba3a60e6d30"
+  },
+  "SingleKernelSieve": {
+    "axioms": {
+      "OddWeird.divisorSumModPrimeOfExceptionalExponents": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.fourthPowerNeNegOneOfPrimeFiveModEight": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.geomSumModPrimeOfPrimePowerLength": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.neExcessTwoOfExceptionalExponents": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddOrderPowerMulSquareNeNegOneOfPrimeThreeModFour": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddPowerMulSquareNeNegOneOfPrimeFiveModEight": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.primePowerDivisorSumDvdOfPowEqOne": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.primePowerDivisorSumModPrimeOfPrimePowerLength": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.singleKernelNeExcessTwoOfOddOrder": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.singleKernelNeExcessTwoOfPrimeFiveModEight": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.squareAddOneDvdPrimePowerDivisorSum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "ab09783e9faa63ff2664c54f7c4dd4a78ea0b3460cbf127ca50b47659d8e0b9d"
+  },
+  "SmallExcessDescent": {
+    "axioms": {
+      "OddWeird.cofactorLtExcessOfNotDeficient": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.deficientDivisorsOfOddExcessTwo": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.deficientDivisorsOfOddSmallExcess": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "6d84668dae4f18325da00d885d11265f347be296f7b7d1bda6b88da2fad38379"
+  },
+  "SmallPrimeBoundary": {
+    "axioms": {
+      "OddWeird.oddWeirdIffSmallPrimeBoundary": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.pseudoperfect15015": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "87b506b7fffbcb708567349437d31a14bd6b37f1f1130cab49cc03fd5501a614"
+  },
+  "SquareClass": {
+    "axioms": {
+      "OddWeird.oddSumDivisorsSquare": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.threeMulOddSquareNeExcessTwo": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "6716c6ee7eb9e0a67216b9b299d5a19a5830787e2bf20327c491fb74be6a433b"
+  },
+  "SquareExcessThree": {
+    "axioms": {
+      "OddWeird.noSquarefreeRootExcessThree": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.squarefreeSquareSumModThree": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "8da13d5581c74c763e6a092e629d5e21a9a0c78bdcf126f05b592b8ef7eff74b"
+  },
+  "SquareIndexLimit": {
+    "axioms": {
+      "OddWeird.oddNumeratorProduct_ne_two": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.oddSquareSaturatedIndexNeTwo": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "41a625578ddc1d65a66984312cd5a634331c88820d924bcedd3ff09025f5bf7f"
+  },
+  "SquarePrimeCompletion": {
+    "axioms": {
+      "OddWeird.squarePairEquation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.squarePrimeResultant": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.squareResidueOfExcess": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "93896a815531919c1f9f1f5c34e662d55127d7fa0bd09f04a2e820e486d65e0c"
+  },
+  "SquareSuccessorSemiprime": {
+    "axioms": {
+      "OddWeird.dominantCubeGivesCurvePoint": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.dominantExcessThreeQuotientOne": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.isSquareOfOddDivisorSum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.localPowerDividesCofactor": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.localPowerQuotient": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.noDominantPowerTwoSquarePlusOne": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.noSquareSuccessorUpperPrimePower": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.noSquareSuccessorUpperSemiprime": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.upperNeighborPowerBound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.upperNeighborPowerDvd": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "6f58fb55e079f2d329e176a1af1cfc05e22b27f26d45f514ed6fa5973edd82dd"
+  },
+  "SquarefreeAbundancy": {
+    "axioms": {
+      "OddWeird.oddSquarefreeEqOfDivisorSumCrossMul": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "306ea6f623645d94a81ac8dfadf78ad26711283879d273da24d86701fb7eed65"
+  },
+  "SquarefreeMultiplierDensity": {
+    "axioms": {
+      "OddWeird.countOddWeirdWithSquarefullPartLower": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.countOddWeirdWithSquarefullPartLowerAtPeriods": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.noOddWeirdOfSmallFixedSquarefullPartCounts": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.roughNonSquarefreeCount": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.squarefreeGoodMultipliersAtPeriods": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.squarefullPartMulCoprimeSquarefree": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "5478d22523ddef5eae3d0881e8b3650a8a05837c455506ac0930aa5def0b1238"
+  },
+  "SquarefreeRange": {
+    "axioms": {
+      "OddWeirdSubproblems.squarefreeExcess": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.squarefreePseudoperfectOfInterval": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.squarefreePseudoperfectOfProperInterval": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.squarefreePseudoperfectOfSubset": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.subsetSumIntervalInsert": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeirdSubproblems.subsetSumIntervalReflect": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "faaff986e269f95b848070552d3bd4658cb348900b2578fa046351844c6c5656"
+  },
+  "SuccessorPowerWitness": {
+    "axioms": {
+      "OddWeird.oddWeirdOfSuccessorPower": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.successorPowerCofactor_modEq": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.successorPowerCofactor_mul": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.successorPowerCofactor_mul_add_one": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.successorPowerCofactor_odd": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.successorPowerExcessTwoIff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "6be4985efeb8bb63deee4a1ecf4c5e25c31aae5f791448202e8914bfb6ec3196"
+  },
+  "SuccessorSupportedSigma": {
+    "axioms": {
+      "OddWeird.primePowerExponent_eq_one_of_successorSupport": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "dbb98570b7d37f5c92dbda84563df3a9aca6657017a0c7d8db5a40e96744b09e"
+  },
+  "TerminalFringe": {
+    "axioms": {
+      "OddWeird.terminalFringeDeficiencySix": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.terminalFringeRemainder": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "4431851c100bde30f2fda530ac34a7bf305fcae4ed4b1778bacaf0c76ac8c84b"
+  },
+  "TernaryCarryInterval": {
+    "axioms": {
+      "OddWeird.ternaryCarryOfCentralDigitInterval": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.ternaryCarryOfOptionalWeight": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "3af9c60e9106ebd85e5b838bddd9c02a7671d163233e8746345af325bd59970f"
+  },
+  "TernaryCrossing": {
+    "axioms": {
+      "OddWeird.noAttainedDivisorSumOfLargePrimeResidue": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.ternaryFirstCrossingExcess": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.ternaryTopDivisorBound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "d435f200a36f4dd8394749bf10fe001e5fc8b36cc329ea9373ec91c21a8f86a1"
+  },
+  "TwinDivisorSum": {
+    "axioms": {
+      "OddWeird.twinDivisorSumMod": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.twinDivisorSumQuarticMod": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.twinDivisorSumSquare": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "bb70999f47aefc0bf7222b92e3ce333ff124f8b2168a6eb46651dc9039cd97d9"
+  },
+  "TwinOrbitSieve": {
+    "axioms": {
+      "OddWeird.twinPellOddOrbit_five_dvd_of_seven_dvd": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.twinPellOddOrbit_thirteen_dvd_of_seven_dvd_index": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "f230ec811c1670644eeb3518318009af156bb6fff1a0a6700d61394542e72302"
+  },
+  "TwinSquareExcess": {
+    "axioms": {
+      "OddWeird.twinMulCoprimeSquareExcessTwoPell": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.twinMulCoprimeSquareExcessTwoSmallerPrimeModEight": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.twinMulSquareExcessTwoLargerPrimeModFour": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.twinPellNormModSquare": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "0bd8a5a49777f7de62bad47e8ba1df11c3a744f3a78cf98048f5d254c2aa5579"
+  },
+  "TwoLastGaps": {
+    "axioms": {
+      "OddWeird.anchor105UnitEquationOfSmallDeficiency": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.covered105TwoPrimePowerUnitEquation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.coveredCoreTwoPrimePowerDeficiencyLeFour": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.smallDeficiencyOfTwoLastGaps": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.twoPrimePowerAbundanceDeficiencyBound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.twoPrimePowerWeirdForcesSmallerGap": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "7dd019710d0cd2ea70288f5b70f62e352a39e276b2418e0384d6f8370d5ae523"
+  },
+  "UnitPrefixDeficiency": {
+    "axioms": {
+      "OddWeird.noUnitPrefix195Square": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OddWeird.unitPrefixSquareCongruence": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "digest": "24b5dea0642593086c0cc77fe75b42fbf929e0d123c90f38af49897079a88fe5"
+  }
+}

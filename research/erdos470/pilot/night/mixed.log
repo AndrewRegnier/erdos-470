@@ -1,0 +1,5 @@
+3 66 16
+4 55 13
+5 198 48
+passed ((3, 2, False), (5, 4, False), (11, 2, False), (163, 1, True), (853, 1, True)) 12878
+passed ((3, 2, False), (5, 4, False), (11, 6, True), (163, 1, False), (853, 1, False)) 6121117

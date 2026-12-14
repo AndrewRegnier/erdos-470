@@ -1,0 +1,10 @@
+{
+  "title": "Prime count · cyclic divisor identities",
+  "status": "conditional asymptotic bound",
+  "summary": "For a least odd weird n let K be the reduced denominator of σ(n)/n and L = ceil(log₂ K). If every exponent is at most L^(1−δ) for fixed 0 < δ < 1, then ω(n) = Oδ(L/log L). This includes squarefree candidates.",
+  "next": "Larger prime counts force concentration on high exponents. Small excess remains open. The proof has no Lean verification.",
+  "counts": {
+    "joint_terms": 12959,
+    "cyclic_transitions": 88
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Prime intervals · absolute excess",
+  "status": "ordinary asymptotic argument",
+  "summary": "For large B a primitive weird N supported on primes ≥ B with log N ≤ (3−ε) B² has absolute excess O(B).",
+  "next": "Small absolute excess is unresolved. The size restriction matters.",
+  "counts": {
+    "finite_bands": 5,
+    "synthetic_blocks": 59916
+  }
+}

@@ -1,0 +1,7 @@
+complete 31 1000000000000000000000000000000000000 [2] Counter({'rows': 266760, 'primes': 20256, 'four': 17101, 'split': 6390, 'powerrows': 6390, 'native': 3679, 'products': 3558, 'sums': 93, 'factored': 4})
+complete 29 1000000000000000000000000000000000000 [2, 22] Counter({'rows': 534175, 'primes': 60143, 'four': 28678, 'split': 19938, 'powerrows': 19934, 'products': 12888, 'native': 12182, 'sums': 1085, 'factored': 4})
+complete 19 1000000000000000000000000000000000000 [2] Counter({'rows': 679450, 'four': 20587, 'primes': 13760, 'split': 8514, 'powerrows': 8511, 'products': 7831, 'native': 6732, 'sums': 1643, 'factored': 3})
+complete 23 1000000000000000000000000000000000000 [2, 22] Counter({'rows': 876667, 'primes': 82103, 'split': 37526, 'powerrows': 37514, 'four': 34281, 'native': 26676, 'products': 24631, 'sums': 5538, 'factored': 8})
+complete 11 1000000000000000000000000000000000000 [2, 22] Counter({'rows': 411595, 'sums': 42644, 'split': 36406, 'powerrows': 36391, 'native': 32655, 'primes': 28437, 'products': 16754, 'four': 6000, 'factored': 158})
+complete 13 1000000000000000000000000000000000000 [2] Counter({'sums': 288988, 'rows': 136107, 'split': 26433, 'powerrows': 26416, 'native': 25560, 'primes': 6513, 'products': 1526, 'factored': 1180, 'four': 465})
+complete 17 1000000000000000000000000000000000000 [2] Counter({'rows': 4536258, 'split': 87225, 'powerrows': 86876, 'sums': 78897, 'native': 78839, 'products': 72076, 'four': 68724, 'primes': 61192, 'factored': 2497})

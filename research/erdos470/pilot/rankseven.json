@@ -1,0 +1,10 @@
+{
+  "title": "Seven prime factors · 6 possible excesses",
+  "status": "conditional computational result",
+  "summary": "Under the earlier exclusions, any odd weird number with at most seven distinct prime factors is primitive and has excess in {2, 6, 7, 11, 18, 22}.",
+  "next": "Eliminate the remaining exact equations with unbounded exponents.",
+  "counts": {
+    "excess_values": 6,
+    "extra_deficiency_boxes": 565696
+  }
+}

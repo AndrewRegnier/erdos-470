@@ -1,0 +1,9 @@
+{
+  "title": "Mixed prime powers · divisor bound",
+  "status": "ordinary mathematical argument",
+  "summary": "At the two-fifths scale with bounded ratio, excess-two cases (4,2) and (6,2) number at most X^(1/10+o(1)) and X^(1/15+o(1)) through X.",
+  "next": "These sparse families might still contain solutions.",
+  "counts": {
+    "exponent_pairs": 2
+  }
+}

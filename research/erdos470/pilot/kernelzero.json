@@ -1,0 +1,11 @@
+{
+  "title": "Excess two · bounded list from Dirichlet zeros",
+  "status": "asymptotic proof for review",
+  "summary": "At fixed A,C and large B, excess two with all primes ≥B and log N ≤ C B² allows only O(1) squarefree parts ≤B^A. Each requires a nonreal Dirichlet L-zero within O(1/log B) of 1.",
+  "next": "The list bound is unconditional. GRH would exclude these candidates, but individual exceptions remain open unconditionally. No Lean verification.",
+  "counts": {
+    "scale_checks": 961,
+    "zero_comparisons": 51240,
+    "twist_checks": 465
+  }
+}

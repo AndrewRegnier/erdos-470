@@ -1,0 +1,10 @@
+{
+  "title": "When shared factors force a much larger tail",
+  "status": "asymptotic proof for review",
+  "summary": "For a sufficiently dense initial rough part a through B^D, if G=gcd(a,σ(a))/w≥B^(1000D), then log(N/excess)≥G^0.32 and at least G/B^(10D) further primes are necessary. For w=3, log(N/excess) exceeds (1+ε)B^1.5 for some ε>0 with arbitrary gaps and exponents.",
+  "next": "The first result needs the initial index and common-factor bounds. The w=3 result uses the earlier Baker–Harman input. Finite arithmetic only, no Lean verification.",
+  "counts": {
+    "divisibility_checks": 384,
+    "receiver_incidences": 7666
+  }
+}

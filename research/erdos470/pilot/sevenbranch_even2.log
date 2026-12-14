@@ -1,0 +1,18 @@
+19 23 (2, 6, 14, 18) 9.599 {'nodes': 1000001, 'final primes': 163816} open budget
+17 23 (2, 6, 14) 9.29 {'nodes': 1000001, 'final primes': 144243} open budget
+17 19 (2, 6, 14) 8.799 {'nodes': 1000001, 'final primes': 167543} open budget
+13 37 (2, 6, 18, 36) 6.335 {'nodes': 663176, 'final primes': 90771} complete
+13 31 (2, 6, 18, 36) 9.196 {'nodes': 1000001, 'final primes': 168088} open budget
+13 29 (2, 6, 18) 9.195 {'nodes': 1000001, 'final primes': 165386} open budget
+13 23 (2, 6, 18) 9.417 {'nodes': 1000001, 'final primes': 168375} open budget
+13 19 (2, 6, 18) 8.772 {'nodes': 1000001, 'final primes': 166351} open budget
+11 59 (2, 6, 26) 2.686 {'nodes': 273947, 'final primes': 33560} complete
+11 53 (2, 6, 26) 3.238 {'nodes': 320856, 'final primes': 45214} complete
+11 47 (2, 6, 26) 9.525 {'nodes': 1000001, 'final primes': 168436} open budget
+11 43 (2, 6, 26) 10.052 {'nodes': 1000001, 'final primes': 173170} open budget
+11 41 (2, 6, 26) 9.435 {'nodes': 1000001, 'final primes': 173927} open budget
+11 37 (2, 6, 26) 9.264 {'nodes': 937227, 'final primes': 153058} open ('wide p', 53973650, 107947301, ((3, 6561, 0), (7, 49, 0), (11, 1771561, 0), (37, 50653, 0), (73, 28398241, 0)))
+11 31 (2, 6, 26) 9.38 {'nodes': 1000001, 'final primes': 161345} open budget
+11 29 (2, 6, 26) 9.595 {'nodes': 1000001, 'final primes': 163818} open budget
+11 23 (2, 6) 9.522 {'nodes': 1000001, 'final primes': 168528} open budget
+11 19 (2, 6) 9.17 {'nodes': 1000001, 'final primes': 169729} open budget

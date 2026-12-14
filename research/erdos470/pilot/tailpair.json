@@ -1,0 +1,10 @@
+{
+  "title": "Uniqueness near the minimum tail size",
+  "status": "asymptotic proof for review",
+  "summary": "For a common deficient part w and remaining primes ≥B, at most one candidate at each fixed positive excess survives below log-tail size (4√2/5−ε) B^(2w/σ(w)), assuming B^(2w/σ(w))/B tends to infinity.",
+  "next": "This allows one candidate and larger tails. The finite tests check the arithmetic only, without Lean verification.",
+  "counts": {
+    "pair_tests": 8911,
+    "shared_factor_tests": 7136
+  }
+}

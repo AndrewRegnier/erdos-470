@@ -1,0 +1,9 @@
+{
+  "title": "Excess two · prime squarefree parts",
+  "status": "ordinary analytic argument",
+  "summary": "For odd N = p^h m² of excess two with p prime and h odd exact, the distinct p with 2m²−σ(m²) ≤ p^(7/5−ε) have convergent reciprocal sum for each fixed ε>0.",
+  "next": "Larger deficiencies and exclusion of individual solutions remain open.",
+  "counts": {
+    "partition_controls": 314
+  }
+}

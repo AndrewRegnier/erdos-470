@@ -1,0 +1,15 @@
+gap cases 62200 early separations 52495
+d, projected group, simultaneous exclusions 3 6 2
+d, projected group, simultaneous exclusions 5 20 4
+d, projected group, simultaneous exclusions 7 42 6
+d, projected group, simultaneous exclusions 15 120 8
+d, projected group, simultaneous exclusions 21 252 12
+d, projected group, simultaneous exclusions 35 840 24
+d, projected group, simultaneous exclusions 105 5040 48
+E, candidates, exceptions -1 12500 []
+E, candidates, exceptions 3 12500 []
+E, candidates, exceptions 5 12500 [5, 85, 1205, 16805]
+E, candidates, exceptions 7 12500 []
+E, candidates, exceptions 11 12500 []
+E, candidates, exceptions 13 12500 [5, 13, 37, 85, 221, 565, 1237, 3133, 7925, 17285, 43693]
+E, candidates, exceptions 15 12499 [35, 2435]

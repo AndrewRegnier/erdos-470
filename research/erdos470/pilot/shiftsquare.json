@@ -1,0 +1,9 @@
+{
+  "title": "Excess two · uniform bound for two repeated powers",
+  "status": "elementary proof for review",
+  "summary": "For N=U p^h q^a odd of excess two with distinct exact powers h≥3, a≥2, the remaining factor satisfies N ≤ 4000000 U⁶. For h≥4 and a=2 the exponent improves to 41/7.",
+  "next": "The bound leaves candidates with larger remaining factors and those without the indicated pair open. No Lean verification.",
+  "counts": {
+    "equality_cases_excluded": 1
+  }
+}

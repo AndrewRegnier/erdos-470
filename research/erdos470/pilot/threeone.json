@@ -1,0 +1,12 @@
+{
+  "title": "Three remaining factors at deficiency one",
+  "status": "ordinary proof for review",
+  "summary": "Under the stated product ceiling, parity and a cubic moment give enough room to insert the first product. Extends both logarithmic coefficients to any fixed value below 8.3.",
+  "next": "Three remaining factors require v≤s^3.15 and the stated hole and deficiency bounds. See wideshift for a larger range. Outside Lean.",
+  "counts": {
+    "parity_checks": 6472,
+    "widths": 19828,
+    "moments": 276,
+    "square_cases": 49
+  }
+}

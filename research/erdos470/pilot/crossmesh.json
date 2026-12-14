@@ -1,0 +1,9 @@
+{
+  "title": "Excess two · four odd exponents",
+  "status": "draft proof for review",
+  "summary": "At most X^(12/25+o(1)) solutions through X have at most four primes of odd exponent. Every fixed number of odd exponents admits a power saving.",
+  "next": "The power saving decreases as more odd exponents are allowed.",
+  "counts": {
+    "primitive_controls": 117
+  }
+}

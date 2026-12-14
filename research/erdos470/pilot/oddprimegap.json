@@ -1,0 +1,11 @@
+{
+  "title": "Odd weird squares · excess at least 33 through 10⁶⁰",
+  "status": "computer-assisted exclusion",
+  "summary": "Every odd weird square up to 10⁶⁰ must have excess at least 33. For excess three alone any odd weird number exceeds 10¹⁶⁰, with no restriction on its prime count.",
+  "next": "Odd excesses above 31, larger squares and nonsquares remain open. The search has no Lean verification.",
+  "counts": {
+    "odd_excess_runs": 16,
+    "crt_controls": 1752,
+    "mixed_controls": 4500
+  }
+}

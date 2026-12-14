@@ -1,0 +1,11 @@
+deficient odd w through 100000, strict/equal/failed [49790, 0, 0] [(1, 1, 0), None, None]
+3 2 1
+9 5 2
+15 6 2
+21 10 3
+45 12 2
+105 18 2
+315 6 2
+1155 6 2
+9018009 819 3
+actual interval joins 204 top tests skipped for width 0

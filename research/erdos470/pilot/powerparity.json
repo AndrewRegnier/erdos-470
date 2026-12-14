@@ -1,0 +1,9 @@
+{
+  "title": "Linear prime · parity of two integer expressions",
+  "status": "ordinary mathematical argument",
+  "summary": "For N=p m² odd with excess two and p∤m prime, every exact prime power of m is below 3 m^(16/23).",
+  "next": "This improves the earlier 8/11 exponent for sufficiently large m. It does not exclude balanced factorizations.",
+  "counts": {
+    "critical_exponents": 2
+  }
+}

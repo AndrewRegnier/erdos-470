@@ -1,0 +1,9 @@
+{
+  "title": "Excess two · dominant powers",
+  "status": "conditional size bound",
+  "summary": "If an exact prime power of exponent at least two exceeds the complementary factor, its prime exceeds a billion and the number exceeds 10^240. The cube case uses published integral points.",
+  "next": "The bound leaves balanced factorizations open.",
+  "counts": {
+    "prime_bases_tested": 25422922
+  }
+}

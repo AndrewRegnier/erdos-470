@@ -1,0 +1,9 @@
+{
+  "title": "Seven primes · remaining excess 18",
+  "status": "conditional lower bound",
+  "summary": "Given the prior search logs, excess 18 requires the fifth prime to be at least 1693 and N ≥ 5,964,188,484,441,712,675,896.",
+  "next": "The remaining subtrees are unresolved. The continuation assumes deterministic replay of the logged path.",
+  "counts": {
+    "frontier_roots": 15046
+  }
+}

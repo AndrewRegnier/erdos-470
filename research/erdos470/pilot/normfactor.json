@@ -1,0 +1,10 @@
+{
+  "title": "Dominant prime · norm obstruction",
+  "status": "ordinary proof and finite checks",
+  "summary": "If (q+1)/2 is a prime square in the specified dominant-prime branch, k is at least 120.",
+  "next": "Composite square roots and higher exponents remain possible.",
+  "counts": {
+    "divisors_checked": 40,
+    "reduction_controls": 12876
+  }
+}

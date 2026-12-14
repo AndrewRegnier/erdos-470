@@ -1,0 +1,10 @@
+{
+  "title": "Excess two · counting from both sides of a divisor split",
+  "status": "ordinary proof for review",
+  "summary": "For all odd solutions of σ(n)=2n+2 through X, the proposed count is O(√X/(log X)^0.10). The logarithmic exponent increases from 0.04 with no restriction on prime factors.",
+  "next": "This allows infinitely many candidates. Uses earlier prefix estimates and the prime number theorem in fixed progressions. Outside Lean.",
+  "counts": {
+    "crossings": 57933,
+    "coprime_moduli": 157232
+  }
+}

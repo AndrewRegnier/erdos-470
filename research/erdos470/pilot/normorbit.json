@@ -1,0 +1,11 @@
+{
+  "title": "Pell quotients · unbounded exponents and varying quotients",
+  "status": "ordinary proof for review",
+  "summary": "In the dominant-prime excess-two branch with q² exact, write m=q²y². After fixing a deficient square prefix of y², if remaining primes are at least B and j≤(log B)^C, then log y eventually exceeds every fixed power of B.",
+  "next": "Unconditional size estimate with ineffective onset. Bounding B itself for j≤B^C uses GRH. Small prime factors and larger quotients remain open. Outside Lean.",
+  "counts": {
+    "norm_examples": 4167,
+    "group_counts": 8,
+    "harmonic_checks": 2400
+  }
+}

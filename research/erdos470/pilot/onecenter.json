@@ -1,0 +1,11 @@
+{
+  "title": "One excess window and a prime completion test",
+  "status": "ordinary proof for review",
+  "summary": "For the twelve-prime core under the 0.9h cap, the first nondeficient prefix after B has excess within relative error 1.1 × 10⁻¹³⁴ of Mz. With two distinct fresh primes to exponent one, the smaller determines the larger by a floor formula.",
+  "next": "No qualifying construction found. Depends on the earlier core and interval proofs. Finite arithmetic controls, outside Lean.",
+  "counts": {
+    "divisor_comparisons": 31020,
+    "floor_comparisons": 14175,
+    "fringe_comparisons": 750000
+  }
+}

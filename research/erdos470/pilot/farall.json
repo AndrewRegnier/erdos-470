@@ -1,0 +1,11 @@
+{
+  "title": "A distant prime after a growing cluster",
+  "status": "ordinary proof for review",
+  "summary": "A reciprocal polynomial and a modulo-four obstruction remove every exceptional prime scale under the farbands hypotheses. The factor count can grow subject to the stated height bound.",
+  "next": "Requires a dense initial divisor sum set, even initial deficiency, small final deficiency and controlled cluster spread. Outside Lean.",
+  "counts": {
+    "patterns": 192801,
+    "reciprocal_cases": 529,
+    "local_expansions": 2496
+  }
+}

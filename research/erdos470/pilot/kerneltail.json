@@ -1,0 +1,11 @@
+{
+  "title": "Excess two · no separate squarefree-part ceiling",
+  "status": "asymptotic proof for review",
+  "summary": "For log N ≤ c B² √(log B log log B) and large least prime B, the distinct squarefree parts of excess-two solutions have convergent reciprocal sum. Includes prime kernels and a movable cutoff extension.",
+  "next": "The bound counts possible squarefree parts and allows individual exceptions. Small-prime prefixes near perfection remain open. No explicit c or Lean verification.",
+  "counts": {
+    "root_checks": 378,
+    "local_checks": 7628,
+    "moment_tests": 18
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Two unbounded prime powers",
+  "status": "exact replay",
+  "summary": "For m = 1,464,999,375, the test excludes odd weird m\u00b7p\u1d43\u00b7q\u1d47 for primes 150,000 \u2264 p < q and all positive exponents.",
+  "next": "Check the argument in Lean and extend the interval test to other cores.",
+  "counts": {
+    "prime_pairs": 718035,
+    "covered_classes": 2871862,
+    "deficient_classes": 278
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Primitive weird numbers · proposed global count",
+  "status": "draft proof for review",
+  "summary": "Two families of divisor sums give a proposed upper bound X exp(−1.001 √(log X log log X)) for primitive odd weird numbers through X.",
+  "next": "A rarity bound allows isolated examples. The analytic proof needs further review.",
+  "counts": {
+    "control_integer": 124029244935,
+    "distinct_terms": 52
+  }
+}

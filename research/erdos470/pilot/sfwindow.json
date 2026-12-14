@@ -1,0 +1,10 @@
+{
+  "title": "Squarefree excess two · exclusion through 10⁷⁶",
+  "status": "two completed computations",
+  "summary": "Both traversals exclude odd squarefree n through 10⁷⁶ with σ(n) = 2n + 2, without an earlier support cutoff.",
+  "next": "Repeated prime factors and other excesses remain open.",
+  "counts": {
+    "primary_nodes": 4701721,
+    "replay_nodes": 5464067
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Small excess · square complementary factor",
+  "status": "computer-assisted proof",
+  "summary": "For an odd number of excess 1 through 26 and exact power Q = p^a with p ≤ 10⁷, a square complement m forces 2m + Ep ≥ 103σ(Q). No support or exponent cutoff.",
+  "next": "Address even quotients and larger prime bases.",
+  "counts": {
+    "parameter_triples": 881228608,
+    "surviving_triples_checked": 23378
+  }
+}

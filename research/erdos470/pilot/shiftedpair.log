@@ -1,0 +1,4 @@
+log series [Fraction(1, 1), Fraction(1, 2), Fraction(-2, 3), Fraction(1, 4), Fraction(1, 5), Fraction(-1, 3)]
+shifted and perturbed determinants 1508
+factorizations 5274
+affine endpoints passed

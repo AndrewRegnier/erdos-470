@@ -1,0 +1,11 @@
+{
+  "title": "Odd weird candidates · a restriction at every prime cut",
+  "status": "ordinary proof for review",
+  "summary": "For a least witness split at P, put u=log P/log(2s) with s distinct primes in the tail divisor sum. When u grows and log n ≤ P^(2−ε), the number k of distinct primes below P satisfies 4^k log(2k+2) ≫ min(log P,u log u).",
+  "next": "Requires a nonempty tail. Large divisor-sum support and very large exponents remain open. Outside Lean.",
+  "counts": {
+    "prefixes": 3970,
+    "group_checks": 5394,
+    "moment_checks": 25159
+  }
+}

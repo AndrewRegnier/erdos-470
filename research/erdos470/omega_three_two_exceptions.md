@@ -1,0 +1,15 @@
+# Two exceptional prime powers when three has exponent one
+
+There is no odd integer $n$ with $\sigma(n)=2n+2$, $3\parallel n$, $5\mid n$, and exactly two exact prime powers whose divisor sums have odd part greater than one. In particular, this excludes the two-exception branch at $3\parallel n$ under $\Omega(\operatorname{oddpart}(n+1))\le3$, since that condition forces $15\mid n$. The exclusion permits arbitrary odd parts at the exceptional factors. [Reduction to $15\mid n$](omega_three_branch.md) · [Exact checker](omega_three_two_exceptions.py)
+
+Since $n$ is odd, $\gcd(n,\sigma(n))=1$. If the exponent of 5 were odd, the alternating residues of powers of 5 modulo 3 would give $3\mid\sigma(5^a)$. Thus that exponent $a$ is positive and even. Its divisor sum is odd and greater than one, so it accounts for one exception. The other has some prime base $p\ge7$ and exact exponent $b\ge1$. For all remaining primes $q$, their divisor sum is a power of two. An odd prime power $q^d$ with this property has $d=1$ and $q=2^k-1$. Indeed any odd divisor $u>1$ of $d+1$ would supply the odd divisor sum $1+q+\dots+q^{u-1}$. If $4\mid d+1$, then $q^2+1$ divides the divisor sum and has a nontrivial odd part since $q^2+1\equiv2\pmod8$. The only remaining length is $d+1=2$.
+
+For such a Mersenne prime the local index is $(1-2^{-k})^{-1}$. The combined contribution of all Mersenne primes with successor exponent $k>K$ is at most $(1-2^{-K})^{-1}$. This follows from $\sum_{k>K}2^{-k}=2^{-K}$ and $\prod(1-x_k)\ge1-\sum x_k$. Let $M$ be the upper bound obtained by enumerating the Mersenne primes with $k\le13$ and attaching this tail. Since $I(5^a)<5/4$ and $I(p^b)<p/(p-1)$, a base $p\ge127$ would give
+\[
+ I(n)\le M(5/4)(127/126)<2.
+\]
+Including a Mersenne prime in $M$ even when it is one of the two exceptional bases only increases this bound. The final strict inequality is checked exactly.
+
+For each prime $7\le p<127$, split the even exponents at 5 into $\{2\}$, $\{4\}$, and the even integers at least 6. Split the other exponents into $\{1\}$, $\{2\}$, $\{3\}$, $\{4\}$, and the integers at least 5. Discard an exact local divisor sum if it shares an odd prime with the core $3\cdot5^a p^b$. Also discard the second exceptional factor if its exponent is fixed and its odd part is one. For each surviving choice enumerate every subset of the Mersenne primes with $k\le19$, excluding core bases and primes dividing a known exact divisor sum.
+
+For a given subset, form $n_{\min}$ using the least available exponents and omitting all larger Mersenne primes. Its exact index bounds $I(n)$ from below, while $2+2/n_{\min}$ bounds the required index from above. To bound $I(n)$ from above, replace each open exponent's factor by its saturated value and attach the tail bound $(1-2^{-19})^{-1}$. The checker excludes 190 core choices by coprimality and five by the exception condition. Among the remaining 10,104 boxes, 8,420 have upper index at most two and 1,684 have lower index strictly above $2+2/n_{\min}$. Every comparison uses rational arithmetic.

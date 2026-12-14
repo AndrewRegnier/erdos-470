@@ -1,0 +1,11 @@
+{
+  "title": "Excess two · three and four odd exponents",
+  "status": "ordinary proof for review",
+  "summary": "Odd excess-two counts through X have upper exponents 5/14 with at most three odd exponents and 13/28 with at most four. All even exponents are unrestricted.",
+  "next": "The count permits individual solutions. The two reconstruction bounds alone do not improve the five-prime case. Outside Lean.",
+  "counts": {
+    "scale_checks": 374835,
+    "deletion_checks": 21433,
+    "three_block_checks": 25
+  }
+}

@@ -1,0 +1,6 @@
+complete 1000000000000000000000000000000000000 11 19 Counter({'sums': 1112609, 'primes': 568170, 'rows': 112370, 'two': 30798, 'split': 7850, 'powerrows': 7850, 'm': 4214, 'products': 3377})
+complete 1000000000000000000000000000000000000 11 23 Counter({'primes': 356935, 'rows': 71065, 'two': 9164, 'm': 3637, 'split': 2744, 'powerrows': 2744, 'products': 1932, 'sums': 614})
+complete 1000000000000000000000000000000000000 11 29 Counter({'primes': 542758, 'rows': 191721, 'two': 39307, 'm': 7861, 'split': 5776, 'powerrows': 5776, 'products': 3511, 'sums': 41})
+complete 1000000000000000000000000000000000000 13 19 Counter({'primes': 10304463, 'rows': 474788, 'two': 136893, 'sums': 17625, 'split': 13348, 'powerrows': 13338, 'products': 8265, 'm': 5158})
+complete 1000000000000000000000000000000000000 13 23 Counter({'rows': 90623, 'primes': 89052, 'two': 18280, 'm': 4823, 'split': 1861, 'powerrows': 1861, 'products': 1149, 'sums': 5})
+complete 1000000000000000000000000000000000000 17 19 Counter({'sums': 356780, 'primes': 239340, 'rows': 185205, 'two': 109082, 'split': 9432, 'powerrows': 9432, 'm': 9245, 'products': 4742})

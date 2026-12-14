@@ -1,0 +1,11 @@
+{
+  "title": "A uniform bound for growing excess and cofactor ratio",
+  "status": "ordinary proof for review",
+  "summary": "For some c>0 put H=c(log X)^(1/3). With odd excess and cofactor to prime-power ratio both at most exp(H/2), only O(X exp(−H)) prime bases through X survive across all exponents. Includes dominant powers at excess two and some other even excess cases.",
+  "next": "The constants are impractical. Sparse bases still allow isolated solutions. Even excess has extra hypotheses. Outside Lean.",
+  "counts": {
+    "prime_order_checks": 3206,
+    "composite_order_checks": 2620,
+    "decompositions": 853
+  }
+}

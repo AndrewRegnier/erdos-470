@@ -1,0 +1,5 @@
+Counter({'nodes': 1000000, 'mod': 460855, 'factor': 150487, 'mass': 39135, 'residual': 24})
+Counter({'nodes': 2000000, 'mod': 881948, 'factor': 260257, 'mass': 118042, 'residual': 24})
+Counter({'nodes': 3000000, 'mod': 1278494, 'factor': 341336, 'mass': 221496, 'residual': 24})
+Counter({'nodes': 4000000, 'mod': 1656259, 'factor': 405094, 'mass': 343731, 'residual': 24})
+complete 10000000000000000000000000000000000000000000000000000000000000000000000000000 Counter({'nodes': 4701721, 'mod': 1890021, 'mass': 460840, 'factor': 447126, 'residual': 24})

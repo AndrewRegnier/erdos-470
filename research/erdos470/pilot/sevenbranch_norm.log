@@ -1,0 +1,7 @@
+11 29 5 12.608 {'nodes': 868174, 'final primes': 146072} complete
+13 19 5 2.354 {'nodes': 159978, 'final primes': 24268} complete
+13 19 15 3.614 {'nodes': 272769, 'final primes': 41762} open ('wide p', 78417292, 156834584, ((3, 729, 0), (7, 282475249, 0), (13, 28561, 0), (19, 361, 0), (36629, 1341683641, 0)))
+13 23 5 0.967 {'nodes': 71133, 'final primes': 14048} complete
+13 23 15 1.147 {'nodes': 88876, 'final primes': 15344} complete
+17 19 5 0.399 {'nodes': 31821, 'final primes': 6135} complete
+17 19 15 16.865 {'nodes': 1041281, 'final primes': 115781} complete

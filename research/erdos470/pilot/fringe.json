@@ -1,0 +1,11 @@
+{
+  "title": "Beyond squares · unrestricted tail exponents",
+  "status": "conditional prime count bound",
+  "summary": "For 169 starting sets, divisibility and divisor intervals give bounds without a size limit. One family forces at least 1,131,929 additional distinct primes, including for nonsquares.",
+  "next": "The starting powers must satisfy the listed conditions. Larger tails remain open.",
+  "counts": {
+    "seeds": 169,
+    "forms": 2823,
+    "max_minimum": 1131929
+  }
+}

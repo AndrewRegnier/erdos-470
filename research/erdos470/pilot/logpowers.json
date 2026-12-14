@@ -1,0 +1,14 @@
+{
+  "title": "All weird numbers · every fixed logarithmic power",
+  "status": "ordinary proof for review",
+  "summary": "For fixed A>0, the proposed count through X at excess ≤Y is O_A(Y√X/(log X)^A). This implies convergence of the reciprocal square roots of odd excess-two solutions.",
+  "next": "The constants depend on A. Large excesses and isolated solutions remain open. No Lean verification.",
+  "counts": {
+    "distinct_indices": 30401,
+    "primitive": 673,
+    "short": 8507,
+    "long": 5509,
+    "means": 15,
+    "direct_sums": 249999
+  }
+}

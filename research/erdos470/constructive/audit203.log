@@ -1,0 +1,26 @@
+4818df306fd327e9f053d9f292d7593025017775132e98cf36bad755f33a7bc9  audit203.cpp
+K 3000 visits 9750 rejected 6707 flags 0
+
+real	0m0.003s
+user	0m0.003s
+sys	0m0.000s
+K 8000 visits 182619 rejected 107435 flags 0
+
+real	0m0.024s
+user	0m0.068s
+sys	0m0.004s
+K 12000 visits 907752 rejected 476492 flags 0
+
+real	0m0.128s
+user	0m0.333s
+sys	0m0.004s
+K 25000 visits 20950008 rejected 12379873 flags 0
+
+real	0m4.336s
+user	0m10.667s
+sys	0m0.000s
+K 40000 visits 314112557 rejected 155991114 flags 0
+
+real	1m22.249s
+user	3m24.179s
+sys	0m0.000s

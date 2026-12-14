@@ -1,0 +1,80 @@
+"""Test whether the six prime powers of a square cofactor can get close enough to 2."""
+from dominantfloors import *
+from flint import fmpz_mod_poly_ctx
+@cache
+def root(q,e,a):
+    if q<100:return ok(q,e,a)
+    X=fmpz_mod_poly_ctx(q).gen()
+    poly=sum(X**i for i in range(a+1))-e*X
+    return poly.gcd(pow(X,q,poly)-X).degree()>0
+@cache
+def dual(r,e,a):
+    # r | sigma(m) forces both T(x)=0 and 2F(x) square at x=p.
+    if r==2:return True
+    X=fmpz_mod_poly_ctx(r).gen()
+    poly=X**a-e*(X-1)
+    lin=poly.gcd(pow(X,r,poly)-X)
+    if lin.degree()==0:return False
+    f=2*(sum(X**i for i in range(a+1))-e*X)
+    return bool((pow(f,(r-1)//2,lin)+1)%lin)
+@cache
+def weight(q,e,a):
+    if q>1000:return q*q
+    for b in range(2,22,2):
+        s=(q**(b+1)-1)//(q-1)
+        if s>10**16 or all(dual(int(r),e,a) for r,t in fmpz(s).factor()):return q**b
+    return q**22
+def check(f,e,a):
+    nodes=0
+    def visit(z):
+        nonlocal nodes
+        nodes+=1
+        if nodes>100000:raise OverflowError('nodes')
+        left=6-len(z)
+        n=s=u=v=1
+        choices=[]
+        for j,(q,w,o) in enumerate(z):
+            n*=w;S=(w*q-1)//(q-1);s*=S
+            u*=q if o else S;v*=q-1 if o else w
+            if o:choices.append((q*w,j))
+        if s>=2*n:return
+        U,V=u,v
+        u*=1000000001;v*=1000000000
+        if not left:
+            if u<=2*v:return
+            # p must exceed s/D (the first power alone is deficient).
+            if U<2*V:
+                hi=(2*V-1)//(2*V-U)
+                lo=max(1000000001,s//(2*n-s)+1)
+                if hi<lo or n>hi**a:return
+                if hi-lo<=100 or not choices:
+                    for p in range(lo|1,hi+1,2):
+                        if p%8 not in (1,7) or not fmpz(p).is_prime():continue
+                        m=((p**(a+1)-1)//(p-1)-e*p)//2
+                        if m%n:continue
+                        for q,w,o in z:
+                            while m%q==0:m//=q
+                        if m==1:raise OverflowError(('check',z,p))
+                    return
+        else:
+            lo=max(z[-1][0]+2,(19,29,47)[len(z)-3],s//(2*n-s)+1)|1
+            if u*lo**left<=2*v*(lo-1)**left:return
+            if u<2*v:
+                hi=(2*left*v-1)//(2*v-u)
+                if hi-lo<=300 or not choices or min(choices)[0]>hi**2:
+                    if hi-lo>50000:raise OverflowError(('range',lo,hi,z))
+                    for q in range(lo,hi+1,2):
+                        if u*q**left<=2*v*(q-1)**left:break
+                        if fmpz(q).is_prime() and root(q,e,a):
+                            visit(z+((q,weight(q,e,a),True),))
+                    return
+        if not choices:raise OverflowError('limit')
+        _,j=min(choices);q,w,o=z[j]
+        for row in ((q,w,False),(q,w*q*q,True)):visit(z[:j]+(row,)+z[j+1:])
+    try:
+        visit(tuple((q,weight(q,e,a),True) for q in f))
+        return nodes,'pass'
+    except OverflowError as exc:return nodes,'open '+str(exc)
+if __name__=="__main__":
+    for f,e,a in [((3,5,17),7,24),((3,5,19),7,24),((3,5,29),2,31)]:
+        print(f,e,a,check(f,e,a))

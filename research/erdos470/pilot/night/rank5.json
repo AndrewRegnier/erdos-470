@@ -1,0 +1,1 @@
+{"lane": "rank5", "started": 1797048118.276918, "status": "running", "deadline": 1797059040.0, "pid": 14762, "updated": 1797054352.966767, "nodes": 19020000, "stack": 8, "stats": {"nodes": 19020000, "parity": 270937, "palette": 4717252, "bulk": 210727, "large": 1192708, "fast": 1192708, "direct": 1009593, "two-prime interval with isolated holes": 88, "two-prime exact tails": 88}}

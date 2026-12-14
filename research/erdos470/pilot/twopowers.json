@@ -1,0 +1,9 @@
+{
+  "title": "Excess two · two repeated prime factors",
+  "status": "elementary proof for review",
+  "summary": "For N=U p^h q^a odd of excess two with distinct exact powers h≥3, a≥2, the second power satisfies q^a ≤ 100 U^(10/3) and N ≤ 30000 U⁷.",
+  "next": "The whole-number exponent drops to six for a≥3. Cases with smaller powers remain open. No Lean verification.",
+  "counts": {
+    "identity_pairs": 156
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "title": "All weird numbers · a uniform small-excess count",
+  "status": "ordinary proof for review",
+  "summary": "For any fixed 0<c<1/2, the proposed count through X with excess at most Y is O(Y√X/(log X)^c). Both parities and arbitrary prime patterns are included.",
+  "next": "The estimate permits individual examples and is ineffective for large excess. No practical threshold or Lean verification.",
+  "counts": {
+    "primitive": 523,
+    "jumps": 508,
+    "shared": 14,
+    "transfers": 266,
+    "moduli": 2032,
+    "aggregate_comparisons": 3600,
+    "crt_means": 3
+  }
+}

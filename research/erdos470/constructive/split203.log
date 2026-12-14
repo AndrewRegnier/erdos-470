@@ -1,0 +1,19 @@
+4776973ddd33ab8aba584a1074a21abb8203c89fe03c0644450ef3563abb0efe  split203.cpp
+FLAG 1
+K 8000 jobs 3952 visits 182248 rejected 107807 flags 1
+
+real	0m0.014s
+user	0m0.082s
+sys	0m0.000s
+FLAG 1
+K 25000 jobs 14547 visits 20948984 rejected 12380898 flags 1
+
+real	0m1.327s
+user	0m15.833s
+sys	0m0.004s
+FLAG 1
+K 55000 jobs 36322 visits 1977704788 rejected 1089171761 flags 1
+
+real	3m9.198s
+user	37m48.305s
+sys	0m0.081s

@@ -1,0 +1,10 @@
+{
+  "title": "Fourth power and square · necessary missing sums",
+  "status": "elementary proof for review",
+  "summary": "For a primitive odd weird N=U p⁴ q² with p<q, N>10⁶ U^(26/3) and U≥10⁶, more than U^(7/9)/150 sums must be missing among the divisors of U. Its deficiency cannot be 1, 2, 3, 4, 6 or 8.",
+  "next": "The remaining factor could have many missing sums. The digit tests use synthetic prefixes. No Lean verification.",
+  "counts": {
+    "synthetic_tests": 8,
+    "deficiencies_excluded": 6
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Primitive weird numbers · missing sums at positive density",
+  "status": "asymptotic argument for review",
+  "summary": "Outside the same exceptional bound, some prefix of the small-prime part must miss at least a third of its divisor sums up to a vanishing error.",
+  "next": "All actual examples could still be exceptional. The finite tests check the construction only.",
+  "counts": {
+    "parameter_checks": 166
+  }
+}

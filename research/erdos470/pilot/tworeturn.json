@@ -1,0 +1,11 @@
+{
+  "title": "Minimum deficiency requires three fresh primes",
+  "status": "ordinary proof and exact computation",
+  "summary": "Any odd weird multiple of the twelve-prime core requires at least 2,213,198,634,604,210,070,397 distinct primes outside it. All two-prime returns to deficiency h are excluded.",
+  "next": "Test the three-prime return equation. The support deduction still relies on the earlier layer arguments.",
+  "counts": {
+    "minimum_new_primes": "2213198634604210070397",
+    "quadratic_divisors": 128,
+    "cubic_tests": 15216755
+  }
+}

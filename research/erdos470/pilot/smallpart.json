@@ -1,0 +1,10 @@
+{
+  "title": "Small prime factors · a variable initial part",
+  "status": "asymptotic proof for review",
+  "summary": "With a deficient small-prime part w satisfying the gap and size conditions, put Y=B^(2w/σ(w)). A primitive odd weird number below exp((3−ε)Y) has excess O(B). A missing-sum estimate also extends the 26/3 deletion bound.",
+  "next": "Requires a nontrivial remaining part with primes ≥B. No effective starting B or Lean verification.",
+  "counts": {
+    "deficient_examples": 49790,
+    "interval_joins": 204
+  }
+}

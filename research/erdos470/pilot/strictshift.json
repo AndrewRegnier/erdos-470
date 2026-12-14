@@ -1,0 +1,10 @@
+{
+  "title": "Individual bounds for a square paired with a higher power",
+  "status": "ordinary proof for review",
+  "summary": "At excess two, N=U p^h q² with exact powers requires q ≤ 100 U^(4/3) for h≥5 and q ≤ 55 U^(7/5) for h=3. For prime squarefree part this limits every prime power in the square root.",
+  "next": "No rank or deficiency cutoff. Smaller powers remain open. Relies on the earlier two-power identities. Outside Lean.",
+  "counts": {
+    "strict_comparisons": 2448,
+    "prior_replays": 4
+  }
+}

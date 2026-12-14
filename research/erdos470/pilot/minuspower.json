@@ -1,0 +1,11 @@
+{
+  "title": "Deficiency two · dominant higher powers",
+  "status": "computer-assisted exclusion and ordinary sieve",
+  "summary": "If odd m has σ(m)=2m−2 and an exact power p^a above √m with a≥2, then p>10¹⁰ and 16 divides a+1. A prime-neighbor witness in that case exceeds 10⁵⁹⁹.",
+  "next": "The dominant linear case and integers without a dominant power remain open. The kernel-prime count also applies without dominance.",
+  "counts": {
+    "bases_tested": 416666666,
+    "first_pass_primes": 3,
+    "surviving_classes": 0
+  }
+}

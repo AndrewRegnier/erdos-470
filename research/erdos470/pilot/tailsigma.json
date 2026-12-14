@@ -1,0 +1,10 @@
+{
+  "title": "A restriction on the prime factors of excess",
+  "status": "asymptotic proof for review",
+  "summary": "For fixed deficient w, Y=B^(2w/σ(w)), and any fixed A>0, if log(N/excess)≤Y−B+Y/(100 log^A Y), the excess is either 2w or has a prime factor above log^A Y. No size ceiling on N.",
+  "next": "Both alternatives remain possible. Uses Siegel–Walfisz and the pointwise reduction. Arithmetic checks only, outside Lean.",
+  "counts": {
+    "proxy_tests": 59049,
+    "valuation_tests": 236196
+  }
+}

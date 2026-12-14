@@ -1,0 +1,9 @@
+{
+  "title": "Excess two · any two prime powers",
+  "status": "elementary proof for review",
+  "summary": "For an odd solution of σ(N)=2N+2, deleting any two distinct prime factors with their full powers leaves U satisfying N ≤ 4000000 U⁶.",
+  "next": "Larger cofactors and other excesses remain open. Symbolic checks only. No Lean verification.",
+  "counts": {
+    "linear_checks": 100
+  }
+}

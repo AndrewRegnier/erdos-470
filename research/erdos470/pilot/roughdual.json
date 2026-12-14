@@ -1,0 +1,14 @@
+{
+  "title": "Excess two · a bounded list across varying prime cutoffs",
+  "status": "ordinary proof for review",
+  "summary": "For admissible cuts with K≤B^A, only O(1) distinct squarefree parts K per interval [U,U²]. When Y/B grows without bound, K must exceed a fixed positive power of B. Includes a separate cost bound for fixed prime K.",
+  "next": "Requires deficient small part, Y≥exp(c)B and log h≤CY. No numerical cutoff or exclusion of individual large exceptions. Outside Lean.",
+  "counts": {
+    "orders": 752,
+    "splitting": 7926,
+    "weights": 23,
+    "periods": 7510,
+    "cross_terms": 230,
+    "moments": 80
+  }
+}

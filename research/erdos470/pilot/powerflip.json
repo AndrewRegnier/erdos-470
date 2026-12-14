@@ -1,0 +1,11 @@
+{
+  "title": "Every multiplier through a power of a weird number",
+  "status": "ordinary proof for review",
+  "summary": "Any odd weird base would imply arbitrarily large odd weird m with bm pseudoperfect for every 2 ≤ b ≤ m^(2/5). In the even control m=6071999710 all multipliers through 33606 work.",
+  "next": "Uses a Fourier estimate for triples of primes. No odd base or nonexistence proof. Outside Lean.",
+  "counts": {
+    "multipliers": 33605,
+    "repeated_primes": 6,
+    "triple_windows": 33
+  }
+}

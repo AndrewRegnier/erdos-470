@@ -1,0 +1,2 @@
+42458 split budget {'splits visited': 200, 'gcd shortcuts': 92, 'largest skipped ceiling': 2240754, 'ordinary nodes': 2781220}
+43065 covered {'splits visited': 17, 'gcd shortcuts': 1, 'largest skipped ceiling': 7987494, 'ordinary nodes': 165074}

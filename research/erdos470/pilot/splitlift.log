@@ -1,0 +1,4 @@
+tail [509, 521, 523, 541, 547, 557] r 509 L 45 N, excess, terms, shift (7201244141302406895, 24331268550734370, 26, True)
+tail [541, 547, 557, 563, 569, 571] r 541 L 80 N, excess, terms, shift (9497452056465064545, 22385574892903230, 26, False)
+verified choices 155
+rate and residue margins passed

@@ -1,0 +1,9 @@
+{
+  "title": "Consecutive primes · exact transition",
+  "status": "ordinary proof",
+  "summary": "At the critical exponent, infinitely many integer starting points give pseudoperfect extensions and infinitely many give nonpseudoperfect ones.",
+  "next": "This leaves the behavior along powers of two open.",
+  "counts": {
+    "outcomes": 2
+  }
+}

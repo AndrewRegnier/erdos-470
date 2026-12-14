@@ -1,0 +1,81 @@
+// Independent traversal, no parity-stride change, no determinant shortcut.
+#include <gmpxx.h>
+#include <vector>
+#include <algorithm>
+#include <iostream>
+#include <cassert>
+#include <ctime>
+using namespace std;
+int E;
+using N=mpz_class;
+using Row=vector<pair<N,N>>; // negative power = that magnitude or higher
+using U=unsigned long;
+U nodes=0,pairs=0;
+vector<U> primes;
+void show(const char* tag){cout<<tag<<" "<<nodes<<" "<<pairs<<" "<<clock()/double(CLOCKS_PER_SEC)<<endl;}
+bool possible(N m,N s,N top,N bot,N p){
+ N D=2*m-s,G=2*bot-top;
+ if(D<=0)return false;
+ if(G<=0)return true;
+ N t=(top-1)/G;
+ if(t>p&&s-t*D<=E)return true;
+ ++t;
+ return t>p&&D*t>s&&s+t*(s-D*t)<=E;
+}
+void search(Row f){
+ if(++nodes%10000000==0)show("running");
+ N M=1,S=1,F=1,Upp=1,Low=1;
+ int k=7-f.size(),idx=-1;
+ N cost;
+ for(int i=f.size()-1;i>=0;i--){
+  auto [p,x]=f[i];
+  N w=abs(x),a=(p*w-1)/(p-1);
+  M*=w;S*=a;
+  if(x<0){
+   Upp*=p;Low*=p-1;
+   if(idx<0||p*w<cost){cost=p*w;idx=i;}
+  }else{F*=a;Upp*=a;Low*=w;}
+ }
+ N d=2*M-S,g=2*Low-Upp;
+ if(d<=0){assert(k||d!=-E);return;}
+ if(E%gcd(2*M,F)!=0||(!k&&g>=0))return;
+ if(idx>=0){
+  auto &[p,x]=f[idx];
+  N a=(1+p*x)/(1-p);
+  if(E%gcd(2*M,F*a)!=0){x*=p;search(f);return;}
+ }
+ if(k&&g>0){
+  N a=k==1?N((S-E+d-1)/d):N(S/d+1),b=(2*k*Low-1)/g;
+  a=max(a,N(f.back().first+2));
+  if(a>b)return;
+  if(idx<0||b-a<(k==1?9:800)||cost>b*b*32){
+   auto add=[&](N q){
+    if(k==2){
+     ++pairs;
+     if(!possible(M*q,S*(q+1),Upp*(q+1),Low*q,q)&&
+        !possible(M*q*q,S*(q*q+q+1),Upp*q,Low*(q-1),q))return;
+    }
+    f.emplace_back(q,-q);search(f);f.pop_back();
+   };
+   if(b<=primes.back()){
+    auto start=lower_bound(primes.begin(),primes.end(),a.get_ui());
+    for(auto it=start;it!=primes.end()&&*it<=b;++it)add(N(*it));
+   }else{
+    for(N q=a;q<=b;q++)if(mpz_probab_prime_p(q.get_mpz_t(),15))add(q);
+   }
+   return;
+  }
+ }
+ assert(idx>=0);
+ auto &[p,x]=f[idx];
+ x=-x;search(f);x*=-p;search(f);
+}
+int main(int argc,char**argv){assert(argc==4);int p=stoi(argv[1]),r=stoi(argv[2]);E=stoi(argv[3]);
+ vector<bool> c(20000001);
+ for(U i=2;i<c.size();i++)if(!c[i]){
+  primes.push_back(i);
+  for(U j=i*i;j<c.size();j+=i)c[j]=true;
+ }
+ search({{3,-9},{7,-7},{p,-p},{r,-r}});
+ show("complete");
+}

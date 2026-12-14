@@ -1,0 +1,11 @@
+{
+  "title": "All excesses · simultaneous rotation bound",
+  "status": "ordinary proof with matrix controls",
+  "summary": "For odd weird n let L = ceil(log₂(2 × excess × oddpart(σ(n)))). Then log₂ n = O(L²/log(2L)). With at most s distinct odd primes in σ(n), the exponent drops to 2 − 1/(100(s+1)).",
+  "next": "Asymptotic only. The constants do not yet give a practical numerical cutoff or settle existence.",
+  "counts": {
+    "matrices": 36,
+    "changing_quotients": 24,
+    "difference_controls": 24080
+  }
+}

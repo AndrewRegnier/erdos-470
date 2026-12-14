@@ -1,0 +1,10 @@
+{
+  "title": "Odd weird bases · a simultaneous test across an entire prime interval",
+  "status": "ordinary proof for review",
+  "summary": "An odd weird base would force many odd weird m at every large Y for which mb is pseudoperfect whenever 2 ≤ b ≤ Y and b does not divide m. Every prime between Y^0.68 and Y gives a primitive representation, but repeating the largest prime of m preserves weirdness.",
+  "next": "Conditional on an odd weird base. The resulting density lower bound for transitions is still below the known upper bound. Outside Lean.",
+  "counts": {
+    "prime_checks": 816,
+    "scale_sequences": 200
+  }
+}

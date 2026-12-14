@@ -1,0 +1,13 @@
+{
+  "title": "A distant prime to every positive exponent",
+  "status": "ordinary proof for review",
+  "summary": "The exceptional even-exponent scale splits into two cases. Coefficients at roots of unity and reduction at a slope prime exclude both under the growing-cluster hypotheses.",
+  "next": "Requires a dense prefix, small deficiency and controlled cluster spread. See centralmesh for multiple distant primes with bounded tail growth. Outside Lean.",
+  "counts": {
+    "binary_shapes": 570,
+    "local_pairs": 780,
+    "power_candidates": 22,
+    "geometric_checks": 175,
+    "next_coefficients": 30
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Dominant prime · two billion primes required at quotient three",
+  "status": "computer-assisted proof for review",
+  "summary": "For odd excess two n=pm with prime p>m>1 and q² exactly dividing m, either 2m>51q⁴ or m has more than two billion primes above 10¹⁰ and n>10^80000000000.",
+  "next": "Only exact squares in the dominant-prime construction are covered. The large alternative remains open. Outside Lean.",
+  "counts": {
+    "head_primes": 664579,
+    "tail_primes": 454387932,
+    "orbit_checks": 167,
+    "index_classes": 720720
+  }
+}

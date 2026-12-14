@@ -1,0 +1,8 @@
+floors 17 7 12 10 2 242 251
+complete 17 7 2 Counter({'pair_trials': 200465, 'boxes': 35668})
+floors 19 7 12 10 4 94 97
+complete 19 7 2 Counter({'pair_trials': 185550, 'boxes': 15726})
+floors 17 11 16 2 2 81 83
+complete 17 11 2 Counter({'pair_trials': 420093, 'boxes': 98285})
+floors 19 11 16 2 6 53 59
+complete 19 11 2 Counter({'pair_trials': 3321593, 'boxes': 77532})

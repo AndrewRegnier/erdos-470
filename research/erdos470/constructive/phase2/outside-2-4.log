@@ -1,0 +1,3 @@
+lock rejects 8060
+partition 2 4 79119
+complete E 2 nodes 841239 pair trials 496675 terminal 32864 span 704106635 kept 496993 cpu 5.19741
