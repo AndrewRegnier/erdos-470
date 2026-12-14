@@ -1,0 +1,4 @@
+m 315 S 624 k=7 Q at most 3735
+k=7 first 0 fixed prefixes 461812 candidate supports 822770 nodes 43235510 smallest floor(E/Q) visited (165433432573, 181480475533014, (631, 641, 653, 661, 683, 991, 1097), (1, 1, 2, 1, 1, 1, 1))
+m 1155 S 2304 k=7 Q at most 39971
+k=7 first 4 fixed prefixes 15697 candidate supports 73619 nodes 2976383 smallest floor(E/Q) visited (2562437886443837, 77306188596124143810, (2309, 2311, 2333, 2339, 2357, 2371, 30169), (1, 2, 1, 1, 1, 1, 1))

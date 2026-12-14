@@ -1,0 +1,9 @@
+16424d61ff7c4e8e7aef3d0e84102bdaa00c9b324416f08b632f15b21bedc886  test217.py
+P 3 through 10^ 13 cpu 0.198 nodes 66740 crossings 6286323 pass 24 equal 1 off 288 of which off-even 44
+equal min n 442365 (3, 5, 7, 11, 383) E 6 D 6 F 385 witness (1, 5)
+off min n 382305 (3, 5, 7, 11, 331) E 318 D 6 F 385 witness (1, 5, 7, 33, 35, 55, 77, 105)
+off-even min n 77967015 (3, 5, 7, 17, 31, 1409) E 690 D 78 F 1418 witness (1, 15, 31, 35, 51, 85, 93, 105, 119, 155)
+pass min n 724239285 (3, 5, 7, 11, 619, 1013) E 150 D 1410 F 1014 witness (1, 5, 21, 33, 35, 55)
+P 5 through 10^ 17 cpu 0.022 nodes 6612 crossings 84959 pass 0 equal 0 off 0 of which off-even 0
+P 7 through 10^ 31 cpu 0.01 nodes 3331 crossings 61759 pass 0 equal 0 off 0 of which off-even 0
+P 11 through 10^ 57 cpu 0.001 nodes 122 crossings 304 pass 0 equal 0 off 0 of which off-even 0

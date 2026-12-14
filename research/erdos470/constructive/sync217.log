@@ -1,0 +1,33 @@
+HEAD 61dead71b9367a7b4f9db0e0d0aa813fd5c6e76e
+same research/erdos470/DivisorIntervals.lean
+same research/erdos470/constructive/Internal.lean
+same research/erdos470/constructive/Multi.lean
+absent research/erdos470/constructive/Repair207.lean
+absent research/erdos470/constructive/Propagate208.lean
+absent research/erdos470/constructive/Power209.lean
+absent research/erdos470/constructive/Floor209.lean
+absent research/erdos470/constructive/Bridge209.lean
+absent research/erdos470/constructive/Merge210.lean
+absent research/erdos470/constructive/Assembly210.lean
+absent research/erdos470/constructive/Sparse210.lean
+absent research/erdos470/constructive/Boundary210.lean
+absent research/erdos470/constructive/Sides210.lean
+absent research/erdos470/constructive/Equal210.lean
+absent research/erdos470/constructive/Delete210.lean
+absent research/erdos470/constructive/Reciprocal211.lean
+absent research/erdos470/constructive/Harmonic211.lean
+absent research/erdos470/constructive/Weighted211.lean
+absent research/erdos470/constructive/Fringe211.lean
+absent research/erdos470/constructive/Pairs212.lean
+absent research/erdos470/constructive/Exchange213.lean
+absent research/erdos470/constructive/Master213.lean
+absent research/erdos470/constructive/Rigid213.lean
+absent research/erdos470/constructive/Target214.lean
+absent research/erdos470/constructive/Primitive215.lean
+absent research/erdos470/constructive/Last215.lean
+absent research/erdos470/constructive/One216.lean
+absent research/erdos470/constructive/Central216.lean
+absent research/erdos470/constructive/check216.sh
+absent research/erdos470/constructive/axioms216.py
+Verified local hashes for 28 modules and two build helpers
+Inputs absent or different at HEAD: 27

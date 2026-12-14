@@ -1,0 +1,11 @@
+229346bd36c1af4a8e8ba14f30c361ca99aa41915492414a388fcb661f02cd22  small216.py
+P 3 digits 13 nodes 739660 linear 31356889 higher 5303 minE 6 at 442365 cpu 2.0072486
+recorded near endpoints 3 [(442365, 6), (8925, 6), (32445, 6)]
+factors [(3, 3), (5, 5), (7, 7), (11, 11), (383, 383)] primitive True simultaneous False E<P False E<2P False E<P^2 True
+P 5 digits 17 nodes 300903 linear 3750419 higher 2279 minE 7996450 at 527962209775 cpu 1.09656231
+factors [(5, 25), (7, 343), (11, 11), (13, 13), (17, 17), (19, 19), (31, 31), (43, 43)] primitive True simultaneous True E<P False E<2P False E<P^2 False
+P 7 digits 31 nodes 1793244 linear 12641391 higher 2909 minE 44852709445279826398 at 322559681158550645429821201 cpu 4.622834448
+factors [(7, 49), (11, 11), (13, 13), (17, 17), (19, 19), (23, 23), (29, 29), (31, 31), (37, 37), (41, 41), (43, 43), (47, 47), (53, 53), (61, 61), (67, 67), (97, 97), (107, 107)] primitive True simultaneous True E<P False E<2P False E<P^2 False
+P 11 digits 57 nodes 1837870 linear 6722844 higher 283 minE 7118967300613066030023839271787861073130073762 at 28548046047020992128913841798014926579305938309514963119 cpu 5.790792250999999
+factors [(11, 121), (13, 13), (17, 289), (19, 19), (23, 23), (29, 29), (31, 31), (37, 37), (41, 41), (43, 43), (47, 47), (53, 53), (59, 59), (61, 61), (67, 67), (71, 71), (73, 73), (79, 79), (83, 83), (89, 89), (97, 97), (101, 101), (103, 103), (109, 109), (113, 113), (127, 127), (131, 131), (139, 139), (167, 167), (281, 281)] primitive True simultaneous True E<P False E<2P False E<P^2 False
+P 13 digits 57 nodes 1 linear 0 higher 0 minE None at None cpu 1.568999999967957e-05

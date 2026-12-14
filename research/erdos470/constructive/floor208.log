@@ -1,0 +1,21 @@
+host=DrewDesktop wsl_workdir=/home/drews/floor208.6xaePkP0
+4e1c5093c3430dee4ff9e94c7381751236f2e34f1538699b59a80b5297cb3df0  floor208.cpp
+core_cap=100000 visited_deficient_prefixes=420 odd_largest_floors_with_remainder=99 prime_floors=48 deficient_powers=49 all_deletion_floors=45 violations=0
+largest_ratio_n=1155 D=6 gap=2 digit=3
+elapsed=0.00s user=0.00s peak_kib=8148
+core_cap=10000000000 visited_deficient_prefixes=298685 odd_largest_floors_with_remainder=127994 prime_floors=40055 deficient_powers=40219 all_deletion_floors=35051 violations=0
+largest_ratio_n=1155 D=6 gap=2 digit=3
+elapsed=0.35s user=0.35s peak_kib=7936
+core_cap=1000000000000 visited_deficient_prefixes=6365302 odd_largest_floors_with_remainder=2939486 prime_floors=812432 deficient_powers=814254 all_deletion_floors=747344 violations=0
+largest_ratio_n=1155 D=6 gap=2 digit=3
+elapsed=11.03s user=11.02s peak_kib=8184
+Command exited with non-zero status 124
+elapsed=50.00s user=49.97s peak_kib=8752
+host=DrewDesktop retry_wsl_workdir=/home/drews/floor208.qVmNRbRm
+4e1c5093c3430dee4ff9e94c7381751236f2e34f1538699b59a80b5297cb3df0  floor208.cpp
+eba93984a5d0c31d8cbe10bb11971d80c7ce649a4be2984d9f159f1de7a24b19  audit.py
+direct_odd_core_audit cap=100000 odd_floors=99 prime_floors=48 deficient_powers=49 all_floors=45 violations=0 best_ratio=1/3
+elapsed=0.16s user=0.14s peak_kib=14180
+core_cap=10000000000000 visited_deficient_prefixes=34355752 odd_largest_floors_with_remainder=16289987 prime_floors=4204840 deficient_powers=4210992 all_deletion_floors=3932922 violations=0
+largest_ratio_n=1155 D=6 gap=2 digit=3
+elapsed=75.31s user=75.28s peak_kib=8728

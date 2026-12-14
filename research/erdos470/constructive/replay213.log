@@ -1,0 +1,4 @@
+62b35adf252699c7288cfb9acb14ccc72d3bdaa35a75c3ef1cb5e3639c4facee  replay213.py
+saturation bound <4000, trial primes 436 [631, 641, 643, 647, 653, 659]
+Counter({'supports': 822770, 1: 822770, 'prefixes': 440512, 2: 75209, 3: 1247, 4: 7})
+complete, no fringe excess, cpu 72.159110611

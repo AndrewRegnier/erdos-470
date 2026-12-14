@@ -1,0 +1,48 @@
+2869147d8ce37b6556074093949f0ca1030fbea2e083c3aed4ccf2eb84fc59a6  fringe208.cpp
+short lattice hole C 21 a 3 E 2 d 10 gcd 2 composite 0 divides base 1
+nearest integer distance 4 C 315 a 103 E 6 d 6 gcd 6
+outside window C 525 a 17 E 6 L 18 d 58 gcd 2 last gcd 14 last even 14 last odd 0 witness 5 1
+nearest gcd distance 4 C 525 a 17 E 6 d 58 gcd 2
+nearest even gcd distance 4 C 525 a 17 E 6 d 58 gcd 2
+short lattice hole C 693 a 9 E 6 d 138 gcd 6 composite 1 divides base 1
+outside window C 1275 a 7 E 6 L 320 d 318 gcd 6 last gcd 294 last even 294 last odd 0 witness 5 1
+nearest integer distance 1 C 1275 a 7 E 6 d 318 gcd 6
+short lattice hole C 2133 a 3 E 2 d 1066 gcd 2 composite 0 divides base 1
+no central window C 4635 d 1158 R 3477
+outside window C 4635 a 7 E 6 L 1739 d 1158 gcd 6 last gcd 1734 last even 1734 last odd 0 witness 5 1
+short lattice hole C 19521 a 3 E 2 d 9760 gcd 2 composite 0 divides base 1
+no central window C 40215 d 6702 R 33513
+outside window C 40215 a 11 E 6 L 16757 d 6702 gcd 6 last gcd 16752 last even 16752 last odd 0 witness 5 1
+no central window C 63195 d 15798 R 47397
+outside window C 63195 a 7 E 6 L 23699 d 15798 gcd 6 last gcd 23694 last even 23694 last odd 0 witness 5 1
+short lattice hole C 176661 a 3 E 2 d 88330 gcd 2 composite 0 divides base 1
+outside window C 629145 a 4111 E 18 L 23 d 306 gcd 18 last gcd 0 last even 0 last odd 0 witness 9 5 3 1
+no central window C 720405 d 13098 R 707307
+outside window C 720405 a 109 E 30 L 353654 d 13098 gcd 6 last gcd 353652 last even 353652 last odd 340578 witness 15 7 5 3
+nearest odd multiplier distance 26196 C 720405 a 109 E 30 d 13098 gcd 6
+outside window C 975645 a 163 E 18 L 23 d 11898 gcd 18 last gcd 0 last even 0 last odd 0 witness 9 5 3 1
+no central window C 1177785 d 21810 R 1155975
+outside window C 1177785 a 107 E 90 L 577988 d 21810 gcd 30 last gcd 577980 last even 577980 last odd 567150 witness 35 21 15 9 7 3
+outside window C 1671285 a 523 E 498 L 831736 d 6378 gcd 6 last gcd 831732 last even 831732 last odd 0 witness 165 105 77 55 33 21 15 11 7 5 3 1
+outside window C 1927695 a 499 E 390 L 959164 d 7710 gcd 30 last gcd 959160 last even 959160 last odd 0 witness 165 77 55 33 21 15 11 7 5 1
+outside window C 2178495 a 73 E 18 L 23 d 58878 gcd 18 last gcd 0 last even 0 last odd 0 witness 9 5 3 1
+no central window C 4075995 d 18870 R 4057125
+outside window C 4075995 a 431 E 150 L 2028563 d 18870 gcd 30 last gcd 2028540 last even 2028540 last odd 2000370 witness 55 33 21 15 11 7 5 3
+no central window C 34588785 d 177378 R 34411407
+outside window C 34588785 a 389 E 150 L 17205704 d 177378 gcd 6 last gcd 17205702 last even 17205702 last odd 17028438 witness 55 33 21 15 11 7 5 3
+outside window C 63083295 a 41 E 18 L 23 d 3003966 gcd 18 last gcd 0 last even 0 last odd 0 witness 9 5 3 1
+outside window C 83432745 a 31 E 18 L 23 d 5214546 gcd 18 last gcd 0 last even 0 last odd 0 witness 9 5 3 1
+candidate bases 827 eligible bases 269 pairs 6726 off-floor 6623 multi 110 above half proper gap 0
+no window bases 7 pairs 7 outside window 16 max L 959164
+base minima d 6 E 6 max E 1490370 max gcd 8910 pairs at floor(R/2) 0
+lower-half holes integer 17374434 gcd 2735764 even gcd 2735764 odd multiplier 83 short odd multiplier 0
+bases with holes gcd 15 even gcd 15 odd multiplier 4 short odd multiplier 0
+largest holes integer 17205703 gcd 17205702 even gcd 17205702 odd multiplier 17028438
+pairs below last hole gcd 11 even gcd 11 odd multiplier 4
+minimum distances integer 1 gcd 4 even gcd 4 odd multiplier 26196
+all odd multipliers gap-free rows 827 bases 570 pairs 44611 bases with holes 5 pairs missing 5 min d 6
+odd multipliers not dividing C pairs 44602 missing 0 coprime pairs 19416 missing 0
+
+real	0m2.007s
+user	0m1.940s
+sys	0m0.061s

@@ -1,0 +1,6 @@
+'Repair207.repairMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair207.notWeirdOfRepair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair207.shortExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair207.notWeirdOfBaseWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair207.notWeirdOfSquareMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair207.gapIffSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
