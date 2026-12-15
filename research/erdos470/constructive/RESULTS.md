@@ -1,6 +1,6 @@
 # Erdős 470(i) research index
 
-Status as of Run 229. The question is whether an odd abundant integer can fail to be a sum of distinct proper divisors. Rank means number of distinct prime factors. See [verification levels](lean-status.md) before using a claim. Earlier pilot notes are inputs only where explicitly cited.
+Status as of Run 235. The question is whether an odd abundant integer can fail to be a sum of distinct proper divisors. Rank means number of distinct prime factors. See [verification levels](lean-status.md) before using a claim. Earlier pilot notes are inputs only where explicitly cited.
 
 ## Complete resolution
 
@@ -84,6 +84,19 @@ None. No odd weird witness or proof of nonexistence is known here.
 | [Elementary windows](elementary228.md) | A written prime-only start gives radius O(X(X/n+log X)) at n≥K X^(2/3), with weaker descent error O(P^(−1/3)). [Rank-ten frontier](frontier228.md) forces 5005 dividing N at P=5 and 2≤E<5, with that branch unfinished. |
 | [Run 229](run229.md) | The squarefree rank bound ω(N)≫P^(161/80) survives with a fully elementary subset-sum start. [Window229.cube](Window229.lean) proves coverage from 20R² primes in (R,R³] with radius (8R²+R)R³. [Run 228 audit](audit229.md) passed. A shifted-prime comparison gives the spread bound for arbitrary exponents when D/B→∞ and k=m^o(1) under Run 227’s hypotheses. |
 | [Rank-ten frontier](finish229.md) | At P=5 and 2≤E<5 only 32 seven-prime prefixes remain. [Bounded checks](run229.md) force N>10^22, 10^45, 10^28 respectively for E=2,3,4. The full rank-ten case remains open. |
+| [Run 230](run230.md) | If P≥exp(400) and Q≤exp(P), every weird N is primitive and E<Q^(4/5). The excess bound also holds at E≤exp(P) without the Q cap. [Prime supply](threshold230.md) alone starts at P≥10⁹. [End230.exclude](End230.lean) verifies non-weirdness from the cube count, E≥L and earlier payment. |
+| [Finite cluster test](cluster230.md) | For deficient m and j≥3 full powers at distinct odd primes in [p,p+w], p≥1000 and p>6jD(w+1)² force deficiency ratio >1/(4Dp²) or excess >m. [Run 229 shift audit](audit230.md) passed. [Rank ten](rank230.md) excludes two further prefixes at P=5 with unrestricted powers, leaving 30. |
+| [Run 231](run231.md) | For every weird N with P≥10¹⁰, E/N<exp(−P²/500000), without a Q, exponent or rank cap. For every abundant divisor M and prime r dividing N/M, r^(v_r(M)+1)>exp(P²/500000). If log Q≤P²/100000, N is primitive with E<Q³ and simultaneous floor constraints. |
+| [Explicit thresholds](threshold231.md) | Both Run 230 excess estimates now hold from P≥exp(110). The original block count holds from P≥3·10⁸, and a smaller sufficient count from P≥4·10⁷. [Run 230 review](audit231.md) passed. [Rank-ten test](rank231.md) finished two eighth-prime choices, leaving 30 seven-prime prefixes open. |
+| [Run 232](run232.md) | Every odd weird number has σ(N)/N<19.91 by a [written argument](bound232.md). A [finite support search](small232.py) with [independent replay](replay233.md) gives <10.901 for odd weird numbers and hence <21.802 for all weird numbers. At P≥440000 the unrestricted Run 231 bound and its primitivity and floor consequences hold. In the simultaneous floor regime only deletion at the largest full prime power can produce a minimal weighted gap violation for 2≤h<P. |
+| [Run 231 audit](audit232.md) | The descent and numerical margins passed review. [Cut232.exclude](Cut232.lean) verifies the finite complement step. [Small-rank tables](tables232.md) are unchanged. |
+| [Run 233](run233.md) | The [written audit](audit233.md) passed the 440000 cutoff and odd bound 19.91. A [second implementation](replay233.py) certified the 5.45 support bound in [52,900 nodes](replay233.log), confirming the computational 10.901 odd and 21.802 general bounds. |
+| [Small-prime reduction](couple233.md) | For a weird number of either parity, index <3 follows if the part below 440000 is deficient, and <4 if that part has index ≤5/2. The universal targets remain open. |
+| [Ordered violations](run233.md) | At P≥440000 and log Q≤P²/100000 minimal weighted gap violations are nested across weights 2≤h<P. For squarefree N they require consecutive support primes T,q with T>P²/2 and q>T². [Unique233](Unique233.lean) verifies the finite Run 232 deletion comparison. |
+| [Run 234](run234.md) | At P≥440000 and log Q≤P²/100000, every proper divisor W of a weird N obeys (P−1)G*(W)≤D(W), for arbitrary exponents. For I(W)>2−2/P² the ratio G*/D is below exp(−.089P²). The [chain audit](chainaudit234.md) and [gap audit](audit235.md) passed. [Chain234](Chain234.lean) verifies the finite comparisons. |
+| [Abundancy](eight234.md) | Written refinement plus the previous odd certificate gives I(N)<7.2 odd. A [new even search](even234.py) gives I(N)<8 for all weird numbers with the refinement. The [Run 235 audit](eightaudit235.md) passed, with [independent even replay](replay235.log). The [Run 233 coupling audit](audit234.md) passed. With the previous constants and no new search, [weaker deductions](bound234.md) give <8 odd and <12 overall. |
+| [Run 235](run235.md) | For weird N with P≥440000 and log Q≤P²/100000, every divisor m with I(m)≥2−2/log P has a window with radius B<Q³. Every such window propagates through arbitrary prime insertions to N, forcing E<B. The new proof awaits review. |
+| [Excess estimate](excess235.md) | Under the same assumptions, for a=log P, E<max(exp(100a log a),Q^(1−1/(2a))). For P≥exp(110) the power bound holds throughout this range. Written argument pending review. |
 
 ## Unreviewed candidate
 

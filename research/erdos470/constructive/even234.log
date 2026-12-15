@@ -1,0 +1,7 @@
+a 1 nodes 13435 paid 7391
+a 2 nodes 1357 paid 824
+a 3 nodes 206 paid 143
+a 4 nodes 30 paid 22
+a 5 nodes 1 paid 0
+saturation closes all a >= 6 suffix upper 2635643361125573168
+certified 605 /100 CPU seconds 1.239132285

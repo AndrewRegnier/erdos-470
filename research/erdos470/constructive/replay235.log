@@ -1,0 +1,7 @@
+a=1 visited=13405 represented=7364
+a=2 visited=1343 represented=811
+a=3 visited=197 represented=137
+a=4 visited=29 represented=22
+a=5 visited=1 represented=0
+all a >= 6: saturation upper 48619038552254311291/18446744073709551616
+certified 605/100 cutoff=440000 odd_primes=36940 cpu_seconds=1.534

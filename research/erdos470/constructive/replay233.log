@@ -1,0 +1,5 @@
+seed checks: I(15)=8/5 > 3/2, support saturation=15/8 < 2; 70 is weird with I(70)=72/35 > 2
+progress visited=25000 cpu_seconds=0.681
+progress visited=50000 cpu_seconds=2.272
+threshold=545/100 cutoff=440000 odd_primes=36940
+certified visited=52900 represented=4 bounded=32095 cpu_seconds=2.728
