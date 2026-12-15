@@ -1,0 +1,18 @@
+mask 31 rows 11 rank 11 columns 13 last 97 selected 6 logP_L 7.05
+cross 31 def last_q 2557 linear 183 squared 102 F_bits 3766 absF/V 0.00068919 L_bits 1726 small_receivers 9 wrong_signs 8 corrected 0
+cross 31 ab last_q 2557 linear 183 squared 103 F_bits 3786 absF/V 9.3011e-05 L_bits 1726 small_receivers 9 wrong_signs 8 corrected 0
+mask 61 rows 18 rank 18 columns 21 last 167 selected 6 logP_L 6.65
+cross 61 def last_q 9371 linear 537 squared 334 F_bits 13937 absF/V 3.0625e-05 L_bits 6023 small_receivers 16 wrong_signs 9 corrected 0
+cross 61 ab last_q 9371 linear 537 squared 335 F_bits 13966 absF/V 0.00018282 L_bits 6023 small_receivers 16 wrong_signs 9 corrected 0
+mask 101 rows 26 rank 26 columns 27 last 239 selected 12 logP_L 13.13
+cross 101 def last_q 28309 linear 1378 squared 913 F_bits 42167 absF/V 6.2334e-05 L_bits 17706 small_receivers 24 wrong_signs 16 corrected 0
+cross 101 ab last_q 28309 linear 1378 squared 914 F_bits 42194 absF/V 8.3153e-06 L_bits 17706 small_receivers 24 wrong_signs 16 corrected 0
+mask 211 rows 47 rank 47 columns 49 last 509 selected 22 logP_L 24.07
+cross 211 def last_q 141871 linear 5646 squared 4069 F_bits 213722 absF/V 9.3147e-06 L_bits 85897 small_receivers 45 wrong_signs 28 corrected 0
+cross 211 ab last_q 141871 linear 5647 squared 4069 F_bits 213738 absF/V 4.7826e-06 L_bits 85914 small_receivers 45 wrong_signs 25 corrected 0
+mask 307 rows 63 rank 63 columns 63 last 719 selected 27 logP_L 29.12
+cross 307 def last_q 318299 linear 11543 squared 8513 F_bits 476149 absF/V 2.19e-06 L_bits 189105 small_receivers 61 wrong_signs 30 corrected 0
+cross 307 ab last_q 318299 linear 11543 squared 8514 F_bits 476186 absF/V 4.0935e-06 L_bits 189105 small_receivers 61 wrong_signs 30 corrected 0
+mask 401 rows 79 rank 79 columns 81 last 941 selected 39 logP_L 41.91
+cross 401 def last_q 586933 linear 19867 squared 15326 F_bits 887403 absF/V 1.9794e-06 L_bits 343359 small_receivers 77 wrong_signs 37 corrected 0
+cross 401 ab last_q 586933 linear 19867 squared 15327 F_bits 887441 absF/V 1.4281e-06 L_bits 343359 small_receivers 77 wrong_signs 37 corrected 0

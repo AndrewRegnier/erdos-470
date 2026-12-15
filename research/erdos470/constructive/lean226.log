@@ -1,0 +1,1060 @@
+Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+Checking DivisorIntervals
+info: audit216: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [2/2] Built DivisorIntervals (2.6s)
+Build completed successfully (2 jobs).
+Checking Internal
+ℹ [3/3] Built Internal (2.1s)
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3 jobs).
+Checking Multi
+ℹ [3/4] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/4] Built Multi (8.1s)
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4 jobs).
+Checking Repair207
+ℹ [3/3] Built Repair207 (3.0s)
+info: Repair207.lean:76:0: 'Repair207.repairMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:163:0: 'Repair207.notWeirdOfRepair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:170:0: 'Repair207.shortExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:191:0: 'Repair207.notWeirdOfBaseWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:217:0: 'Repair207.notWeirdOfSquareMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:286:0: 'Repair207.gapIffSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3 jobs).
+Checking Propagate208
+ℹ [3/6] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/6] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/6] Replayed Repair207
+info: Repair207.lean:76:0: 'Repair207.repairMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:163:0: 'Repair207.notWeirdOfRepair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:170:0: 'Repair207.shortExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:191:0: 'Repair207.notWeirdOfBaseWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:217:0: 'Repair207.notWeirdOfSquareMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:286:0: 'Repair207.gapIffSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/6] Built Propagate208 (1.9s)
+info: Propagate208.lean:120:0: 'Propagate208.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Propagate208.lean:121:0: 'Propagate208.chainDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Propagate208.lean:122:0: 'Propagate208.notWeirdChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Propagate208.lean:123:0: 'Propagate208.notWeirdFringe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (6 jobs).
+Checking Power209
+ℹ [3/7] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/7] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/7] Replayed Repair207
+info: Repair207.lean:76:0: 'Repair207.repairMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:163:0: 'Repair207.notWeirdOfRepair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:170:0: 'Repair207.shortExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:191:0: 'Repair207.notWeirdOfBaseWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:217:0: 'Repair207.notWeirdOfSquareMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:286:0: 'Repair207.gapIffSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/7] Replayed Propagate208
+info: Propagate208.lean:120:0: 'Propagate208.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Propagate208.lean:121:0: 'Propagate208.chainDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Propagate208.lean:122:0: 'Propagate208.notWeirdChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Propagate208.lean:123:0: 'Propagate208.notWeirdFringe' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/7] Built Power209 (2.5s)
+info: Power209.lean:125:0: 'Power209.persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Power209.lean:126:0: 'Power209.forcedWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Power209.lean:127:0: 'Power209.coveredPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Power209.lean:128:0: 'Power209.notWeirdPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Power209.lean:129:0: 'Power209.allExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (7 jobs).
+Checking Floor209
+ℹ [2/2] Built Floor209 (2.5s)
+info: Floor209.lean:156:0: 'Floor209.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2 jobs).
+Checking Bridge209
+ℹ [3/5] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/5] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/5] Built Bridge209 (1.5s)
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5 jobs).
+Checking Merge210
+ℹ [3/5] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/5] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5/5] Built Merge210 (1.9s)
+Build completed successfully (5 jobs).
+Checking Assembly210
+ℹ [3/7] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/7] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/7] Replayed Bridge209
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/7] Built Assembly210 (2.1s)
+info: Assembly210.lean:286:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:287:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:288:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (7 jobs).
+Checking Sparse210
+ℹ [3/8] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/8] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/8] Replayed Bridge209
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/8] Replayed Assembly210
+info: Assembly210.lean:286:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:287:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:288:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/8] Built Sparse210 (1.6s)
+info: Sparse210.lean:132:0: 'Sparse210.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:133:0: 'Sparse210.sparseWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:134:0: 'Sparse210.addScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:135:0: 'Sparse210.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:136:0: 'Sparse210.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8 jobs).
+Checking Boundary210
+ℹ [3/9] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/9] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/9] Replayed Bridge209
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/9] Replayed Assembly210
+info: Assembly210.lean:286:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:287:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:288:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/9] Replayed Sparse210
+info: Sparse210.lean:132:0: 'Sparse210.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:133:0: 'Sparse210.sparseWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:134:0: 'Sparse210.addScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:135:0: 'Sparse210.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:136:0: 'Sparse210.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/9] Built Boundary210 (1.7s)
+info: Boundary210.lean:42:0: 'Boundary210.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boundary210.lean:43:0: 'Boundary210.bottleneck' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9 jobs).
+Checking Sides210
+ℹ [2/3] Replayed Floor209
+info: Floor209.lean:156:0: 'Floor209.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3/3] Built Sides210 (1.5s)
+Build completed successfully (3 jobs).
+Checking Equal210
+ℹ [2/3] Replayed Floor209
+info: Floor209.lean:156:0: 'Floor209.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3/3] Built Equal210 (1.7s)
+info: Equal210.lean:132:0: 'Floor209.equal210' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3 jobs).
+Checking Delete210
+ℹ [2/5] Replayed Floor209
+info: Floor209.lean:156:0: 'Floor209.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/5] Replayed Equal210
+info: Equal210.lean:132:0: 'Floor209.equal210' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/5] Built Delete210 (1.3s)
+info: Delete210.lean:47:0: 'Floor209.delete210' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5 jobs).
+Checking Reciprocal211
+ℹ [3/5] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/5] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/5] Built Reciprocal211 (1.6s)
+info: Reciprocal211.lean:69:0: 'Reciprocal211.deficientBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5 jobs).
+Checking Harmonic211
+ℹ [3/6] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/6] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/6] Replayed Reciprocal211
+info: Reciprocal211.lean:69:0: 'Reciprocal211.deficientBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/6] Built Harmonic211 (1.3s)
+info: Harmonic211.lean:49:0: 'Harmonic211.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (6 jobs).
+Checking Weighted211
+ℹ [3/9] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/9] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/9] Replayed Bridge209
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/9] Replayed Assembly210
+info: Assembly210.lean:286:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:287:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:288:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/9] Replayed Reciprocal211
+info: Reciprocal211.lean:69:0: 'Reciprocal211.deficientBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/9] Built Weighted211 (1.8s)
+info: Weighted211.lean:208:0: 'Weighted211.automatic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weighted211.lean:209:0: 'Weighted211.weightedWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weighted211.lean:210:0: 'Weighted211.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9 jobs).
+Checking Fringe211
+ℹ [3/5] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/5] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/5] Built Fringe211 (2.0s)
+info: Fringe211.lean:62:0: 'Fringe211.fringe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5 jobs).
+Checking Pairs212
+ℹ [3/10] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/10] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/10] Replayed Bridge209
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/10] Replayed Assembly210
+info: Assembly210.lean:286:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:287:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:288:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/10] Replayed Reciprocal211
+info: Reciprocal211.lean:69:0: 'Reciprocal211.deficientBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/10] Replayed Weighted211
+info: Weighted211.lean:208:0: 'Weighted211.automatic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weighted211.lean:209:0: 'Weighted211.weightedWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weighted211.lean:210:0: 'Weighted211.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [10/10] Built Pairs212 (1.9s)
+info: Pairs212.lean:118:0: 'Pairs212.pair' depends on axioms: [propext, Quot.sound]
+info: Pairs212.lean:119:0: 'Pairs212.multiWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pairs212.lean:120:0: 'Pairs212.multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (10 jobs).
+Checking Exchange213
+ℹ [3/11] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/11] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/11] Replayed Bridge209
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/11] Replayed Assembly210
+info: Assembly210.lean:286:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:287:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:288:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/11] Replayed Reciprocal211
+info: Reciprocal211.lean:69:0: 'Reciprocal211.deficientBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/11] Replayed Weighted211
+info: Weighted211.lean:208:0: 'Weighted211.automatic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weighted211.lean:209:0: 'Weighted211.weightedWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weighted211.lean:210:0: 'Weighted211.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [10/11] Replayed Pairs212
+info: Pairs212.lean:118:0: 'Pairs212.pair' depends on axioms: [propext, Quot.sound]
+info: Pairs212.lean:119:0: 'Pairs212.multiWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pairs212.lean:120:0: 'Pairs212.multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [11/11] Built Exchange213 (1.6s)
+info: Exchange213.lean:212:0: 'Exchange213.exchangeAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (11 jobs).
+Checking Master213
+ℹ [3/12] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/12] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/12] Replayed Bridge209
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/12] Replayed Assembly210
+info: Assembly210.lean:286:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:287:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:288:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/12] Replayed Reciprocal211
+info: Reciprocal211.lean:69:0: 'Reciprocal211.deficientBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/12] Replayed Weighted211
+info: Weighted211.lean:208:0: 'Weighted211.automatic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weighted211.lean:209:0: 'Weighted211.weightedWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weighted211.lean:210:0: 'Weighted211.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [10/12] Replayed Pairs212
+info: Pairs212.lean:118:0: 'Pairs212.pair' depends on axioms: [propext, Quot.sound]
+info: Pairs212.lean:119:0: 'Pairs212.multiWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pairs212.lean:120:0: 'Pairs212.multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [11/12] Replayed Exchange213
+info: Exchange213.lean:212:0: 'Exchange213.exchangeAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [12/12] Built Master213 (1.4s)
+info: Master213.lean:78:0: 'Master213.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Master213.lean:79:0: 'Master213.window213' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Master213.lean:80:0: 'Master213.master' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (12 jobs).
+Checking Rigid213
+ℹ [3/5] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/5] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/5] Built Rigid213 (2.3s)
+info: Rigid213.lean:74:0: 'Rigid213.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5 jobs).
+Checking Target214
+ℹ [3/8] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/8] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/8] Replayed Bridge209
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/8] Replayed Assembly210
+info: Assembly210.lean:286:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:287:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:288:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/8] Built Target214 (1.4s)
+info: Target214.lean:59:0: 'Target214.trade' depends on axioms: [propext, Quot.sound]
+info: Target214.lean:60:0: 'Target214.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8 jobs).
+Checking Primitive215
+ℹ [3/10] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/10] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/10] Replayed Rigid213
+info: Rigid213.lean:74:0: 'Rigid213.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/10] Replayed Bridge209
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/10] Replayed Assembly210
+info: Assembly210.lean:286:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:287:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:288:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/10] Replayed Target214
+info: Target214.lean:59:0: 'Target214.trade' depends on axioms: [propext, Quot.sound]
+info: Target214.lean:60:0: 'Target214.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [10/10] Built Primitive215 (1.6s)
+info: Primitive215.lean:48:0: 'Primitive215.deletionFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:49:0: 'Primitive215.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:101:0: 'Primitive215.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:102:0: 'Primitive215.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (10 jobs).
+Checking Last215
+ℹ [3/11] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/11] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/11] Replayed Rigid213
+info: Rigid213.lean:74:0: 'Rigid213.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/11] Replayed Bridge209
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/11] Replayed Assembly210
+info: Assembly210.lean:286:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:287:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:288:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/11] Replayed Target214
+info: Target214.lean:59:0: 'Target214.trade' depends on axioms: [propext, Quot.sound]
+info: Target214.lean:60:0: 'Target214.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [10/11] Replayed Primitive215
+info: Primitive215.lean:48:0: 'Primitive215.deletionFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:49:0: 'Primitive215.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:101:0: 'Primitive215.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:102:0: 'Primitive215.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [11/11] Built Last215 (2.5s)
+info: Last215.lean:79:0: 'Last215.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (11 jobs).
+Checking One216
+ℹ [3/12] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/12] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/12] Replayed Rigid213
+info: Rigid213.lean:74:0: 'Rigid213.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/12] Replayed Bridge209
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/12] Replayed Assembly210
+info: Assembly210.lean:286:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:287:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:288:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/12] Replayed Target214
+info: Target214.lean:59:0: 'Target214.trade' depends on axioms: [propext, Quot.sound]
+info: Target214.lean:60:0: 'Target214.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [10/12] Replayed Primitive215
+info: Primitive215.lean:48:0: 'Primitive215.deletionFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:49:0: 'Primitive215.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:101:0: 'Primitive215.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:102:0: 'Primitive215.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [11/12] Replayed Last215
+info: Last215.lean:79:0: 'Last215.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [12/12] Built One216 (1.9s)
+info: One216.lean:71:0: 'One216.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: One216.lean:72:0: 'One216.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: One216.lean:73:0: 'One216.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (12 jobs).
+Checking Central216
+ℹ [3/14] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/14] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/14] Replayed Rigid213
+info: Rigid213.lean:74:0: 'Rigid213.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/14] Replayed Bridge209
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/14] Replayed Assembly210
+info: Assembly210.lean:286:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:287:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:288:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/14] Replayed Target214
+info: Target214.lean:59:0: 'Target214.trade' depends on axioms: [propext, Quot.sound]
+info: Target214.lean:60:0: 'Target214.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [10/14] Replayed Primitive215
+info: Primitive215.lean:48:0: 'Primitive215.deletionFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:49:0: 'Primitive215.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:101:0: 'Primitive215.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:102:0: 'Primitive215.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [11/14] Replayed Last215
+info: Last215.lean:79:0: 'Last215.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [12/14] Replayed One216
+info: One216.lean:71:0: 'One216.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: One216.lean:72:0: 'One216.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: One216.lean:73:0: 'One216.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [13/14] Replayed Sparse210
+info: Sparse210.lean:132:0: 'Sparse210.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:133:0: 'Sparse210.sparseWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:134:0: 'Sparse210.addScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:135:0: 'Sparse210.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:136:0: 'Sparse210.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [14/14] Built Central216 (1.7s)
+info: Central216.lean:158:0: 'Central216.liftWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Central216.lean:159:0: 'Central216.central' depends on axioms: [propext, Quot.sound]
+info: Central216.lean:160:0: 'Central216.panels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Central216.lean:161:0: 'Central216.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (14 jobs).
+Checking Residue217
+ℹ [3/15] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/15] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/15] Replayed Rigid213
+info: Rigid213.lean:74:0: 'Rigid213.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/15] Replayed Bridge209
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/15] Replayed Assembly210
+info: Assembly210.lean:286:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:287:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:288:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/15] Replayed Target214
+info: Target214.lean:59:0: 'Target214.trade' depends on axioms: [propext, Quot.sound]
+info: Target214.lean:60:0: 'Target214.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [10/15] Replayed Primitive215
+info: Primitive215.lean:48:0: 'Primitive215.deletionFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:49:0: 'Primitive215.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:101:0: 'Primitive215.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:102:0: 'Primitive215.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [11/15] Replayed Last215
+info: Last215.lean:79:0: 'Last215.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [12/15] Replayed One216
+info: One216.lean:71:0: 'One216.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: One216.lean:72:0: 'One216.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: One216.lean:73:0: 'One216.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [13/15] Replayed Sparse210
+info: Sparse210.lean:132:0: 'Sparse210.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:133:0: 'Sparse210.sparseWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:134:0: 'Sparse210.addScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:135:0: 'Sparse210.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:136:0: 'Sparse210.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [14/15] Replayed Central216
+info: Central216.lean:158:0: 'Central216.liftWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Central216.lean:159:0: 'Central216.central' depends on axioms: [propext, Quot.sound]
+info: Central216.lean:160:0: 'Central216.panels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Central216.lean:161:0: 'Central216.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [15/15] Built Residue217 (1.4s)
+Build completed successfully (15 jobs).
+Checking Pocket218
+ℹ [3/15] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/15] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/15] Replayed Rigid213
+info: Rigid213.lean:74:0: 'Rigid213.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/15] Replayed Bridge209
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/15] Replayed Assembly210
+info: Assembly210.lean:286:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:287:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:288:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/15] Replayed Target214
+info: Target214.lean:59:0: 'Target214.trade' depends on axioms: [propext, Quot.sound]
+info: Target214.lean:60:0: 'Target214.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [10/15] Replayed Primitive215
+info: Primitive215.lean:48:0: 'Primitive215.deletionFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:49:0: 'Primitive215.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:101:0: 'Primitive215.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:102:0: 'Primitive215.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [11/15] Replayed Last215
+info: Last215.lean:79:0: 'Last215.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [12/15] Replayed One216
+info: One216.lean:71:0: 'One216.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: One216.lean:72:0: 'One216.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: One216.lean:73:0: 'One216.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [13/15] Replayed Sparse210
+info: Sparse210.lean:132:0: 'Sparse210.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:133:0: 'Sparse210.sparseWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:134:0: 'Sparse210.addScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:135:0: 'Sparse210.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:136:0: 'Sparse210.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [14/15] Replayed Central216
+info: Central216.lean:158:0: 'Central216.liftWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Central216.lean:159:0: 'Central216.central' depends on axioms: [propext, Quot.sound]
+info: Central216.lean:160:0: 'Central216.panels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Central216.lean:161:0: 'Central216.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [15/15] Built Pocket218 (1.6s)
+Build completed successfully (15 jobs).
+Checking Cluster219
+ℹ [3/15] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/15] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/15] Replayed Rigid213
+info: Rigid213.lean:74:0: 'Rigid213.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/15] Replayed Bridge209
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/15] Replayed Assembly210
+info: Assembly210.lean:286:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:287:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:288:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/15] Replayed Target214
+info: Target214.lean:59:0: 'Target214.trade' depends on axioms: [propext, Quot.sound]
+info: Target214.lean:60:0: 'Target214.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [10/15] Replayed Primitive215
+info: Primitive215.lean:48:0: 'Primitive215.deletionFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:49:0: 'Primitive215.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:101:0: 'Primitive215.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:102:0: 'Primitive215.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [11/15] Replayed Last215
+info: Last215.lean:79:0: 'Last215.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [12/15] Replayed One216
+info: One216.lean:71:0: 'One216.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: One216.lean:72:0: 'One216.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: One216.lean:73:0: 'One216.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [13/15] Replayed Sparse210
+info: Sparse210.lean:132:0: 'Sparse210.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:133:0: 'Sparse210.sparseWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:134:0: 'Sparse210.addScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:135:0: 'Sparse210.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:136:0: 'Sparse210.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [14/15] Replayed Central216
+info: Central216.lean:158:0: 'Central216.liftWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Central216.lean:159:0: 'Central216.central' depends on axioms: [propext, Quot.sound]
+info: Central216.lean:160:0: 'Central216.panels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Central216.lean:161:0: 'Central216.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [15/15] Built Cluster219 (1.4s)
+Build completed successfully (15 jobs).
+Checking Weighted220
+ℹ [2/3] Replayed Floor209
+info: Floor209.lean:156:0: 'Floor209.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3/3] Built Weighted220 (2.6s)
+Build completed successfully (3 jobs).
+Checking Full221
+ℹ [2/4] Replayed Floor209
+info: Floor209.lean:156:0: 'Floor209.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4/4] Built Full221 (5.7s)
+Build completed successfully (4 jobs).
+Checking Norm222
+ℹ [3/5] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/5] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5/5] Built Norm222 (1.4s)
+Build completed successfully (5 jobs).
+Checking Cyclo223
+ℹ [3/5] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/5] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5/5] Built Cyclo223 (1.3s)
+Build completed successfully (5 jobs).
+Checking Cancel224
+ℹ [3/5] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/5] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5/5] Built Cancel224 (1.2s)
+Build completed successfully (5 jobs).
+Checking Block225
+ℹ [3/11] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/11] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/11] Replayed Bridge209
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/11] Replayed Assembly210
+info: Assembly210.lean:286:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:287:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:288:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/11] Replayed Reciprocal211
+info: Reciprocal211.lean:69:0: 'Reciprocal211.deficientBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/11] Replayed Weighted211
+info: Weighted211.lean:208:0: 'Weighted211.automatic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weighted211.lean:209:0: 'Weighted211.weightedWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weighted211.lean:210:0: 'Weighted211.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [10/11] Replayed Sparse210
+info: Sparse210.lean:132:0: 'Sparse210.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:133:0: 'Sparse210.sparseWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:134:0: 'Sparse210.addScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:135:0: 'Sparse210.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:136:0: 'Sparse210.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [11/11] Built Block225 (1.4s)
+Build completed successfully (11 jobs).
+Checking Sieve226
+ℹ [3/6] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/6] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6/6] Built Sieve226 (1.3s)
+Build completed successfully (6 jobs).
+Checking combined imports and public statements
+ℹ [3/41] Replayed Internal
+info: Internal.lean:90:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:127:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Internal.lean:193:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/41] Replayed Multi
+info: Multi.lean:412:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:452:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:453:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:956:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multi.lean:957:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/41] Replayed Repair207
+info: Repair207.lean:76:0: 'Repair207.repairMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:163:0: 'Repair207.notWeirdOfRepair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:170:0: 'Repair207.shortExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:191:0: 'Repair207.notWeirdOfBaseWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:217:0: 'Repair207.notWeirdOfSquareMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Repair207.lean:286:0: 'Repair207.gapIffSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/41] Replayed Propagate208
+info: Propagate208.lean:120:0: 'Propagate208.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Propagate208.lean:121:0: 'Propagate208.chainDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Propagate208.lean:122:0: 'Propagate208.notWeirdChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Propagate208.lean:123:0: 'Propagate208.notWeirdFringe' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/41] Replayed Power209
+info: Power209.lean:125:0: 'Power209.persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Power209.lean:126:0: 'Power209.forcedWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Power209.lean:127:0: 'Power209.coveredPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Power209.lean:128:0: 'Power209.notWeirdPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Power209.lean:129:0: 'Power209.allExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/41] Replayed Floor209
+info: Floor209.lean:156:0: 'Floor209.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/41] Replayed Bridge209
+info: Bridge209.lean:92:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge209.lean:93:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Bridge209.lean:94:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [11/41] Replayed Assembly210
+info: Assembly210.lean:286:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:287:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly210.lean:288:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [12/41] Replayed Sparse210
+info: Sparse210.lean:132:0: 'Sparse210.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:133:0: 'Sparse210.sparseWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:134:0: 'Sparse210.addScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:135:0: 'Sparse210.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse210.lean:136:0: 'Sparse210.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [13/41] Replayed Boundary210
+info: Boundary210.lean:42:0: 'Boundary210.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boundary210.lean:43:0: 'Boundary210.bottleneck' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [15/41] Replayed Equal210
+info: Equal210.lean:132:0: 'Floor209.equal210' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [16/41] Replayed Delete210
+info: Delete210.lean:47:0: 'Floor209.delete210' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [17/41] Replayed Reciprocal211
+info: Reciprocal211.lean:69:0: 'Reciprocal211.deficientBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18/41] Replayed Harmonic211
+info: Harmonic211.lean:49:0: 'Harmonic211.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [19/41] Replayed Weighted211
+info: Weighted211.lean:208:0: 'Weighted211.automatic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weighted211.lean:209:0: 'Weighted211.weightedWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weighted211.lean:210:0: 'Weighted211.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [20/41] Replayed Fringe211
+info: Fringe211.lean:62:0: 'Fringe211.fringe' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [21/41] Replayed Pairs212
+info: Pairs212.lean:118:0: 'Pairs212.pair' depends on axioms: [propext, Quot.sound]
+info: Pairs212.lean:119:0: 'Pairs212.multiWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pairs212.lean:120:0: 'Pairs212.multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [22/41] Replayed Exchange213
+info: Exchange213.lean:212:0: 'Exchange213.exchangeAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23/41] Replayed Master213
+info: Master213.lean:78:0: 'Master213.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Master213.lean:79:0: 'Master213.window213' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Master213.lean:80:0: 'Master213.master' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [24/41] Replayed Rigid213
+info: Rigid213.lean:74:0: 'Rigid213.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/41] Replayed Target214
+info: Target214.lean:59:0: 'Target214.trade' depends on axioms: [propext, Quot.sound]
+info: Target214.lean:60:0: 'Target214.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [26/41] Replayed Primitive215
+info: Primitive215.lean:48:0: 'Primitive215.deletionFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:49:0: 'Primitive215.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:101:0: 'Primitive215.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive215.lean:102:0: 'Primitive215.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [27/41] Replayed Last215
+info: Last215.lean:79:0: 'Last215.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [28/41] Replayed One216
+info: One216.lean:71:0: 'One216.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: One216.lean:72:0: 'One216.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: One216.lean:73:0: 'One216.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [29/41] Replayed Central216
+info: Central216.lean:158:0: 'Central216.liftWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Central216.lean:159:0: 'Central216.central' depends on axioms: [propext, Quot.sound]
+info: Central216.lean:160:0: 'Central216.panels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Central216.lean:161:0: 'Central216.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [40/41] Built Audit216 (1.2s)
+info: Audit216.lean:39:0: 'OddWeird.complement' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:40:0: 'OddWeird.extendInterval' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:41:0: 'OddWeird.extendMany' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:42:0: 'OddWeird.targetOfExcess' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:43:0: 'OddWeird.finsetOfAttains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:44:0: 'OddWeird.notWeirdOfInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:45:0: 'OddWeird.gapForLargePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:46:0: 'OddWeird.intervalPlusMultiple' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:47:0: 'OddWeird.attainsInTwoLayers' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:48:0: 'OddWeird.extendDivisorInHalves' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:49:0: 'OddWeird.insertUpToDouble' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:50:0: 'OddWeird.pseudoperfectFreshPrimeOfCoversProperMultiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:51:0: 'OddWeird.missingProperMultipleOfWeirdFreshPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:52:0: 'Internal470.twoDigits' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:53:0: 'Internal470.twoWindowLift' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:54:0: 'Internal470.dynamicWidth' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:55:0: 'Internal470.coveredDynamicLayer' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:56:0: 'Internal470.notWeirdFreshTwoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:57:0: 'Internal470.sigPow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:58:0: 'Internal470.sigGrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:59:0: 'Internal470.sigSat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:60:0: 'Internal470.Tail.divides' depends on axioms: [propext]
+info: Audit216.lean:61:0: 'Internal470.Tail.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:62:0: 'Internal470.scaledTotal' depends on axioms: [propext]
+info: Audit216.lean:63:0: 'Internal470.narrow' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:64:0: 'Internal470.swapA' does not depend on any axioms
+info: Audit216.lean:65:0: 'Internal470.retainGap' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:66:0: 'Internal470.powerWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:67:0: 'Internal470.extendPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:68:0: 'Internal470.prefixDeficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:69:0: 'Internal470.headWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:70:0: 'Internal470.notWeirdMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:71:0: 'Internal470.prefixDvdExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:72:0: 'Internal470.radiusEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:73:0: 'Internal470.pairPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:74:0: 'Internal470.notWeirdHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:75:0: 'Repair207.repairMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:76:0: 'Repair207.notWeirdOfRepair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:77:0: 'Repair207.shortExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:78:0: 'Repair207.notWeirdOfBaseWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:79:0: 'Repair207.notWeirdOfSquareMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:80:0: 'Repair207.gapInsert' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:81:0: 'Repair207.gapOfSteps' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:82:0: 'Repair207.gapIffSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:83:0: 'Propagate208.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:84:0: 'Propagate208.chainDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:85:0: 'Propagate208.notWeirdChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:86:0: 'Propagate208.notWeirdFringe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:87:0: 'Power209.persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:88:0: 'Power209.forcedWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:89:0: 'Power209.divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:90:0: 'Power209.coveredPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:91:0: 'Power209.notWeirdPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:92:0: 'Power209.allExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:93:0: 'Floor209.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:94:0: 'Bridge209.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:95:0: 'Bridge209.exchange' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:96:0: 'Bridge209.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:97:0: 'Merge210.merge' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:98:0: 'Assembly210.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:99:0: 'Assembly210.uniq' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:100:0: 'Assembly210.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:101:0: 'Assembly210.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:102:0: 'Assembly210.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:103:0: 'Assembly210.splitComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:104:0: 'Assembly210.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:105:0: 'Assembly210.Window.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:106:0: 'Assembly210.Window.toSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:107:0: 'Assembly210.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:108:0: 'Assembly210.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:109:0: 'Assembly210.payOfMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:110:0: 'Assembly210.massTri' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:111:0: 'Assembly210.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:112:0: 'Assembly210.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:113:0: 'Assembly210.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:114:0: 'Sparse210.addScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:115:0: 'Sparse210.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:116:0: 'Sparse210.sparseWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:117:0: 'Sparse210.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:118:0: 'Sparse210.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:119:0: 'Boundary210.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:120:0: 'Boundary210.bottleneck' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:121:0: 'Floor209.sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:122:0: 'Floor209.equal210' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:123:0: 'Floor209.bounds210' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:124:0: 'Floor209.delete210' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:125:0: 'Reciprocal211.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:126:0: 'Reciprocal211.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:127:0: 'Reciprocal211.deficientBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:128:0: 'Harmonic211.ranked' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:129:0: 'Harmonic211.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:130:0: 'Weighted211.exchange' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:131:0: 'Weighted211.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:132:0: 'Weighted211.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:133:0: 'Weighted211.weightedFill' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:134:0: 'Weighted211.weightedWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:135:0: 'Weighted211.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:136:0: 'Weighted211.automatic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:137:0: 'Fringe211.fringe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:138:0: 'Pairs212.pair' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:139:0: 'Pairs212.startPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:140:0: 'Pairs212.tops' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:141:0: 'Pairs212.multiWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:142:0: 'Pairs212.multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:143:0: 'Exchange213.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:144:0: 'Exchange213.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:145:0: 'Exchange213.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:146:0: 'Exchange213.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:147:0: 'Exchange213.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:148:0: 'Exchange213.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:149:0: 'Exchange213.hitMul' depends on axioms: [propext]
+info: Audit216.lean:150:0: 'Exchange213.swap' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:151:0: 'Exchange213.exchangeAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:152:0: 'Master213.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:153:0: 'Master213.window213' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:154:0: 'Master213.master' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:155:0: 'Rigid213.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:156:0: 'Rigid213.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:157:0: 'Target214.trade' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:158:0: 'Target214.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:159:0: 'Target214.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:160:0: 'Primitive215.splitPower' depends on axioms: [propext]
+info: Audit216.lean:161:0: 'Primitive215.deletionFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:162:0: 'Primitive215.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:163:0: 'Primitive215.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:164:0: 'Primitive215.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:165:0: 'Last215.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:166:0: 'One216.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:167:0: 'One216.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:168:0: 'One216.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:169:0: 'Central216.central' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:170:0: 'Central216.panels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:171:0: 'Central216.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:172:0: 'Central216.fullPanels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:173:0: 'Central216.liftWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:174:0: 'Residue217.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:175:0: 'Residue217.floorTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:176:0: 'Residue217.belowLargest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:177:0: 'Pocket218.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:178:0: 'Pocket218.toggle' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:179:0: 'Pocket218.hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:180:0: 'Cluster219.dropOne' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:181:0: 'Cluster219.insertAll' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:182:0: 'Cluster219.pooled' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:183:0: 'Cluster219.delayed' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:184:0: 'Weighted220.charged' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:185:0: 'Weighted220.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:186:0: 'Weighted220.deleteAway' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:187:0: 'Full221.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:188:0: 'Norm222.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:189:0: 'Norm222.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:190:0: 'Cyclo223.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:191:0: 'Cyclo223.signedNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:192:0: 'Cancel224.cancelCommon' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:193:0: 'Cancel224.forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:194:0: 'Block225.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:195:0: 'Block225.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:196:0: 'Block225.relative' depends on axioms: [propext, Quot.sound]
+info: Audit216.lean:197:0: 'Sieve226.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit216.lean:198:0: 'Sieve226.truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (41 jobs).
+Verified 160 theorem/lemma declarations across 38 modules
+SUCCESS 38 modules

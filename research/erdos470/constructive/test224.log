@@ -1,0 +1,4 @@
+(4, 2, 2) m 2025 B 23 D 299 p 79 Q 919 k 8 D>100(1+ln k) False lambda 0.00513019 Ebits 106 Nbits 123 one_copy_min False
+(4, 2, 4) m 2025 B 23 D 299 p 79 Q 929 k 8 D>100(1+ln k) False lambda 0.00187188 Ebits 216 Nbits 234 one_copy_min False
+(4, 4, 4) m 50625 B 23 D 6749 p 1907 Q 7459 k 175 D>100(1+ln k) True lambda 0.00502462 Ebits 7926 Nbits 7947 one_copy_min False
+(6, 6, 6) m 11390625 B 23 D 1433867 p 432907 Q 1492969 k 44714 D>100(1+ln k) True lambda 3.45309e-05 Ebits 5214548 Nbits 5214585 one_copy_min False

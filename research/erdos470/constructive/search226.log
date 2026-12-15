@@ -1,0 +1,6 @@
+saturation excludes 5 rank <= 6
+5 7 {'prefixes': 1, 'last': 26, 'maxY': 39, 'q': 30, 'known': 64, 'terminal': 1} cpu 0.0
+5 8 {'prefixes': 34, 'last': 5217, 'maxY': 28695, 'q': 6864, 'known': 13995, 'terminal': 90} cpu 0.114
+5 9 {'prefixes': 8540, 'last': 3012347, 'maxY': 3348712470, 'q': 2529610, 'known': 4353496, 'terminal': 66760} cpu 31.135
+saturation excludes 7 rank <= 14
+7 15 {'prefixes': 43, 'last': 223344, 'maxY': 299, 'q': 380510, 'known': 2625749, 'terminal': 166} cpu 10.489

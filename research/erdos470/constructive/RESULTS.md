@@ -1,6 +1,6 @@
 # Erdős 470(i) research index
 
-Status as of Run 217. The question is whether an odd abundant integer can fail to be a sum of distinct proper divisors. Rank means number of distinct prime factors. See [verification levels](lean-status.md) before using a claim. Earlier pilot notes are inputs only where explicitly cited.
+Status as of Run 229. The question is whether an odd abundant integer can fail to be a sum of distinct proper divisors. Rank means number of distinct prime factors. See [verification levels](lean-status.md) before using a claim. Earlier pilot notes are inputs only where explicitly cited.
 
 ## Complete resolution
 
@@ -60,8 +60,42 @@ None. No odd weird witness or proof of nonexistence is known here.
 | [Run 217](run217.md) | At a failed descent step with arbitrary k≥2, E/N≪BD/m² or p>H with D=1 or 2≤D<k/2, D≪1+log k and Q≫km. Squarefree prefixes have D≡2 mod 4. The small relative fringe remains open. |
 | [Squarefree floors](test217.md) | For 0<E<Q every prime below Q passes. Q passes iff E<D(N/Q). Failure costs log Q≥(1/2−o(1))P². All 313 short squarefree cases at P=3 through 10¹³ were repaired in one search. |
 | [Almost-perfect link](gap217.md) | Either prime window suffices individually. Prime gaps o(x^((3−√5)/2)) and absence of odd weird numbers imply finiteness of odd almost-perfect numbers. |
+| [Run 218](run218.md) | For primitive odd squarefree weird N as P grows with E≥B and two primes after a failed descent step, G*(m)>D/2. For D≥6 also E<(p+1)B. No global exclusion of these gaps is known. |
+| [Size bound](audit218.md) | At squarefree failed steps with k≥2, log p≫P^(2+c) log P outside the relative fringe, and [also inside](run218.md) for log k=o(P^1.045 log P). |
+| [Deficiency two](def218.md) | Odd squarefree m>3 with D=2 requires rank ≥25 (dual replay) and m>10^50 (one implementation). [Six seed families](repair218.md) explain all 24 earlier all-pass repairs under the stated tail restrictions. |
+| [Run 219](run219.md) | Odd squarefree deficient half-gap violations require rank >P^(2+η) for large least prime P. At each minimal violation, [the cutoff](mass219.md) either exceeds that rank or starts beyond a near-perfect prefix of superquadratic rank. [General exponents](general219.md) give cutoff rank ≥P. |
+| Group insertion | [Three or four remaining primes](run219.md) force a strict half-gap violation on some prefix or a smaller explicit gap with E<(p+1)B at a covered prefix. This leaves an interval below D/2. [Floor search](tree219.md) excludes squarefree violations through rank seven in one implementation. |
+| Short repairs | [Missing progressions](small219.md) give a finite three-block coverage test, four residual offsets at two seeds and exact radii on two twin-prime examples. |
+| [Run 220](run220.md) | Every odd squarefree weird number with sufficiently large least prime P requires ω(N)≫P^(2+c). No hypothesis on excess, rank or greatest prime. At arbitrary exponents a primitive input also has the positive even-exponent mass alternative. |
+| Least-prime gap | [Generalized deletion](Weighted220.lean) and [written boundary proof](run220.md) force every prime of a minimal hG*>D violation to be a floor prime for 2≤h≤P−1. [Rank consequences](audit220.md) require squarefree cutoff rank >((P−1)²+2)/2 at h=P−1. The proposed bound through rank eight is [verified](replay220.md). |
+| Short tails and small excess | [Run 220](run220.md) shows k<P and E≥B force a prefix violating (P−1)G*≤D. The small-excess case either restarts at a lower radius or requires ω(N)≫max(P,E)^(2+c) on primitive squarefree inputs. The universal gap bound is open. |
+| [Run 221](run221.md) | [Independent audit](audit221.md) confirms the unrestricted squarefree rank theorem and derives the admissible exponent 161/80. The numerical check certifies constants only. [Full deletion](Full221.lean) covers all 2≤h<P. [Rank eight](rank221.md) passed independent replay without a size cap. |
+| [Run 222](run222.md) | [Reviewed square theorem](review222.md) gives ω(N)≫P^(2+c) for all odd weird N with every positive exponent 2 modulo 6, for an unspecified absolute c>0. [Small excess](tiny222.md) also covers cubefree N=L s² with L squarefree, L≤P^2.06 and 2≤E<P. The mixed case in general is open. |
+| Restart | [Independent audit](audit222.md) confirms B≤log E and the failed-jump deductions whenever the log index below log E is bounded away from zero. [Finite mixed certificates](phi222.md) apply at the listed least primes with gcd(N,σ(N))=1. |
+| [Run 223 squarefree alternative](audit223.md) | On the original odd squarefree weird number, either n≫max(P,E)^(161/80), or both log E and log Q are ≥(1−o(1))P^1.00001. When log n≤P^1.00001/2 the second branch improves to ≫P^(161/80) log P. The old-fringe tail counts passed review. |
+| [Bounded signed-error lists](run223.md) | At fixed exponent cap and sufficiently small c, rank ≤P^(2+c) forces a prefix whose signed error has O(1) possible square classes per fixed P,L. Cubefree actual excesses 2≤E<P have at most two classes per P,L. [Cyclo223](Cyclo223.lean) checks the general norm identity. |
+| [Run 224](run224.md) | For mixtures of exponents 2 and 4, or uniform 6, the low-rank minimal full-power counterexample would require E/N≤m^(−Ω(P^0.04)) at the failed prefix m. The [Run 225 correction](run225.md) retains the relative estimate and withdraws the earlier jump threshold with denominator 2B. [Higher powers and mixed inputs](audit224.md) passed independent review. |
+| [Run 225](run225.md) | At a failed covered prefix with D=o(m) and D/B→∞, E/N≤m^(−Ω(D/B)) if log k=o(D) or log log m=o(D), including squarefree primitive inputs. [Restricted exchange](Block225.lean) verified. [Gap audit](audit225.md) passes and handles all offending b>1. |
+| [Run 226](run226.md) | When all exponents are odd and 2≤E<P, put δ=∏_{odd r prime dividing E}(1−1/(r−1)), Y=P^(2^(1/δ)). Then n≥(1−o(1))δY/log Y and Q≥(1−o(1))Y. At polynomial rank every odd squarefree weird N forces an odd √P-smooth divisor of 2N+E of log size ≫P^(161/80) log P. |
+| [Inverse search](search226.md) | No tiny excess through rank 9 at P=5, rank 15 at P=7 or cubefree rank 33 at P=11. No size bound. [Mixed audit](audit226.md) confirms separation on the squarefree part of the product. |
+| [Run 227](run227.md) | Under Run 225’s failed-prefix and full-power minimality assumptions, E/N≤m^(−Ω(D/B)) with neither logarithmic restriction. For D/B→∞ and p≤Y≤m^(2−ε), either k>DY/(4m), E≪Y² or Q≫mW/Y², where W retains full tail powers through Y. [Thin blocks passed review](audit227.md). |
+| [Prime powers](sieve227.md) | Every cubefree odd weird N with 3 dividing E has rank ≫P^2.001. At unrestricted exponents and low rank this forces positive mass of higher even powers instead. [Smooth divisors](smooth227.md) give log W≫_C P² for the odd √P-smooth part W of σ(N) if log N≤CP². [Independent replay](replay227.md) confirms the P=5,7 exclusions. |
+| [Run 228](run228.md) | On the low-rank minimal uniform-fourth-power input the tail through m^(2+δ) already spans ≥m^(1/2−o(1)). If Q−p≤H then E≤m^(3/2+o(1)). For cubefree odd weird inputs and any b<2 close to 2, sufficiently low rank forces v₃(σ(N))≫P^b and simultaneous valuations outside a small reciprocal exceptional set of split primes. [Run 227 sieve and smooth audit](audit228.md) passed. |
+| [Elementary windows](elementary228.md) | A written prime-only start gives radius O(X(X/n+log X)) at n≥K X^(2/3), with weaker descent error O(P^(−1/3)). [Rank-ten frontier](frontier228.md) forces 5005 dividing N at P=5 and 2≤E<5, with that branch unfinished. |
+| [Run 229](run229.md) | The squarefree rank bound ω(N)≫P^(161/80) survives with a fully elementary subset-sum start. [Window229.cube](Window229.lean) proves coverage from 20R² primes in (R,R³] with radius (8R²+R)R³. [Run 228 audit](audit229.md) passed. A shifted-prime comparison gives the spread bound for arbitrary exponents when D/B→∞ and k=m^o(1) under Run 227’s hypotheses. |
+| [Rank-ten frontier](finish229.md) | At P=5 and 2≤E<5 only 32 seven-prime prefixes remain. [Bounded checks](run229.md) force N>10^22, 10^45, 10^28 respectively for E=2,3,4. The full rank-ten case remains open. |
 
 ## Unreviewed candidate
+
+* The [individual valuation estimate](run226.md) is a written corollary.
+
+* [Normalized iteration](window225.md) and [label refinements](cap225.md) leave small absolute excess open.
+
+* [Run 223](run223.md) bounds the fraction of admissible residue classes of L. Full mixed cubefree and bounded-square rank bounds remain open.
+
+* [Two-modulus extension](tiny222.md) requires a small nonexceptional conductor.
+
+* [Run 221](run221.md) constructs squarefree primitive abundant examples of polynomial rank with no prime collisions and superpolynomial relative precision. [Growing exponents](cyclo221.md) attain rank P^(2+o(1)) with those properties. Both constructions are pseudoperfect with large absolute excess. The arbitrary-exponent weird rank theorem remains open.
 
 * The [affine triple](run208.md) would work at deficiency two with three simultaneous primes. No qualifying core is known.
 

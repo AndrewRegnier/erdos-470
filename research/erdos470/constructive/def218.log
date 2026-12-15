@@ -1,0 +1,30 @@
+35c0638ddc3e935e6e451609ce150a7a5f3a475df018ac4e122b0dc3b830182f  def218.py
+hit 2 3 (3,)
+3 2 100 nodes 5 tests 0 hits 1 cpu 0.0003
+hit 6 15 (3, 5)
+hit 6 1155 (3, 5, 7, 11)
+hit 6 815634435 (3, 5, 7, 11, 547, 1291)
+3 6 15 nodes 55008 tests 4 hits 3 cpu 0.1803
+hit 10 21 (3, 7)
+3 10 40 nodes 2 tests 1 hits 1 cpu 0.0
+5 2 50 nodes 3239746 tests 0 hits 0 cpu 14.7772
+5 6 48 nodes 44700 tests 0 hits 0 cpu 0.1903
+5 10 25 nodes 12252 tests 0 hits 0 cpu 0.0424
+7 2 75 nodes 4 tests 0 hits 0 cpu 0.0001
+hit 6 7 (7,)
+7 6 75 nodes 4 tests 0 hits 1 cpu 0.0001
+7 10 75 nodes 4 tests 0 hits 0 cpu 0.0001
+11 2 115 nodes 10 tests 0 hits 0 cpu 0.0004
+11 6 115 nodes 10 tests 0 hits 0 cpu 0.0004
+hit 10 11 (11,)
+11 10 115 nodes 10 tests 0 hits 1 cpu 0.0004
+13 2 120 nodes 3 tests 0 hits 0 cpu 0.0001
+13 6 120 nodes 3 tests 0 hits 0 cpu 0.0001
+13 10 120 nodes 3 tests 0 hits 0 cpu 0.0001
+17 2 120 nodes 1 tests 0 hits 0 cpu 0.0
+17 6 120 nodes 1 tests 0 hits 0 cpu 0.0
+17 10 120 nodes 1 tests 0 hits 0 cpu 0.0
+19 2 120 nodes 1 tests 0 hits 0 cpu 0.0
+19 6 120 nodes 1 tests 0 hits 0 cpu 0.0
+19 10 120 nodes 1 tests 0 hits 0 cpu 0.0
+rank 24 nodes 45416 cpu 0.1342

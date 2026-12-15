@@ -1,0 +1,17 @@
+b970478203d9b8701aa304c5303e65f5bec2f81856cb8635b9ff69df2a481196  small219.py
+base 315 holes [2, 307, 310, 311, 312, 313, 314, 317, 622]
+twin radius 5128
+pair 641 643 step 2 c 4 h 20 old 112184 new 12832 exact 5128
+pair 643 647 step 4 c 3 h 15 old 58528 new 9665 exact 3861
+pair 641 647 step 6 c 3 h 13 old 40404 new 8363 exact 2567
+pair 653 661 step 8 c 2 h 12 old 32677 new 7868 exact 2615
+pair 631 641 step 10 c 3 h 11 old 24642 new 6991 exact 1590
+pair 631 643 step 12 c 2 h 9 old 21493 new 5727 exact 1592
+base 1155 holes [2, 1147, 1150, 1151, 1152, 1153, 1154, 1157, 2302]
+twin radius 9236
+pair 2309 2311 step 2 c 4 h 14 old 1360010 new 32338 exact 9236
+pair 2347 2351 step 4 c 3 h 21 old 720544 new 49307 exact 28167
+pair 2333 2339 step 6 c 3 h 15 old 478286 new 35025 exact 14001
+pair 2333 2341 step 8 c 2 h 12 old 361642 new 28028 exact 9335
+pair 2341 2351 step 10 c 3 h 14 old 294999 new 32824 exact 9367
+pair 2339 2351 step 12 c 2 h 11 old 247973 new 25777 exact 9359

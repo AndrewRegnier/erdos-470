@@ -1,0 +1,6 @@
+complete prefix [5, 7, 13, 19] cumulative supports 3 full boxes 445 cpu 0.0
+complete prefix [5, 7, 13, 17] cumulative supports 252 full boxes 440815 cpu 0.7
+complete prefix [5, 7, 13] cumulative supports 252 full boxes 440815 cpu 0.7
+complete prefix [5, 7, 11, 19] cumulative supports 280 full boxes 455930 cpu 0.712
+complete prefix [5, 7, 11, 17] cumulative supports 13107 full boxes 8626273 cpu 21.704
+CPU cutoff, incomplete

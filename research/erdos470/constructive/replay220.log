@@ -1,0 +1,6 @@
+c6f5e7961c6946b4705918d449bd1bc63512d6e72017ee96ccd165e876667494  replay220.py
+4 {'nodes': 5, 'tested': 1, 'floors': 1} best_direct (2, 6, 1155) sha256 3b117d1653c4c9926801a040c6e4aadbcb1c03d68a5c9c9294113ea0fd815343 cpu 0.0001
+5 {'nodes': 13, 'tested': 1, 'floors': 1} best_direct (2, 78, 55335) sha256 7c89dcad54ad3291646840d07d7a052147395dcff2e6bca026cc95952685f829 cpu 0.0
+6 {'nodes': 126, 'tested': 47, 'floors': 20} best_direct (2, 6, 815634435) sha256 b352611c224de3213942795531b176e43e2e4adb8cb0b35be3650ac3ce9b7a3b cpu 0.0004
+7 {'nodes': 20487, 'tested': 10197, 'floors': 2197} best_direct (2, 30, 4439852974095) sha256 f5bb99199a078d9e5a1f2d60390ee8eaae7785d3d16c33d6ea2d872bdd9ee0dd cpu 0.068
+8 {'nodes': 72170, 'closed': 43454, 'saved_bound': 1707929499, 'open': 619, 'residual_bound': 207665, 'tested': 13715, 'floors': 3426} best_direct (4, 995322, 18143336445) sha256 80cb975f86e9830f244123a10d101ebc92e92d15e798756667af46b21523bd1c cpu 0.7406

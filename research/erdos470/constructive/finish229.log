@@ -1,0 +1,241 @@
+returned filtered prefix [5, 7, 11, 13, 31, 37, 43] cumulative supports 1 full boxes 182 cpu 0.0
+returned filtered prefix [5, 7, 11, 13, 31, 37, 41] cumulative supports 5 full boxes 1436 cpu 0.0
+returned filtered prefix [5, 7, 11, 13, 31, 37] cumulative supports 5 full boxes 1436 cpu 0.0
+returned filtered prefix [5, 7, 11, 13, 31] cumulative supports 5 full boxes 1436 cpu 0.0
+returned filtered prefix [5, 7, 11, 13, 29, 41, 43] cumulative supports 6 full boxes 1602 cpu 0.0
+returned filtered prefix [5, 7, 11, 13, 29, 41] cumulative supports 6 full boxes 1602 cpu 0.0
+returned filtered prefix [5, 7, 11, 13, 29, 37, 43] cumulative supports 8 full boxes 1851 cpu 0.0
+returned filtered prefix [5, 7, 11, 13, 29, 37, 41] cumulative supports 14 full boxes 3190 cpu 0.004
+returned filtered prefix [5, 7, 11, 13, 29, 37] cumulative supports 14 full boxes 3190 cpu 0.004
+returned filtered prefix [5, 7, 11, 13, 29, 31, 47] cumulative supports 15 full boxes 3336 cpu 0.004
+returned filtered prefix [5, 7, 11, 13, 29, 31, 43] cumulative supports 22 full boxes 4693 cpu 0.004
+returned filtered prefix [5, 7, 11, 13, 29, 31, 41] cumulative supports 40 full boxes 10240 cpu 0.012
+returned filtered prefix [5, 7, 11, 13, 29, 31, 37] cumulative supports 75 full boxes 36609 cpu 0.052
+returned filtered prefix [5, 7, 11, 13, 29, 31] cumulative supports 75 full boxes 36609 cpu 0.052
+returned filtered prefix [5, 7, 11, 13, 29] cumulative supports 75 full boxes 36609 cpu 0.052
+returned filtered prefix [5, 7, 11, 13, 23, 43, 47] cumulative supports 76 full boxes 36685 cpu 0.052
+returned filtered prefix [5, 7, 11, 13, 23, 43] cumulative supports 76 full boxes 36685 cpu 0.052
+returned filtered prefix [5, 7, 11, 13, 23, 41, 47] cumulative supports 78 full boxes 37412 cpu 0.052
+returned filtered prefix [5, 7, 11, 13, 23, 41, 43] cumulative supports 88 full boxes 40286 cpu 0.056
+returned filtered prefix [5, 7, 11, 13, 23, 41] cumulative supports 88 full boxes 40286 cpu 0.056
+returned filtered prefix [5, 7, 11, 13, 23, 37, 47] cumulative supports 92 full boxes 41720 cpu 0.056
+returned filtered prefix [5, 7, 11, 13, 23, 37, 43] cumulative supports 107 full boxes 48669 cpu 0.064
+returned filtered prefix [5, 7, 11, 13, 23, 37, 41] cumulative supports 135 full boxes 71836 cpu 0.092
+returned filtered prefix [5, 7, 11, 13, 23, 37] cumulative supports 135 full boxes 71836 cpu 0.092
+returned filtered prefix [5, 7, 11, 13, 23, 31, 53] cumulative supports 140 full boxes 72790 cpu 0.096
+returned filtered prefix [5, 7, 11, 13, 23, 31, 47] cumulative supports 156 full boxes 81685 cpu 0.104
+returned filtered prefix [5, 7, 11, 13, 23, 31, 43] cumulative supports 192 full boxes 122407 cpu 0.16
+returned filtered prefix [5, 7, 11, 13, 23, 31, 41] cumulative supports 251 full boxes 260904 cpu 0.58
+returned filtered prefix [5, 7, 11, 13, 23, 31, 37] cumulative supports 361 full boxes 499913 cpu 0.964
+returned filtered prefix [5, 7, 11, 13, 23, 31] cumulative supports 361 full boxes 499913 cpu 0.964
+returned filtered prefix [5, 7, 11, 13, 23, 29, 59] cumulative supports 363 full boxes 500007 cpu 0.964
+returned filtered prefix [5, 7, 11, 13, 23, 29, 53] cumulative supports 372 full boxes 501125 cpu 0.964
+returned filtered prefix [5, 7, 11, 13, 23, 29, 47] cumulative supports 395 full boxes 509959 cpu 0.976
+returned filtered prefix [5, 7, 11, 13, 23, 29, 43] cumulative supports 443 full boxes 536765 cpu 1.012
+returned filtered prefix [5, 7, 11, 13, 23, 29, 41] cumulative supports 521 full boxes 626985 cpu 1.176
+returned filtered prefix [5, 7, 11, 13, 23, 29, 37] cumulative supports 673 full boxes 792703 cpu 1.432
+deferred [5, 7, 11, 13, 23, 29, 31] 36
+returned filtered prefix [5, 7, 11, 13, 23, 29, 31] cumulative supports 673 full boxes 792703 cpu 1.432
+returned filtered prefix [5, 7, 11, 13, 23, 29] cumulative supports 673 full boxes 792703 cpu 1.432
+returned filtered prefix [5, 7, 11, 13, 23] cumulative supports 673 full boxes 792703 cpu 1.432
+returned filtered prefix [5, 7, 11, 13, 19, 47, 53] cumulative supports 675 full boxes 793165 cpu 1.432
+returned filtered prefix [5, 7, 11, 13, 19, 47] cumulative supports 675 full boxes 793165 cpu 1.432
+returned filtered prefix [5, 7, 11, 13, 19, 43, 53] cumulative supports 680 full boxes 793847 cpu 1.432
+returned filtered prefix [5, 7, 11, 13, 19, 43, 47] cumulative supports 697 full boxes 799723 cpu 1.44
+returned filtered prefix [5, 7, 11, 13, 19, 43] cumulative supports 697 full boxes 799723 cpu 1.44
+returned filtered prefix [5, 7, 11, 13, 19, 41, 59] cumulative supports 698 full boxes 799843 cpu 1.44
+returned filtered prefix [5, 7, 11, 13, 19, 41, 53] cumulative supports 706 full boxes 800924 cpu 1.44
+returned filtered prefix [5, 7, 11, 13, 19, 41, 47] cumulative supports 727 full boxes 809006 cpu 1.444
+returned filtered prefix [5, 7, 11, 13, 19, 41, 43] cumulative supports 771 full boxes 848360 cpu 1.5
+returned filtered prefix [5, 7, 11, 13, 19, 41] cumulative supports 771 full boxes 848360 cpu 1.5
+returned filtered prefix [5, 7, 11, 13, 19, 37, 61] cumulative supports 772 full boxes 848464 cpu 1.5
+returned filtered prefix [5, 7, 11, 13, 19, 37, 59] cumulative supports 776 full boxes 848684 cpu 1.5
+returned filtered prefix [5, 7, 11, 13, 19, 37, 53] cumulative supports 789 full boxes 850587 cpu 1.5
+returned filtered prefix [5, 7, 11, 13, 19, 37, 47] cumulative supports 822 full boxes 861035 cpu 1.512
+returned filtered prefix [5, 7, 11, 13, 19, 37, 43] cumulative supports 886 full boxes 894205 cpu 1.564
+returned filtered prefix [5, 7, 11, 13, 19, 37, 41] cumulative supports 989 full boxes 949280 cpu 1.644
+returned filtered prefix [5, 7, 11, 13, 19, 37] cumulative supports 989 full boxes 949280 cpu 1.644
+returned filtered prefix [5, 7, 11, 13, 19, 31, 67] cumulative supports 992 full boxes 949992 cpu 1.648
+returned filtered prefix [5, 7, 11, 13, 19, 31, 61] cumulative supports 1001 full boxes 950829 cpu 1.648
+returned filtered prefix [5, 7, 11, 13, 19, 31, 59] cumulative supports 1018 full boxes 954706 cpu 1.652
+returned filtered prefix [5, 7, 11, 13, 19, 31, 53] cumulative supports 1056 full boxes 976130 cpu 1.676
+returned filtered prefix [5, 7, 11, 13, 19, 31, 47] cumulative supports 1133 full boxes 1128807 cpu 1.928
+returned filtered prefix [5, 7, 11, 13, 19, 31, 43] cumulative supports 1275 full boxes 1350312 cpu 2.288
+deferred [5, 7, 11, 13, 19, 31, 41] 35
+returned filtered prefix [5, 7, 11, 13, 19, 31, 41] cumulative supports 1275 full boxes 1350312 cpu 2.288
+deferred [5, 7, 11, 13, 19, 31, 37] 38
+returned filtered prefix [5, 7, 11, 13, 19, 31, 37] cumulative supports 1275 full boxes 1350312 cpu 2.288
+returned filtered prefix [5, 7, 11, 13, 19, 31] cumulative supports 1275 full boxes 1350312 cpu 2.288
+returned filtered prefix [5, 7, 11, 13, 19, 29, 71] cumulative supports 1277 full boxes 1350482 cpu 2.288
+returned filtered prefix [5, 7, 11, 13, 19, 29, 67] cumulative supports 1282 full boxes 1351383 cpu 2.288
+returned filtered prefix [5, 7, 11, 13, 19, 29, 61] cumulative supports 1296 full boxes 1352742 cpu 2.292
+returned filtered prefix [5, 7, 11, 13, 19, 29, 59] cumulative supports 1324 full boxes 1357171 cpu 2.296
+returned filtered prefix [5, 7, 11, 13, 19, 29, 53] cumulative supports 1381 full boxes 1380383 cpu 2.328
+returned filtered prefix [5, 7, 11, 13, 19, 29, 47] cumulative supports 1493 full boxes 1475879 cpu 2.508
+deferred [5, 7, 11, 13, 19, 29, 43] 36
+returned filtered prefix [5, 7, 11, 13, 19, 29, 43] cumulative supports 1493 full boxes 1475879 cpu 2.508
+deferred [5, 7, 11, 13, 19, 29, 41] 38
+returned filtered prefix [5, 7, 11, 13, 19, 29, 41] cumulative supports 1493 full boxes 1475879 cpu 2.508
+deferred [5, 7, 11, 13, 19, 29, 37] 42
+returned filtered prefix [5, 7, 11, 13, 19, 29, 37] cumulative supports 1493 full boxes 1475879 cpu 2.508
+deferred [5, 7, 11, 13, 19, 29, 31] 54
+returned filtered prefix [5, 7, 11, 13, 19, 29, 31] cumulative supports 1493 full boxes 1475879 cpu 2.508
+returned filtered prefix [5, 7, 11, 13, 19, 29] cumulative supports 1493 full boxes 1475879 cpu 2.508
+returned filtered prefix [5, 7, 11, 13, 19, 23, 83] cumulative supports 1498 full boxes 1476392 cpu 2.508
+returned filtered prefix [5, 7, 11, 13, 19, 23, 79] cumulative supports 1511 full boxes 1477639 cpu 2.508
+returned filtered prefix [5, 7, 11, 13, 19, 23, 73] cumulative supports 1539 full boxes 1485052 cpu 2.516
+returned filtered prefix [5, 7, 11, 13, 19, 23, 71] cumulative supports 1582 full boxes 1507432 cpu 2.536
+returned filtered prefix [5, 7, 11, 13, 19, 23, 67] cumulative supports 1649 full boxes 1576099 cpu 2.624
+returned filtered prefix [5, 7, 11, 13, 19, 23, 61] cumulative supports 1763 full boxes 1637194 cpu 2.708
+returned filtered prefix [5, 7, 11, 13, 19, 23, 59] cumulative supports 1925 full boxes 1832070 cpu 3.088
+returned filtered prefix [5, 7, 11, 13, 19, 23, 53] cumulative supports 2209 full boxes 2289562 cpu 3.984
+deferred [5, 7, 11, 13, 19, 23, 47] 49
+returned filtered prefix [5, 7, 11, 13, 19, 23, 47] cumulative supports 2209 full boxes 2289562 cpu 3.984
+deferred [5, 7, 11, 13, 19, 23, 43] 54
+returned filtered prefix [5, 7, 11, 13, 19, 23, 43] cumulative supports 2209 full boxes 2289562 cpu 3.984
+deferred [5, 7, 11, 13, 19, 23, 41] 58
+returned filtered prefix [5, 7, 11, 13, 19, 23, 41] cumulative supports 2209 full boxes 2289562 cpu 3.984
+deferred [5, 7, 11, 13, 19, 23, 37] 69
+returned filtered prefix [5, 7, 11, 13, 19, 23, 37] cumulative supports 2209 full boxes 2289562 cpu 3.984
+deferred [5, 7, 11, 13, 19, 23, 31] 109
+returned filtered prefix [5, 7, 11, 13, 19, 23, 31] cumulative supports 2209 full boxes 2289562 cpu 3.984
+deferred [5, 7, 11, 13, 19, 23, 29] 145
+returned filtered prefix [5, 7, 11, 13, 19, 23, 29] cumulative supports 2209 full boxes 2289562 cpu 3.984
+returned filtered prefix [5, 7, 11, 13, 19, 23] cumulative supports 2209 full boxes 2289562 cpu 3.984
+returned filtered prefix [5, 7, 11, 13, 19] cumulative supports 2209 full boxes 2289562 cpu 3.984
+returned filtered prefix [5, 7, 11, 13, 17, 53, 59] cumulative supports 2211 full boxes 2289843 cpu 3.988
+returned filtered prefix [5, 7, 11, 13, 17, 53] cumulative supports 2211 full boxes 2289843 cpu 3.988
+returned filtered prefix [5, 7, 11, 13, 17, 47, 61] cumulative supports 2212 full boxes 2289943 cpu 3.988
+returned filtered prefix [5, 7, 11, 13, 17, 47, 59] cumulative supports 2218 full boxes 2290899 cpu 3.988
+returned filtered prefix [5, 7, 11, 13, 17, 47, 53] cumulative supports 2233 full boxes 2297727 cpu 3.996
+returned filtered prefix [5, 7, 11, 13, 17, 47] cumulative supports 2233 full boxes 2297727 cpu 3.996
+returned filtered prefix [5, 7, 11, 13, 17, 43, 61] cumulative supports 2237 full boxes 2298179 cpu 3.996
+returned filtered prefix [5, 7, 11, 13, 17, 43, 59] cumulative supports 2246 full boxes 2299669 cpu 4.0
+returned filtered prefix [5, 7, 11, 13, 17, 43, 53] cumulative supports 2268 full boxes 2308281 cpu 4.008
+returned filtered prefix [5, 7, 11, 13, 17, 43, 47] cumulative supports 2318 full boxes 2368888 cpu 4.084
+returned filtered prefix [5, 7, 11, 13, 17, 43] cumulative supports 2318 full boxes 2368888 cpu 4.084
+returned filtered prefix [5, 7, 11, 13, 17, 41, 67] cumulative supports 2319 full boxes 2368968 cpu 4.084
+returned filtered prefix [5, 7, 11, 13, 17, 41, 61] cumulative supports 2325 full boxes 2369364 cpu 4.084
+returned filtered prefix [5, 7, 11, 13, 17, 41, 59] cumulative supports 2338 full boxes 2371768 cpu 4.088
+returned filtered prefix [5, 7, 11, 13, 17, 41, 53] cumulative supports 2367 full boxes 2385493 cpu 4.104
+returned filtered prefix [5, 7, 11, 13, 17, 41, 47] cumulative supports 2428 full boxes 2516455 cpu 4.292
+returned filtered prefix [5, 7, 11, 13, 17, 41, 43] cumulative supports 2541 full boxes 2767933 cpu 4.972
+returned filtered prefix [5, 7, 11, 13, 17, 41] cumulative supports 2541 full boxes 2767933 cpu 4.972
+returned filtered prefix [5, 7, 11, 13, 17, 37, 71] cumulative supports 2542 full boxes 2767979 cpu 4.972
+returned filtered prefix [5, 7, 11, 13, 17, 37, 67] cumulative supports 2546 full boxes 2768396 cpu 4.972
+returned filtered prefix [5, 7, 11, 13, 17, 37, 61] cumulative supports 2557 full boxes 2770186 cpu 4.976
+returned filtered prefix [5, 7, 11, 13, 17, 37, 59] cumulative supports 2579 full boxes 2776716 cpu 4.988
+returned filtered prefix [5, 7, 11, 13, 17, 37, 53] cumulative supports 2626 full boxes 2818933 cpu 5.06
+returned filtered prefix [5, 7, 11, 13, 17, 37, 47] cumulative supports 2721 full boxes 3007902 cpu 5.496
+returned filtered prefix [5, 7, 11, 13, 17, 37, 43] cumulative supports 2891 full boxes 3381560 cpu 6.508
+deferred [5, 7, 11, 13, 17, 37, 41] 36
+returned filtered prefix [5, 7, 11, 13, 17, 37, 41] cumulative supports 2891 full boxes 3381560 cpu 6.508
+returned filtered prefix [5, 7, 11, 13, 17, 37] cumulative supports 2891 full boxes 3381560 cpu 6.508
+returned filtered prefix [5, 7, 11, 13, 17, 31, 73] cumulative supports 2894 full boxes 3382708 cpu 6.508
+returned filtered prefix [5, 7, 11, 13, 17, 31, 71] cumulative supports 2904 full boxes 3388863 cpu 6.516
+returned filtered prefix [5, 7, 11, 13, 17, 31, 67] cumulative supports 2926 full boxes 3398400 cpu 6.533
+returned filtered prefix [5, 7, 11, 13, 17, 31, 61] cumulative supports 2971 full boxes 3407717 cpu 6.544
+returned filtered prefix [5, 7, 11, 13, 17, 31, 59] cumulative supports 3036 full boxes 3464745 cpu 6.648
+returned filtered prefix [5, 7, 11, 13, 17, 31, 53] cumulative supports 3154 full boxes 3756282 cpu 7.384
+returned filtered prefix [5, 7, 11, 13, 17, 31, 47] cumulative supports 3374 full boxes 4705625 cpu 9.656
+deferred [5, 7, 11, 13, 17, 31, 43] 42
+returned filtered prefix [5, 7, 11, 13, 17, 31, 43] cumulative supports 3374 full boxes 4705625 cpu 9.656
+deferred [5, 7, 11, 13, 17, 31, 41] 45
+returned filtered prefix [5, 7, 11, 13, 17, 31, 41] cumulative supports 3374 full boxes 4705625 cpu 9.656
+deferred [5, 7, 11, 13, 17, 31, 37] 51
+returned filtered prefix [5, 7, 11, 13, 17, 31, 37] cumulative supports 3374 full boxes 4705625 cpu 9.656
+returned filtered prefix [5, 7, 11, 13, 17, 31] cumulative supports 3374 full boxes 4705625 cpu 9.656
+returned filtered prefix [5, 7, 11, 13, 17, 29, 79] cumulative supports 3376 full boxes 4705767 cpu 9.656
+returned filtered prefix [5, 7, 11, 13, 17, 29, 73] cumulative supports 3388 full boxes 4708158 cpu 9.656
+returned filtered prefix [5, 7, 11, 13, 17, 29, 71] cumulative supports 3410 full boxes 4715229 cpu 9.668
+returned filtered prefix [5, 7, 11, 13, 17, 29, 67] cumulative supports 3448 full boxes 4725438 cpu 9.68
+returned filtered prefix [5, 7, 11, 13, 17, 29, 61] cumulative supports 3517 full boxes 4747778 cpu 9.708
+returned filtered prefix [5, 7, 11, 13, 17, 29, 59] cumulative supports 3615 full boxes 4823536 cpu 9.824
+returned filtered prefix [5, 7, 11, 13, 17, 29, 53] cumulative supports 3786 full boxes 5060480 cpu 10.256
+deferred [5, 7, 11, 13, 17, 29, 47] 43
+returned filtered prefix [5, 7, 11, 13, 17, 29, 47] cumulative supports 3786 full boxes 5060480 cpu 10.256
+deferred [5, 7, 11, 13, 17, 29, 43] 47
+returned filtered prefix [5, 7, 11, 13, 17, 29, 43] cumulative supports 3786 full boxes 5060480 cpu 10.256
+deferred [5, 7, 11, 13, 17, 29, 41] 50
+returned filtered prefix [5, 7, 11, 13, 17, 29, 41] cumulative supports 3786 full boxes 5060480 cpu 10.256
+deferred [5, 7, 11, 13, 17, 29, 37] 58
+returned filtered prefix [5, 7, 11, 13, 17, 29, 37] cumulative supports 3786 full boxes 5060480 cpu 10.256
+deferred [5, 7, 11, 13, 17, 29, 31] 83
+returned filtered prefix [5, 7, 11, 13, 17, 29, 31] cumulative supports 3786 full boxes 5060480 cpu 10.256
+returned filtered prefix [5, 7, 11, 13, 17, 29] cumulative supports 3786 full boxes 5060480 cpu 10.256
+returned filtered prefix [5, 7, 11, 13, 17, 23, 103] cumulative supports 3789 full boxes 5061080 cpu 10.256
+returned filtered prefix [5, 7, 11, 13, 17, 23, 101] cumulative supports 3795 full boxes 5062434 cpu 10.26
+returned filtered prefix [5, 7, 11, 13, 17, 23, 97] cumulative supports 3807 full boxes 5065974 cpu 10.264
+returned filtered prefix [5, 7, 11, 13, 17, 23, 89] cumulative supports 3837 full boxes 5076622 cpu 10.272
+returned filtered prefix [5, 7, 11, 13, 17, 23, 83] cumulative supports 3891 full boxes 5102543 cpu 10.3
+returned filtered prefix [5, 7, 11, 13, 17, 23, 79] cumulative supports 3974 full boxes 5149593 cpu 10.368
+returned filtered prefix [5, 7, 11, 13, 17, 23, 73] cumulative supports 4108 full boxes 5536564 cpu 11.22
+returned filtered prefix [5, 7, 11, 13, 17, 23, 71] cumulative supports 4291 full boxes 6332938 cpu 13.036
+returned filtered prefix [5, 7, 11, 13, 17, 23, 67] cumulative supports 4560 full boxes 6861389 cpu 14.084
+deferred [5, 7, 11, 13, 17, 23, 61] 53
+returned filtered prefix [5, 7, 11, 13, 17, 23, 61] cumulative supports 4560 full boxes 6861389 cpu 14.084
+deferred [5, 7, 11, 13, 17, 23, 59] 55
+returned filtered prefix [5, 7, 11, 13, 17, 23, 59] cumulative supports 4560 full boxes 6861389 cpu 14.084
+deferred [5, 7, 11, 13, 17, 23, 53] 61
+returned filtered prefix [5, 7, 11, 13, 17, 23, 53] cumulative supports 4560 full boxes 6861389 cpu 14.084
+deferred [5, 7, 11, 13, 17, 23, 47] 72
+returned filtered prefix [5, 7, 11, 13, 17, 23, 47] cumulative supports 4560 full boxes 6861389 cpu 14.084
+deferred [5, 7, 11, 13, 17, 23, 43] 84
+returned filtered prefix [5, 7, 11, 13, 17, 23, 43] cumulative supports 4560 full boxes 6861389 cpu 14.084
+deferred [5, 7, 11, 13, 17, 23, 41] 93
+returned filtered prefix [5, 7, 11, 13, 17, 23, 41] cumulative supports 4560 full boxes 6861389 cpu 14.084
+deferred [5, 7, 11, 13, 17, 23, 37] 125
+returned filtered prefix [5, 7, 11, 13, 17, 23, 37] cumulative supports 4560 full boxes 6861389 cpu 14.084
+deferred [5, 7, 11, 13, 17, 23, 31] 380
+returned filtered prefix [5, 7, 11, 13, 17, 23, 31] cumulative supports 4560 full boxes 6861389 cpu 14.084
+deferred [5, 7, 11, 13, 17, 23, 29] 3009
+returned filtered prefix [5, 7, 11, 13, 17, 23, 29] cumulative supports 4560 full boxes 6861389 cpu 14.084
+returned filtered prefix [5, 7, 11, 13, 17, 23] cumulative supports 4560 full boxes 6861389 cpu 14.084
+returned filtered prefix [5, 7, 11, 13, 17, 19, 149] cumulative supports 4561 full boxes 6861499 cpu 14.084
+returned filtered prefix [5, 7, 11, 13, 17, 19, 139] cumulative supports 4566 full boxes 6862452 cpu 14.088
+returned filtered prefix [5, 7, 11, 13, 17, 19, 137] cumulative supports 4579 full boxes 6867252 cpu 14.092
+returned filtered prefix [5, 7, 11, 13, 17, 19, 131] cumulative supports 4603 full boxes 6875513 cpu 14.104
+returned filtered prefix [5, 7, 11, 13, 17, 19, 127] cumulative supports 4644 full boxes 6888824 cpu 14.12
+returned filtered prefix [5, 7, 11, 13, 17, 19, 113] cumulative supports 4728 full boxes 6921168 cpu 14.164
+returned filtered prefix [5, 7, 11, 13, 17, 19, 109] cumulative supports 4846 full boxes 6987506 cpu 14.292
+returned filtered prefix [5, 7, 11, 13, 17, 19, 107] cumulative supports 5005 full boxes 7166935 cpu 14.58
+returned filtered prefix [5, 7, 11, 13, 17, 19, 103] cumulative supports 5219 full boxes 7385665 cpu 14.952
+returned filtered prefix [5, 7, 11, 13, 17, 19, 101] cumulative supports 5486 full boxes 7720135 cpu 15.604
+returned filtered prefix [5, 7, 11, 13, 17, 19, 97] cumulative supports 5830 full boxes 8246491 cpu 16.632
+returned filtered prefix [5, 7, 11, 13, 17, 19, 89] cumulative supports 6355 full boxes 9221537 cpu 18.675
+deferred [5, 7, 11, 13, 17, 19, 83] 73
+returned filtered prefix [5, 7, 11, 13, 17, 19, 83] cumulative supports 6355 full boxes 9221537 cpu 18.675
+deferred [5, 7, 11, 13, 17, 19, 79] 77
+returned filtered prefix [5, 7, 11, 13, 17, 19, 79] cumulative supports 6355 full boxes 9221537 cpu 18.675
+deferred [5, 7, 11, 13, 17, 19, 73] 83
+returned filtered prefix [5, 7, 11, 13, 17, 19, 73] cumulative supports 6355 full boxes 9221537 cpu 18.675
+deferred [5, 7, 11, 13, 17, 19, 71] 86
+returned filtered prefix [5, 7, 11, 13, 17, 19, 71] cumulative supports 6355 full boxes 9221537 cpu 18.675
+deferred [5, 7, 11, 13, 17, 19, 67] 93
+returned filtered prefix [5, 7, 11, 13, 17, 19, 67] cumulative supports 6355 full boxes 9221537 cpu 18.675
+deferred [5, 7, 11, 13, 17, 19, 61] 108
+returned filtered prefix [5, 7, 11, 13, 17, 19, 61] cumulative supports 6355 full boxes 9221537 cpu 18.675
+deferred [5, 7, 11, 13, 17, 19, 59] 115
+returned filtered prefix [5, 7, 11, 13, 17, 19, 59] cumulative supports 6355 full boxes 9221537 cpu 18.675
+deferred [5, 7, 11, 13, 17, 19, 53] 148
+returned filtered prefix [5, 7, 11, 13, 17, 19, 53] cumulative supports 6355 full boxes 9221537 cpu 18.675
+deferred [5, 7, 11, 13, 17, 19, 47] 232
+returned filtered prefix [5, 7, 11, 13, 17, 19, 47] cumulative supports 6355 full boxes 9221537 cpu 18.675
+deferred [5, 7, 11, 13, 17, 19, 43] 439
+returned filtered prefix [5, 7, 11, 13, 17, 19, 43] cumulative supports 6355 full boxes 9221537 cpu 18.675
+deferred [5, 7, 11, 13, 17, 19, 41] 896
+returned filtered prefix [5, 7, 11, 13, 17, 19, 41] cumulative supports 6355 full boxes 9221537 cpu 18.675
+deferred [5, 7, 11, 13, 17, 19, 37] 533
+returned filtered prefix [5, 7, 11, 13, 17, 19, 37] cumulative supports 6355 full boxes 9221537 cpu 18.675
+deferred [5, 7, 11, 13, 17, 19, 31] 759
+returned filtered prefix [5, 7, 11, 13, 17, 19, 31] cumulative supports 6355 full boxes 9221537 cpu 18.675
+deferred [5, 7, 11, 13, 17, 19, 29] 451
+returned filtered prefix [5, 7, 11, 13, 17, 19, 29] cumulative supports 6355 full boxes 9221537 cpu 18.675
+deferred [5, 7, 11, 13, 17, 19, 23] 28695
+returned filtered prefix [5, 7, 11, 13, 17, 19, 23] cumulative supports 6355 full boxes 9221537 cpu 18.675
+returned filtered prefix [5, 7, 11, 13, 17, 19] cumulative supports 6355 full boxes 9221537 cpu 18.675
+returned filtered prefix [5, 7, 11, 13, 17] cumulative supports 6355 full boxes 9221537 cpu 18.675
+returned filtered prefix [5, 7, 11, 13] cumulative supports 6355 full boxes 9221537 cpu 18.675
+returned filtered prefix [5, 7, 11] cumulative supports 6355 full boxes 9221537 cpu 18.675
+returned filtered prefix [5, 7] cumulative supports 6355 full boxes 9221537 cpu 18.675
+P 5 rank 10 supports 6355 prefix boxes 2341658 q tests 930641 largest q bound tested 108202969125 full boxes 9221537 hits 0, cpu 18.675

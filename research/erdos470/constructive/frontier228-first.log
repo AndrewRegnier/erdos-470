@@ -1,0 +1,24 @@
+complete prefix [5, 7, 13, 19] cumulative supports 3 full boxes 445 cpu 0.0
+complete prefix [5, 7, 13, 17] cumulative supports 252 full boxes 440815 cpu 0.66
+complete prefix [5, 7, 13] cumulative supports 252 full boxes 440815 cpu 0.66
+complete prefix [5, 7, 11, 19] cumulative supports 280 full boxes 455930 cpu 0.676
+Traceback (most recent call last):
+  File "<stdin>", line 27, in <module>
+  File "<stdin>", line 26, in scout
+  File "<string>", line 124, in <module>
+  File "<string>", line 119, in run
+  File "<string>", line 115, in grow
+  File "<string>", line 115, in grow
+  File "<string>", line 115, in grow
+  File "<string>", line 109, in grow
+  File "<string>", line 109, in grow
+  File "<string>", line 109, in grow
+  [Previous line repeated 2 more times]
+  File "<string>", line 96, in grow
+  File "<string>", line 79, in last
+  File "<string>", line 79, in last
+  File "<string>", line 79, in last
+  [Previous line repeated 42 more times]
+  File "<string>", line 71, in last
+  File "<string>", line 25, in prime
+ArithmeticError: 10076572691

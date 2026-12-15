@@ -1,0 +1,6 @@
+5 saturation excludes through 6
+P 5 rank 7 supports 1 prefix boxes 9 q tests 8 largest q bound tested 39 full boxes 86 hits 0, cpu 0.0
+P 5 rank 8 supports 34 prefix boxes 1975 q tests 1251 largest q bound tested 28695 full boxes 14379 hits 0, cpu 0.018
+P 5 rank 9 supports 8540 prefix boxes 2369272 q tests 701819 largest q bound tested 3348712470 full boxes 5071176 hits 0, cpu 11.182
+7 saturation excludes through 14
+P 7 rank 15 supports 43 prefix boxes 3871 q tests 3742 largest q bound tested 299 full boxes 670386 hits 0, cpu 0.663
