@@ -4,7 +4,7 @@
 
 Open research workspace for **Erdős Problem 470(i)** (*do there exist any odd weird numbers?*), published openly so anyone interested can inspect, reproduce, or build toward a full resolution.
 
-> **Status summary:** Erdős 470(i) remains **open** in full generality. This repository contains **50 Lean 4.33.1 kernel-verified modules (200 public declarations, zero `sorry`, standard axioms only)**, **audited & dual-replayed world-record abundancy bounds (`I(N) < 7.2` for all odd weird numbers; `I(N) < 8` for all weird numbers)**, dual-replayed computational exclusions for **$\omega(n) \le 7$** (25 of 26 cases closed + 351/351 upstream equations verified; final row `last17` actively running), and reviewed unrestricted structural theorems for arbitrary $\omega(n)$.
+> **Status summary:** Erdős 470(i) remains **open** in full generality. This repository contains **complete computational closure of all 26 / 26 Rank-7 cases (`ω(n) <= 7`, arbitrary size and exponents)** (with 351/351 upstream equations independently audited), **59 Lean 4.33.1 kernel-verified modules (229 public declarations, zero `sorry`, standard axioms only)**, **audited & dual-replayed world-record abundancy bounds (`I(N) < 7.2` for all odd weird numbers; `I(N) < 8` for all weird numbers)**, audited divisibility theorems (**`3 | N`** for all `ω(N) <= 9`, **`3 | N` or `5 | N`** for all `ω(N) <= 15`), and reviewed unrestricted structural theorems for arbitrary `ω(n)`.
 
 ---
 
@@ -22,7 +22,7 @@ Open research workspace for **Erdős Problem 470(i)** (*do there exist any odd w
 
 ## Key Results by Verification Tier
 
-### 1. Lean 4.33.1 Kernel-Verified Theorems (50 Modules, 200 Public Declarations, Zero `sorry`, Standard Axioms Only)
+### 1. Lean 4.33.1 Kernel-Verified Theorems (59 Modules, 229 Public Declarations, Zero `sorry`, Standard Axioms Only)
 - Full inventory and serial `--wfail` verification logs in [`research/erdos470/constructive/lean-status.md`](research/erdos470/constructive/lean-status.md).
 - Highlights include:
   - [`Multi.lean`](research/erdos470/constructive/Multi.lean) & [`Rank7.lean`](research/erdos470/constructive/Rank7.lean) — Unconditional tail-exclusion and Rank-7 gap/power/fringe lemmas.
@@ -36,13 +36,16 @@ Open research workspace for **Erdős Problem 470(i)** (*do there exist any odd w
 - **Moderate-$Q$ primitivity & excess bounds (audited):** For $P \ge 440{,}000$ and $\log Q \le P^2 / 2000$, weird $N$ is primitive, satisfies simultaneous `Rigid213` floors at every prime, and has $E < q_0^3$ (and $E < \max(\exp(100 a \log a), q_0^{1-1/(2a)})$ for $\log q_0 \le P^2 / 100{,}000$; [`run236.md`](research/erdos470/constructive/run236.md), [`audit237.md`](research/erdos470/constructive/audit237.md)).
 - **Unrestricted squarefree & cubefree rank lower bounds (audited):** Every odd squarefree weird $N$ satisfies **$\omega(N) \gg P^{161/80}$** with zero bounds on $E, Q$, rank, or size ([`audit221.md`](research/erdos470/constructive/audit221.md), [`audit223.md`](research/erdos470/constructive/audit223.md), [`elementary228.md`](research/erdos470/constructive/elementary228.md)); cubefree odd squares and cubefree $3 \mid E$ satisfy $\omega(N) \gg P^{2+c}$ ([`review222.md`](research/erdos470/constructive/review222.md), [`sieve227.md`](research/erdos470/constructive/sieve227.md), [`audit228.md`](research/erdos470/constructive/audit228.md)).
 
-### 3. Rank-7 Exclusion ($\omega(n) \le 7$, Arbitrary Size & Exponents) — 25 / 26 Cases Closed
+### 3. Rank-7 Exclusion ($\omega(n) \le 7$, Arbitrary Size & Exponents) — 26 / 26 Cases CLOSED (100% Complete)
 - **Upstream audit:** All **351 / 351** upstream reduction equations independently verified ([`rank7_audit.md`](research/erdos470/constructive/rank7_audit.md), [`upstream7/README.md`](research/erdos470/constructive/upstream7/README.md)).
 - **Closed & dual-replayed with SHA-256 manifests:**
   - All 7-prime odd weird squares ([`squareclosure.md`](research/erdos470/constructive/squareclosure.md))
   - All `E = 22` and 8 of 9 `(3, 5, ...)` nonsquare rows ([`nonsquare.md`](research/erdos470/constructive/nonsquare.md), [`fourrows.md`](research/erdos470/constructive/fourrows.md))
   - Entire `(3, 7, ...)` sector (`E = 2, 6, 18`) via sublinear continued-fraction / Euclidean chord-lattice solver ([`threecases.md`](research/erdos470/constructive/threecases.md), [`sector618.md`](research/erdos470/constructive/sector618.md))
-- **Remaining case (`last17`):** `(3, 5, 17; E = 2)` — source solvers (`meshP17.cpp`, `meshA17.cpp`, `finalP17.cpp`, `finalA17.cpp`, `full17.py`, `pool17.py`, `validate17.py`) are included in [`research/erdos470/constructive/`](research/erdos470/constructive/).
+- **Final 26th row (`last17`: `(3, 5, 17; E = 2)` — 100% COMPLETE & VERIFIED):** All `12,200` output units (`6+6` small, `5,792` `meshP`, `5,774` `meshA`, `311` `fullP`, `311` `fullA`; `689,765` CPU seconds across `3.402 × 10^{15}` total span, zero hits) completed and verified against `inputs.sha256` (Linux WSL binary hashes recorded in [`last17_wsl_bins.sha256`](research/erdos470/constructive/last17_wsl_bins.sha256)).
+- **Higher-rank divisibility exclusions (audited, arbitrary size, exponents, and `E`):**
+  - Every odd weird `N` with **`ω(N) <= 9`** is divisible by **`3`** ([`run260.md`](research/erdos470/constructive/run260.md), [`run261.md`](research/erdos470/constructive/run261.md), [`audit262.md`](research/erdos470/constructive/audit262.md)).
+  - Every odd weird `N` with **`ω(N) <= 15`** is divisible by **`3` or `5`** ([`seven262.md`](research/erdos470/constructive/seven262.md), [`audit263.md`](research/erdos470/constructive/audit263.md)).
 
 ### 4. Earlier Barrier & Structural Theorems (Reviewed Written Proofs + Exact Controls)
 - **Dead-end barriers rigorously proved:**

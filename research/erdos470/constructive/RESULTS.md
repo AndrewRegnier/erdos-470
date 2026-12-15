@@ -1,6 +1,62 @@
 # Erdős 470(i) research index
 
-Status as of Run 238. The question is whether an odd abundant integer can fail to be a sum of distinct proper divisors. Rank means number of distinct prime factors. See [verification levels](lean-status.md) before using a claim. Earlier pilot notes are inputs only where explicitly cited.
+Status as of Run 274. The question is whether an odd abundant integer can fail to be a sum of distinct proper divisors. Rank means number of distinct prime factors. See [verification levels](lean-status.md) before using a claim. Earlier pilot notes are inputs only where explicitly cited.
+
+## Direct witness search
+
+[Run 274](run274.md) found no low-excess hit in 35,181,119 final exponent tests across four rank-eight prefixes and 45 rank-ten rows. Both closest neighboring samples are paid. These bounded searches close no rows. The note limits single-prime replacements and gives counterexamples to symmetry-only reductions.
+
+[Run 273](run273.md) found no nontrivial odd almost-perfect z² through z≤10²⁶ with 3 or z≤10⁴⁸ without 3. The respective rank lower bounds are 7 and 10. If every exact exponent e has 3 dividing e+1, the rank is at least 244,258,344,856. [Seal readiness](sealcheck273.md) does not certify last17.
+
+[Run 272](run272.md) excludes H=1 through p≤10⁶ for +2 in the p≡1 mod 8, a≡3 mod 16 branch and for E=16,36,64,100 below P. The +4, H≤25, a≥5 range closes through p≤50,000. No mixed-parity +2 witness with 3|N, N≡15 mod 16 and at least four odd exponents through N≤10²² or with core through 10¹².
+
+[Run 271](run271.md) excludes H≡5,13 mod 24 for +4. The Pell-orbit search excludes +2 with H=1 in the p≡1 mod 8, a≡3 mod 16 branch through p≤50,000. For +4 with H≤25, a≥5 and p≤50,000 only ten H=21 rows survive. All 102,153 abundant candidates among 300,000 backward trials had payments. No witness.
+
+[Run 270](run270.md) excludes H=1 for +4 at every exponent by an elementary descent. Only E=4 allows this square constant for 2≤E<p. No witness for E≡2 mod 4, 6≤E<P, through s≤10³⁰ at P=7, 10⁵³ at P=11 and 10⁸⁰ at P≥13 with at most 5, 4 and 5 odd-exponent primes respectively. Larger odd-exponent counts remain open.
+
+[Run 269](run269.md) rules out +4 at a=5, H=1 by coprime factorization. For +4 with H=1, a≥53 and a≡5 mod 48. For E=8u² every prime of (a+1)/2 is 1 mod 4. All multiples of four in 4≤E<P are excluded through s≤10¹⁹, with s≤10⁵³ for multiples of eight. All 89,112 primitive beam candidates had explicit divisor-sum coverage. No witness.
+
+[Run 268](run268.md) excludes E≡4 mod 8 with 4≤E<P through s≤10¹⁹ in N=p^a s², and through s≤10⁸⁰ for E≥12. Excess four requires rank ≥19 in the cubefree case. At rank ten the Euler prime must exceed 1000. The unrestricted rank-ten case remains open. No witness.
+
+[Run 267](run267.md) bounds squarefree excess two below by rank 58 when 3 divides N and 23 otherwise. Both thresholds are sharp for abundance, the conflict graph and exact dyadic matching alone. No completion on 255,904 selected squarefree cores for even E<P. No excess two in the 15 mod 16 search through N≤10²¹ or with the core after deleting the two largest prime groups ≤10¹¹.
+
+[Run 266](run266.md) forces a deficient prime jump for odd weird multiples of 165 with odd 5-adic valuation, and for further specified families. General interleaving has a conditional second-jump bound and an explicit spacing obstruction. The searches found no missing excess 2–63 in either skipped-prime sector within the recorded size and determinant ranges. No unrestricted exclusion.
+
+[Run 265](run265.md) forces a prime jump on every odd weird multiple of 105 with odd 5-adic valuation. On 1155 a moderate first jump forces a restricted excess or a second jump above 1.9w²/D. The first target 2310 requires T>10²² with at least six distinct primes. On the higher-5 branch no E=2 or 14 through N=3·10¹⁹. For N=3z² and E=14 the search reaches z≤10²⁶. No witness.
+
+[Run 264](run264.md) reduces odd weird multiples of 105 to small excess on a covered divisor or a prime jump. For multiples of 1155 all four core exponents are one and E≥2310. The first remaining target has an exact tail equation and prime restrictions. No absolute deficiency bound follows from fixed-radius maximality and primitive abundance alone. Seven deficient multiples above 1155 through 10^21 have D≤100. No witness.
+
+[Run 263](run263.md) found no witness. At least prime 5 and rank ten, 161/206 rows are excluded. On the [45 remaining rows](join263.log) a divisibility-minimal witness needs missing excess below 58. At least prime 7 and rank 16, 327/447 rows are excluded. The [independent rank-15 review](audit263.md) passed. The new exclusions await review.
+
+[Run 262](run262.md) excludes least prime ≥7 through rank 15. At rank ten a weird integer coprime to 3 must start with 5,7,11, with [76 prefixes open](join262.log). At least prime 7 and rank 16, 56 of 447 starting rows were excluded. No witness. The [Run 261 review](audit262.md) passed. The new results await independent review.
+
+[Run 261](run261.md) extends the computer-assisted exclusion away from 3 through rank nine, without size, exponent or excess caps. [Written review](audit261.md) covers rank eight. The new rank-nine passes share code. At arbitrary rank the stated prime insertion condition forces excess below 58 on 98 specified radicals. No witness in the least-prime-3 samples. That sector remains open.
+
+[Run 260](run260.md) excludes every odd weird number of rank at most eight coprime to 3 by a computer-assisted argument with two implementations of the finite checks. The least-prime-3 sector remains open. The separate selected rank-eight and rank-nine search found no excess from 2 through 199 and paid all 178,107 sampled larger excesses.
+
+[Run 259](run259.md) found no witness in the tested gaps σ(g)<E<P(M) for g=3,15,315. With P(M)≥101 the weighted prime-support calculation requires M>10⁴⁶⁷ for g=3 and M>10⁹⁵ for g=15. For cubefree 2σ(z²)=3(z²+1), the [explicit infinite bound](tail259.md) is 1.170833 including the earlier finite estimate, above log(3/2). The cubefree case remains open.
+
+[Run 258](run258.md) found no witness with excess 2g in the tested g=3,5,7,15 families. For 2σ(M)=3(M+1), least prime ≥7, the size exclusions reach M≤10²⁰ and square M≤10⁴⁸. If M is a square with every exponent plus one a power of a common prime, that prime must be 3 and over 1.56·10¹⁵ distinct prime factors are required. This includes cubefree squares. The general square and nonsquare cases remain open.
+
+[Run 257](run257.md) found no missing odd E from 5 through 31 for 3|z and z≤10²³, or missing +5 through z≤10³¹. At +5 with 3|z and 5∤z the unrestricted rank floor is 8, increasing to 13 if every exponent plus one has a factor 3 or 5. No common prime-power index family survives at any rank. Unrestricted mixed exponents remain open.
+
+[Run 256](run256.md) found no odd 3≤E<P for N=z² through z=10⁴⁴. For E=3 the [rank search](rank10-256.log) excludes ω(z)≤10 without size or exponent caps. The written argument excludes cubefree +3 at all ranks. When every exponent plus one has a factor 3 or 5, the [support calculation](labels256.log) requires at least 640 primes. Arbitrary mixed indices remain open.
+
+[Run 255](run255.md) found exactly eight odd m in (10⁶,10¹⁸] with deficiency 1–50. All admit a divisor-sum proof excluding every fresh mp and mpq as weird. For +2 the new three-power calculation combined with Run 254 excludes N≡7 mod 16 through s=100000. For −2 only m=3 survives through s=10⁸ with at most two odd-exponent primes, or s=100000 with at most three. No unrestricted rank claim at fixed s.
+
+[Run 254](run254.md) found zero odd low-interval candidates over 428,209,970 distinct selected (m,p) pairs. The smallest E below p was 30, paid both by 25+5 and by 7+23. [Two](mixed-254.log) [implementations](mixedreplay-254.log) exclude E=2 for N≡3 mod 8 through s=10⁸ and for N≡7 mod 8 through the same bound with at most two odd-exponent primes. Here s² contains all full even-exponent powers.
+
+[Run 253](run253.md) found no witness among 402,480 two-prime closings above 10²¹. All 60 excesses in the central base gap were paid using p-scaled divisors. A [second implementation](replay253.log) confirmed that no fresh prime q>p yields weird mpq for the 130,144 selected (m,p) pairs. The search is finite in m,p.
+
+[Run 252](run252.md) found no witness in two overlapping curve searches or 117,298 two-closer rows. For E=2 and a=3 every H>1 gives positive rational rank by an explicit section, so the rank-zero argument cannot extend. Integrality and the actual divisor sum remain unresolved.
+
+[Run 251](run251.md) found no automatic witness in 4,430,158 deficient rows for ranks 8–12 or in paired swap searches at ranks 10–30. All reported extrema have [explicit divisor payments](pay251.log). The written Form 1 exclusion covers a=3 and H=1 only. Both repeated odd powers survive the scalar Form 2 tests with a synthetic divisor sum.
+
+[Run 250](run250.md) found no odd N≡1 mod 4 satisfying σ(N)=2N+2 with s≤10⁸, where s² is the product of all full even-exponent prime powers. [Primary](wide-250.log) and [replay](replay-250.log) use the same mathematical reduction with no external cap on the odd-exponent primes or exponents. This finite result does not cover N≡3 mod 4. The separate small-deficiency search found no missing closing target.
+
+[Run 249](run249.md) found no witness. The wide-gap search tested 388,656 bases and found no integer closing prime candidate. In the separate control all 8,546 probable-prime endings were representable. The simultaneous CRT search made 12,971,697 evaluations for targets 2, 4 and 6. Six abundant coprime reverse matches all failed at 11². A written construction explains why matching finitely many specified blocks in these examples can give false positives arbitrarily close to abundance.
+
+[Run 248](run248.md) found no witness. The special-block search evaluated 103,713,138 candidates for σ(N)=2N+2. Two abundant coprime inputs passed the reverse test at the special primes and both failed at 5². The closest absolute excess in the separate crossing search was 6=1+5. [Explicit representations](verify248.log) rule out the listed near-misses. These finite searches do not decide the general equation.
 
 ## Audited abundancy bounds
 
@@ -111,10 +167,36 @@ None. No odd weird witness or proof of nonexistence is known here.
 | [Desert excess](desert237.md) | [Reviewed](audit238.md) for odd N. Both specified Run 236 families are eventually semiperfect. No effective threshold follows. |
 | [Run 238 pooling](Pool238.lean) | Lean verifies deletion and recovery with used mass K+rJ and payment rB+2L≤K+1. The [milestone build](lean238.log) verifies 200 public statements in 50 modules. |
 | [Layer stress test](probe238.log) | One [WSL implementation](probe238.py) found 76 even primitive examples with σ(w)<E<q. No odd example follows. |
+| [Run 238](run238.md) | [Independent review](audit239.md) passed the single-prime tests, qG>σ(w)−2B+1, D<kG for k≥2, and the exact two-prime empty-interval escape at the longest qualifying prefix. |
+| [Run 239 single prime](Tail239.lean) | Lean verifies the exponent-one restriction and E<B for D≥2, including the odd nonsquare corollary, under explicit size, primitivity and window hypotheses. [Build log](lean239.log). |
+| [Synthetic test](probe239.log) | [One implementation](probe239.py) gives three prescribed-index models near D=2G. They are not actual divisor-sum examples. |
+| [Run 239](run239.md) | [Audit 240](audit240.md) passed after correcting the earlier divisor used for pure powers and clarifying the gap quantifier. The several-group bound, two-prime cutoff and bounded-exponent rank result survive. |
+| [Run 240 arithmetic](Receiver240.lean) | Lean proves the ±1 mod 8 restriction on all divisors of 2z²−1, the exclusion of 3, geometric block divisibility and exclusion, and p≡5 or 23 mod 24 for p>3 occurring exactly twice in an odd almost-perfect number. [Build log](lean240.log). |
+| [Run 240](run240.md) | [Audit 241](audit241.md) passed all three rank-free square estimates with a one-sided wording clarification. At fixed exponent cap A, large-P odd squares have absolute signed excess >P^c(A). For fixed signed excess, powers with a factor of e+1 through (log P)^(1/2−ε) contribute o(1) log-index. |
+| [Run 241 arithmetic](Core241.lean) | Lean verifies the square identity, nonzero residue under nondivisibility, and geometric-block exclusion for signed F and N=Lz². [Build log](lean241.log). |
+| [Character test](probe241.log) | One [WSL search](probe241.py) found abundant examples in square classes −3 and −7. They demonstrate the local sieve exception only. |
+| [Run 241](run241.md) | [Audit 242](audit242.md) passed the arbitrary-F tail estimate, q₀ cutoff with character exceptions and P<exp(exp(120)) for cubefree odd almost-perfect squares. The Run 236 primitivity and excess application assumes weirdness. |
+| [Run 242 parity](Parity242.lean) | Lean excludes odd square classes for 2LF when L is odd and F=4^b u with u odd. It proves odd σ for odd squares and the linear factor exclusion. [Build log](lean242.log). |
+| [Deficiency-two probe](probe242.log) | One [WSL script](probe242.py) found three formal layer examples above the proposed excess cutoff. The prescribed divisor sum differs from the actual one. |
+| [Run 242](run242.md) | [Audit 243](audit243.md) passed the parity-based q₀ consequences at fixed exponent cap, the nonsquare D≥4 cutoff and seven D=2 pairs. |
+| [Run 243 formal core](Square243.lean) | Lean excludes a single prime group under the terminal size and window assumptions when N is a square or the exponent is even. It also verifies odd deficiency for odd squares. [Build log](lean243.log). |
+| [Two-prime stress test](probe243.log) | [One WSL implementation](probe243.py) realizes all seven D=2 pairs with prescribed σ(w) and strict deletion tests. No actual odd witness follows. |
+| [Run 243](run243.md) | [Audit 244](audit244.md) passed the two-group square restrictions and the D=2 exponent-three spread bound. At D≥5 both terminal exponents equal two. |
+| [Run 244 finite theorem](Abundant244.lean) | Lean proves abundance of wq⁴r³ and the exponent-two alternative from saturation and explicit size and freshness hypotheses. [Build log](lean244.log). |
+| [Squared-tail test](probe244.log) | [One WSL search](probe244.cpp) found six formal examples in the gap below Pq². They use prescribed base sums and violate the terminal radius bound. |
+| [Run 244](run244.md) | [Audit 245](audit245.md) passed the averaged sieve estimate, the CRT density obstruction for odd prime labels and the squared-tail gap constraints D<P and r/q<√P. The model obstruction concerns the method only. |
+| [Unequal powers](Unequal245.lean) | Lean proves growth and exclusion for q-exponent ≥4 with explicit coverage, gap, width, mass and digit hypotheses. [Build log](lean245.log). |
+| [Run 245](run245.md) | [Audit 246](audit246.md) passed the [maximal covered divisor](squarefree245.md) and [square stability](squares245.md) arguments. With no rank or Q cap, log(N/E) ≫ P^(161/80) log P for odd exponents and ≫ P^(2+c) log P for exponents 2 mod 6. |
+| Arbitrary exponents and squares | The same audit passed log(N/E) ≥ (1−o(1))P² in general, and ≥ (2+η)P² for odd weird squares, which also have log E ≥ (2+η)P² when nonprimitive. The constants c,η are positive and absolute. |
+| [Full-power survival](Survive246.lean) | Lean proves that E p^j < N for p^j exactly dividing N forces p^j to divide every nondeficient divisor. [Build log](lean246.log). |
+| [Run 246](run246.md) | [Audit 247](audit247.md) passed primitivity, simultaneous floors and E<Q³ for log Q≤κT with sufficiently small κ, T=P^(161/80) log P for odd exponents or P^(2+c) log P for exponents 2 mod 6. In the first row violating the first-crossing power bound forces log ω(N)>P^1.000001. |
+| [Selected divisor](run246.md) | With no Q cap, for primitive N the second maximizer w, when proper, has D(w)<10000G and E/N<10000G/w for its actual gap G. This is asymptotic and specific to that choice. |
+| [Saturation](Saturate247.lean) | Lean proves the integer margin, cofactor test, deletion and floors under explicit inequalities. [Build log](lean247.log). |
 
 ## Unreviewed candidate
 
-* [Run 238](run238.md) derives qG>σ(w)−2B+1 at the longest terminal prefix of a primitive weird input. A single remaining prime has exponent one, with exact missing-sum tests. For k≥2 distinct remaining primes it derives D(w)<kG, including repeated powers and E<B. Here G is the largest successive proper-sum difference. The two-prime empty interval requires D=1.
+* [Run 247](run247.md) shows that in the odd-exponent Run 246 range a violation of E<q₀^(1−1/(2 log P)) requires log E≥(exp(−3)−o(1))P². The primitive squarefree construction with dense tail primes misses a test target. Its actual excess is untested.
+* The same note bounds crowding of omitted primes near σ(w)/G. Either D(w)<33G and E/N<33G/w, or the omitted primes below w^1.5 contribute at most 3003 copies, counted with multiplicity.
 
 * The [individual valuation estimate](run226.md) is a written corollary.
 

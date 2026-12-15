@@ -1,0 +1,8 @@
+# Desktop WSL Ubuntu Linux binaries used for last17 meshP, meshA, fullP, fullA execution
+# Recorded 2026-12-15 upon 100% completion (meshP=5792/5792, meshA=5774/5774, fullP=311/311, fullA=311/311)
+0bef7711cce3c78721d0cda83fd013c9c5e2d56b1e15b922a633ef449b098fbd  dualsieve
+7ac03dd510b9f0d7f634fa0f39cc77ba01a10bc0aa1961d6930f2391551fb964  farfinalA17
+c3082589ede15b38c25ef083dbfbf68c8b6959c745d45d9f22c60b7c4f6e2f79  farfinalP17
+13b20ff0bbf2f63969ae47ee30e369278e991d203cc81204722d54398d4fce64  meshA17
+2f7c2f9f2c9d3cdd7b3a1e65ec7afb39b1b336fc8a97a2bd7f9a52ff990fda6d  meshP17
+8c53ee2e94a8423b8aa1f73968a238284bd70b3f8ae8e05c2820161bf7d6a3b7  sieve36
