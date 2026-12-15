@@ -1,6 +1,12 @@
 # Erdős 470(i) research index
 
-Status as of Run 235. The question is whether an odd abundant integer can fail to be a sum of distinct proper divisors. Rank means number of distinct prime factors. See [verification levels](lean-status.md) before using a claim. Earlier pilot notes are inputs only where explicitly cited.
+Status as of Run 238. The question is whether an odd abundant integer can fail to be a sum of distinct proper divisors. Rank means number of distinct prime factors. See [verification levels](lean-status.md) before using a claim. Earlier pilot notes are inputs only where explicitly cited.
+
+## Audited abundancy bounds
+
+**Every odd weird number satisfies σ(N)/N < 7.2. Every weird number satisfies σ(N)/N < 8.**
+
+The [written proof](eight234.md) passed [independent review](eightaudit235.md). Both support computations have two implementations. See the [odd replay](replay233.md) and [even replay](replay235.log). These bounds use finite computation outside Lean.
 
 ## Complete resolution
 
@@ -95,10 +101,20 @@ None. No odd weird witness or proof of nonexistence is known here.
 | [Ordered violations](run233.md) | At P≥440000 and log Q≤P²/100000 minimal weighted gap violations are nested across weights 2≤h<P. For squarefree N they require consecutive support primes T,q with T>P²/2 and q>T². [Unique233](Unique233.lean) verifies the finite Run 232 deletion comparison. |
 | [Run 234](run234.md) | At P≥440000 and log Q≤P²/100000, every proper divisor W of a weird N obeys (P−1)G*(W)≤D(W), for arbitrary exponents. For I(W)>2−2/P² the ratio G*/D is below exp(−.089P²). The [chain audit](chainaudit234.md) and [gap audit](audit235.md) passed. [Chain234](Chain234.lean) verifies the finite comparisons. |
 | [Abundancy](eight234.md) | Written refinement plus the previous odd certificate gives I(N)<7.2 odd. A [new even search](even234.py) gives I(N)<8 for all weird numbers with the refinement. The [Run 235 audit](eightaudit235.md) passed, with [independent even replay](replay235.log). The [Run 233 coupling audit](audit234.md) passed. With the previous constants and no new search, [weaker deductions](bound234.md) give <8 odd and <12 overall. |
-| [Run 235](run235.md) | For weird N with P≥440000 and log Q≤P²/100000, every divisor m with I(m)≥2−2/log P has a window with radius B<Q³. Every such window propagates through arbitrary prime insertions to N, forcing E<B. The new proof awaits review. |
-| [Excess estimate](excess235.md) | Under the same assumptions, for a=log P, E<max(exp(100a log a),Q^(1−1/(2a))). For P≥exp(110) the power bound holds throughout this range. Written argument pending review. |
+| [Run 235](run235.md) | For weird N with P≥440000 and log Q≤P²/100000, every divisor m with I(m)≥2−2/log P has a window with radius B<Q³. Every such window propagates through arbitrary prime insertions to N, forcing E<B. The [Run 236 audit](audit236.md) passed. |
+| [Excess estimate](excess235.md) | Under the same assumptions, for a=log P, E<max(exp(100a log a),Q^(1−1/(2a))). For P≥exp(110) the power bound holds throughout this range. The [Run 236 audit](audit236.md) passed. |
+| [Run 236](run236.md) | For P≥440000 the new written argument extends primitivity and persistence to log Q≤P²/2000, giving E<q₀³ at the first full-power prefix reaching 2−2/log P. If log q₀≤P²/100000 the Run 235 maximum bound uses q₀ in place of Q. A qualifying prefix at the old cutoff guarantees continuation through exp(.027P²). The [Run 237 audit](audit237.md) passed. |
+| [Early prime bands](bands236.md) | Explicit supply and size conditions give E<P³ or E<P². [Primitive abundant examples](early236.md) show why support and primitivity alone cannot force a polynomial starting radius. The [Run 237 audit](audit237.md) passed. |
+| [Run 237 finite propagation](Route237.lean) | Lean verifies constant-radius propagation through arbitrary groups of fresh odd primes and their full powers given a starting window, index ≥3/2 and a payment at each group. [Build log](lean237.log). |
+| [Desert computation](desert237.log) | One [serial WSL implementation](desert237.py) checked all 1,035 consecutive-tail first crossings with odd primes P<s≤211. None had E<s or E<Q. No exclusion for irregular supports follows. |
+| [Run 237](run237.md) | The [independent audit](audit238.md) passed the unrestricted covered-prefix dichotomy for P≥440000. Either w=N with E<B or the next prime exceeds w/(2B) and −B<D(w)<60w^.668. This uses a terminal prefix, which may follow earlier failures. The 4kB estimate assumes a failed insertion. |
+| [Desert excess](desert237.md) | [Reviewed](audit238.md) for odd N. Both specified Run 236 families are eventually semiperfect. No effective threshold follows. |
+| [Run 238 pooling](Pool238.lean) | Lean verifies deletion and recovery with used mass K+rJ and payment rB+2L≤K+1. The [milestone build](lean238.log) verifies 200 public statements in 50 modules. |
+| [Layer stress test](probe238.log) | One [WSL implementation](probe238.py) found 76 even primitive examples with σ(w)<E<q. No odd example follows. |
 
 ## Unreviewed candidate
+
+* [Run 238](run238.md) derives qG>σ(w)−2B+1 at the longest terminal prefix of a primitive weird input. A single remaining prime has exponent one, with exact missing-sum tests. For k≥2 distinct remaining primes it derives D(w)<kG, including repeated powers and E<B. Here G is the largest successive proper-sum difference. The two-prime empty interval requires D=1.
 
 * The [individual valuation estimate](run226.md) is a written corollary.
 

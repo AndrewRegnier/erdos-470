@@ -2,9 +2,29 @@
 
 The [result index](RESULTS.md) records mathematical scope. This register records how the evidence was checked. A digest identifies files and does not certify the mathematics.
 
+## Run 238 evidence
+
+| Verification level | Scope |
+|---|---|
+| Lean kernel | [Pool238](Pool238.lean) verifies sublist trimming, the gap after deletion and scaled pooling. The [driver](check238.sh) ran serially with RUN238_REUSE=1 on desktop WSL. The [log](lean238.log) records 50 modules and 200 public statements with Lean 4.33.1, warnings fatal and standard axioms. [Sources](sources238.tar.gz) and [manifest](run238.sha256). |
+| Independently reviewed writing | [Audit 238](audit238.md) passed [Run 237](run237.md) and [desert excess](desert237.md) with the odd-input and failed-payment scope clarifications. |
+| Computer-assisted | The [probe](probe238.py) and [log](probe238.log) test the empty interval for even bases only, with one implementation. |
+| Pending written review | [Run 238](run238.md) covers single primes, prime powers, the two-group insertion argument and the exact empty-interval test. These results are outside the Lean milestone. |
+
+## Run 237 evidence
+
+| Verification level | Scope |
+|---|---|
+| Lean kernel | [Route237](Route237.lean) proves persistence and exclusion under the stated fresh-prime payments, including all repeated copies. The [driver](check237.sh) used RUN237_REUSE=1 on desktop WSL. The [log](lean237.log) records 49 modules and 197 public statements, Lean 4.33.1, warnings fatal and standard axioms. [Local sources](sources237.tar.gz) and [manifest](run237.sha256). |
+| Independently reviewed writing | The [audit](audit237.md) passed the Run 236 range, prefix, prime-band and desert arguments. |
+| Computer-assisted | The [desert probe](desert237.py) and [output](desert237.log) cover only the 1,035 specified consecutive-tail crossings, with one implementation. |
+| Pending written review | The [arbitrary-Q descent and recovery](run237.md) and [desert deductions](desert237.md) subsequently passed [review](audit238.md). The latter use the Run 221 edge bounds and, for the second family, Siegel–Walfisz. |
+
 ## Lean kernel checks
 
-* [Run 235 driver](check235.sh) and [serial WSL log](lean235.log) passed 47 modules and 193 statements on Lean 4.33.1 with prebuilt dependencies, warnings fatal and standard axioms. The WSL run retained its build directory. [Last235](Last235.lean) proves last-digit coverage from early payments and complementary mass, spacing from central coverage, and a finite width comparison. The [Run 234 gap audit](audit235.md) and [abundancy audit](eightaudit235.md) passed. The odd bound 7.2 uses the [dual odd certificate](replay233.md). The general bound 8 also uses the [independent even replay](replay235.py) with [14,975 nodes](replay235.log). Lean does not verify the numerical bounds or search. The [new propagation](run235.md) and [excess estimate](excess235.md) await independent written review. [Local build inputs](sources235.tar.gz) and [manifest](run235.sha256).
+* [Run 236 driver](check236.sh) and [serial WSL log](lean236.log) passed 48 modules and 194 statements on Lean 4.33.1 with warnings fatal and standard axioms. The WSL run reused the Run 235 build directory and compiled [Persist236.insertCopy](Persist236.lean) from source. This proves the finite repeated-prime window step from stated width and window hypotheses. The [Run 235 audit](audit236.md) passed. The [extended range and prefix estimates](run236.md), [early-band tests](bands236.md) and [support examples](early236.md) passed [Run 237 review](audit237.md). [Local build inputs](sources236.tar.gz) and [manifest](run236.sha256).
+
+* [Run 235 driver](check235.sh) and [serial WSL log](lean235.log) passed 47 modules and 193 statements on Lean 4.33.1 with prebuilt dependencies, warnings fatal and standard axioms. The WSL run retained its build directory. [Last235](Last235.lean) proves last-digit coverage from early payments and complementary mass, spacing from central coverage, and a finite width comparison. The [Run 234 gap audit](audit235.md) and [abundancy audit](eightaudit235.md) passed. The odd bound 7.2 uses the [dual odd certificate](replay233.md). The general bound 8 also uses the [independent even replay](replay235.py) with [14,975 nodes](replay235.log). Lean does not verify the numerical bounds or search. The [propagation](run235.md) and [excess estimate](excess235.md) passed [Run 236 review](audit236.md). [Local build inputs](sources235.tar.gz) and [manifest](run235.sha256).
 
 * [Run 234 driver](check234.sh) and [serial WSL log](lean234.log) passed 46 modules and 190 statements on Lean 4.33.1, warnings fatal and standard axioms. [Chain234](Chain234.lean) proves the finite cost cutoff, nesting and exclusion inequalities from stated numerical inputs. The [coupling audit](audit234.md) and [chain audit](chainaudit234.md) passed Run 233. The [gap exclusion](run234.md) and [smaller block proof](eight234.md) passed independent review in Run 235. The 7.2 odd bound uses the earlier dual support certificate. The all-weird bound 8 additionally uses the [even search](even234.py) with [15,029 nodes](even234.log) and [second implementation](replay235.py). Neither numerical bound is Lean-certified. [Local build inputs](sources234.tar.gz) and [manifest](run234.sha256).
 

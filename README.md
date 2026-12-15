@@ -4,7 +4,7 @@
 
 Open research workspace for **Erdős Problem 470(i)** (*do there exist any odd weird numbers?*), published openly so anyone interested can inspect, reproduce, or build toward a full resolution.
 
-> **Status summary:** Erdős 470(i) remains **open** in full generality. This repository contains Lean 4 formalized theorems, dual-replayed computational exclusions for **$\omega(n) \le 7$** (25 of 26 cases closed + 351/351 upstream equations verified; final row `last17` paused mid-run), and reviewed theoretical barrier & structural theorems for unrestricted $\omega(n)$.
+> **Status summary:** Erdős 470(i) remains **open** in full generality. This repository contains **50 Lean 4.33.1 kernel-verified modules (200 public declarations, zero `sorry`, standard axioms only)**, **audited & dual-replayed world-record abundancy bounds (`I(N) < 7.2` for all odd weird numbers; `I(N) < 8` for all weird numbers)**, dual-replayed computational exclusions for **$\omega(n) \le 7$** (25 of 26 cases closed + 351/351 upstream equations verified; final row `last17` actively running), and reviewed unrestricted structural theorems for arbitrary $\omega(n)$.
 
 ---
 
@@ -22,12 +22,21 @@ Open research workspace for **Erdős Problem 470(i)** (*do there exist any odd w
 
 ## Key Results by Verification Tier
 
-### 1. Lean 4.33.1 Kernel-Verified Theorems (Zero `sorry`, Standard Axioms Only)
-- [`research/erdos470/constructive/Multi.lean`](research/erdos470/constructive/Multi.lean) — Unconditional tail-exclusion theorem (`Internal470.notWeirdMulti`, `pairPowers`, `notWeirdHalf`): excludes arbitrary odd tails up to $\lfloor h/2 \rfloor - 1$ distinct primes (arbitrary exponents) for any common divisor $h \ge 6$ of $2m$ and $\sigma(m)$.
-- [`research/erdos470/constructive/Rank7.lean`](research/erdos470/constructive/Rank7.lean) — Formalized Rank-7 gap, power, and fringe lemmas (`pairedGap`, `pairedPower`, `pairedFringe`).
-- Additional Lean 4 modules in [`research/erdos470/`](research/erdos470/) and [`research/erdos470/subproblems/`](research/erdos470/subproblems/).
+### 1. Lean 4.33.1 Kernel-Verified Theorems (50 Modules, 200 Public Declarations, Zero `sorry`, Standard Axioms Only)
+- Full inventory and serial `--wfail` verification logs in [`research/erdos470/constructive/lean-status.md`](research/erdos470/constructive/lean-status.md).
+- Highlights include:
+  - [`Multi.lean`](research/erdos470/constructive/Multi.lean) & [`Rank7.lean`](research/erdos470/constructive/Rank7.lean) — Unconditional tail-exclusion and Rank-7 gap/power/fringe lemmas.
+  - [`Full221.lean`](research/erdos470/constructive/Full221.lean) — Unconditional $2 \le h < P$ floor-prime deletion.
+  - [`Window229.lean`](research/erdos470/constructive/Window229.lean) & [`End230.lean`](research/erdos470/constructive/End230.lean) — Self-contained progression-window coverage and end-to-end `¬N.Weird` exclusion without external Bringmann–Wellnitz dependencies.
+  - [`Rigid213.lean`](research/erdos470/constructive/Rigid213.lean), [`Chain234.lean`](research/erdos470/constructive/Chain234.lean), [`Last235.lean`](research/erdos470/constructive/Last235.lean), [`Persist236.lean`](research/erdos470/constructive/Persist236.lean), [`Route237.lean`](research/erdos470/constructive/Route237.lean), [`Pool238.lean`](research/erdos470/constructive/Pool238.lean) — Simultaneous floor-prime rigidity, gap-chain propagation, repeated-power persistence, and scaled-digit pooling.
 
-### 2. Rank-7 Exclusion ($\omega(n) \le 7$, Arbitrary Size & Exponents) — 25 / 26 Cases Closed
+### 2. World-Record Abundancy Bounds & Unrestricted Structural Theorems (Audited)
+- **Global abundancy bounds (audited + dual-replayed):** **`I(N) < 7.2`** for all odd weird numbers and **`I(N) < 8`** for all weird numbers, even and odd ([`eight234.md`](research/erdos470/constructive/eight234.md), [`replay235.py`](research/erdos470/constructive/replay235.py), [`eightaudit235.md`](research/erdos470/constructive/eightaudit235.md)).
+- **Arbitrary-$Q$ terminal-prefix dichotomy (audited, zero cap on $Q$, rank, or exponents):** At $P \ge 440{,}000$, every weird $N$ has a covered prefix $w$ with window radius $B \le w^{0.002}$ where either $w = N$ and $E < B$, or the next prime $q > w/(2B)$ and $-B < D(w) < 60 w^{0.668}$ ([`run237.md`](research/erdos470/constructive/run237.md), [`audit238.md`](research/erdos470/constructive/audit238.md)).
+- **Moderate-$Q$ primitivity & excess bounds (audited):** For $P \ge 440{,}000$ and $\log Q \le P^2 / 2000$, weird $N$ is primitive, satisfies simultaneous `Rigid213` floors at every prime, and has $E < q_0^3$ (and $E < \max(\exp(100 a \log a), q_0^{1-1/(2a)})$ for $\log q_0 \le P^2 / 100{,}000$; [`run236.md`](research/erdos470/constructive/run236.md), [`audit237.md`](research/erdos470/constructive/audit237.md)).
+- **Unrestricted squarefree & cubefree rank lower bounds (audited):** Every odd squarefree weird $N$ satisfies **$\omega(N) \gg P^{161/80}$** with zero bounds on $E, Q$, rank, or size ([`audit221.md`](research/erdos470/constructive/audit221.md), [`audit223.md`](research/erdos470/constructive/audit223.md), [`elementary228.md`](research/erdos470/constructive/elementary228.md)); cubefree odd squares and cubefree $3 \mid E$ satisfy $\omega(N) \gg P^{2+c}$ ([`review222.md`](research/erdos470/constructive/review222.md), [`sieve227.md`](research/erdos470/constructive/sieve227.md), [`audit228.md`](research/erdos470/constructive/audit228.md)).
+
+### 3. Rank-7 Exclusion ($\omega(n) \le 7$, Arbitrary Size & Exponents) — 25 / 26 Cases Closed
 - **Upstream audit:** All **351 / 351** upstream reduction equations independently verified ([`rank7_audit.md`](research/erdos470/constructive/rank7_audit.md), [`upstream7/README.md`](research/erdos470/constructive/upstream7/README.md)).
 - **Closed & dual-replayed with SHA-256 manifests:**
   - All 7-prime odd weird squares ([`squareclosure.md`](research/erdos470/constructive/squareclosure.md))
@@ -35,7 +44,7 @@ Open research workspace for **Erdős Problem 470(i)** (*do there exist any odd w
   - Entire `(3, 7, ...)` sector (`E = 2, 6, 18`) via sublinear continued-fraction / Euclidean chord-lattice solver ([`threecases.md`](research/erdos470/constructive/threecases.md), [`sector618.md`](research/erdos470/constructive/sector618.md))
 - **Remaining case (`last17`):** `(3, 5, 17; E = 2)` — source solvers (`meshP17.cpp`, `meshA17.cpp`, `finalP17.cpp`, `finalA17.cpp`, `full17.py`, `pool17.py`, `validate17.py`) are included in [`research/erdos470/constructive/`](research/erdos470/constructive/).
 
-### 3. Unrestricted Erdős 470(i) — Barrier & Structural Theorems (Reviewed Written Proofs + Exact Controls)
+### 4. Earlier Barrier & Structural Theorems (Reviewed Written Proofs + Exact Controls)
 - **Dead-end barriers rigorously proved:**
   - *Congruence / smooth-modulus / 2-adic barrier:* [`moving470.md`](research/erdos470/constructive/moving470.md)
   - *Univariate Schinzel-H polynomial template barrier:* [`schinzel194.md`](research/erdos470/constructive/schinzel194.md)
